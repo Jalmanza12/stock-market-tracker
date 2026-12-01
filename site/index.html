@@ -1,1 +1,44 @@
-<!doctype html><meta charset="utf-8"><title>Stock Market Tracker</title><p>Site under construction.</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today · Stock Market Tracker</title>
+<meta name="description" content="Daily tracker for 15 U.S. stocks, built from a GitHub Actions pipeline.">
+<meta name="theme-color" content="#0e2340">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topnav"><div class="inner">
+  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt="">Stock Market Tracker</a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Today</a>
+    <a href="browse.html">Browse</a>
+    <a href="trends.html">Trends</a>
+  </nav>
+  <span class="spacer"></span>
+  <button id="install-btn" type="button">Install app</button>
+</div></header>
+<main>
+  <div id="offline-banner" class="banner">You are offline. Showing the last data this device loaded.</div>
+  <h1>Today</h1>
+  <p class="sub" id="asof">Loading…</p>
+  <div id="root">
+    <section class="grid tiles" id="tiles"></section>
+    <section class="card"><h2>Source status</h2><div class="sources" id="sources"></div><p class="count" id="newgone"></p></section>
+    <div class="two-col">
+      <section class="card"><h2>Top movers</h2><p class="muted" style="margin-top:0">Ranked by the size of the daily % change, up or down: <code>abs((price − previous_close) / previous_close × 100)</code>.</p><div class="table-wrap"><table id="movers"></table></div></section>
+      <section class="card"><h2>Daily % change, all stocks</h2><div class="chart-box" id="daily-box"><canvas id="daily-chart" aria-label="Bar chart of daily percent change for every stock"></canvas></div></section>
+    </div>
+    <section class="card"><h2>Latest values</h2><p class="muted" style="margin-top:0">Daily change is versus the previous trading session's close. “Since prev. run” compares with this stock's price in the previous pipeline run.</p><div class="table-wrap"><table id="latest"></table></div></section>
+  </div>
+</main>
+<footer>Data: Yahoo Finance via a daily GitHub Actions pipeline · every number is computed in your browser from <a href="data/history.csv">history.csv</a> and <a href="data/status.json">status.json</a></footer>
+<script src="vendor/chart.umd.min.js"></script>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
