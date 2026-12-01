@@ -48,6 +48,8 @@
     { key: "day_low", label: "Day low ($)", fmt: money },
   ];
   METRICS.forEach(m => $("metric").insertAdjacentHTML("beforeend", `<option value="${m.key}">${m.label}</option>`));
+  // indexed view by default: raw prices differ ~30x between stocks and flatten each other
+  $("metric").value = "indexed";
   const PICK_KEY = "smt.trends.picked.v1";
   let picked;
   try { picked = new Set(JSON.parse(localStorage.getItem(PICK_KEY))); } catch { picked = null; }
