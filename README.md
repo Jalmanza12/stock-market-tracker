@@ -4,9 +4,9 @@
 [![Daily pipeline](https://github.com/Jalmanza12/stock-market-tracker/actions/workflows/daily.yml/badge.svg)](https://github.com/Jalmanza12/stock-market-tracker/actions/workflows/daily.yml)
 
 A daily tracker for 15 large U.S. stocks. Every day, on its own, a GitHub Actions
-pipeline downloads the latest quotes, saves the raw response, rebuilds a
-one-row-per-stock-per-day history from the raw files, opens a GitHub Issue
-listing the biggest moves, and publishes a three-page website.
+pipeline downloads the latest quotes and the day's market headlines, saves the
+raw responses, rebuilds a one-row-per-stock-per-day history from the raw files,
+opens a GitHub Issue listing the biggest moves, and publishes a three-page website.
 
 - **Repository:** https://github.com/Jalmanza12/stock-market-tracker
 - **Live site:** https://jalmanza12.github.io/stock-market-tracker/
@@ -14,9 +14,10 @@ listing the biggest moves, and publishes a three-page website.
 ## Contents
 
 - [What is tracked](#what-is-tracked)
-- [Data source](#data-source)
+- [Data sources](#data-sources)
 - [History file](#history-file-datahistorycsv)
 - [Status file](#status-file-datastatusjson)
+- [News file](#news-file-datanewsjson)
 - [Move rule](#move-rule)
 - [How the pipeline works](#how-the-pipeline-works)
 - [Website](#website)
@@ -45,7 +46,20 @@ sectors, so the sector comparison on the Trends page is meaningful: high-growth
 tech next to banks, payment networks, defensive retail and healthcare, and an
 energy stock that moves with oil.
 
-## Data source
+## Data sources
+
+| Source | Format | Saved as | Used for | Auth |
+|---|---|---|---|---|
+| `yahoo`: Yahoo Finance spark quotes | JSON | `data/raw/<date>/yahoo.json.gz` | `history.csv` | none |
+| `cnbc_news`: CNBC Markets RSS, `https://www.cnbc.com/id/20910258/device/rss/rss.html` | RSS (XML) | `data/raw/<date>/cnbc_news.xml.gz` | `news.json`, market headlines | none |
+| `yahoo_news`: Yahoo Finance headlines RSS, `https://feeds.finance.yahoo.com/rss/2.0/headline?s=<15 tickers>&region=US&lang=en-US` | RSS (XML) | `data/raw/<date>/yahoo_news.xml.gz` | `news.json`, headlines on tracked stocks | none |
+
+All three are fetched, validated and recorded in `status.json` the same way. Any
+one can fail without stopping the run. Only the price source feeds
+`history.csv`. The news sources feed `news.json` (see below), because headlines
+are not numeric daily values.
+
+### Price source: Yahoo Finance
 
 | | |
 |---|---|
@@ -108,6 +122,33 @@ carried forward.
 Friday's close, so its row repeats Friday's session. The Trends page uses
 `session_date` so it never counts the same session's move twice.
 
+### News sources
+
+**What is kept from each RSS item:** the headline, the link, the publish time
+(converted to UTC), the publisher, and the first 220 characters of the feed's
+own summary, with HTML removed. Article text is never downloaded. The site
+shows headlines and links back to the publisher.
+
+## News file: `data/news.json`
+
+Built by `src/news.py` from the raw news files alone, using the most recent
+date that has any. Rebuilding it gives the same file.
+
+| Key | Meaning |
+|---|---|
+| `date` | Run date of the raw news files used |
+| `sources` | Which news sources had a raw file that day |
+| `market` | Up to 12 market headlines from CNBC Markets, in the feed's own (editorial) order |
+| `stocks` | Up to 20 headlines from Yahoo Finance that name a tracked stock, newest first |
+
+Each headline has `title`, `link`, `publisher`, `published` (UTC, ISO 8601),
+`summary`, `rank` (position in its feed) and `tickers`. `tickers` lists the
+tracked stocks the headline or summary names, matched on company names and
+tickers (for example "Nvidia" → NVDA, "J&J" → JNJ). Short tickers that are also
+ordinary words (V, MA, GS, COST) are matched by company name only. "Most
+important" means CNBC's own ranking for market news. For stock news, today's
+top movers come first on the site and in the daily Issue.
+
 ## Status file: `data/status.json`
 
 Describes the latest run.
@@ -153,11 +194,13 @@ price are the same number.
    convert each to rows with the common columns (`src/transform.py`), and write
    `data/history.csv` from scratch. The old history file is never read, so a
    rule change applies to the whole history, and the build is reproducible.
-3. **Status** (`src/status.py`): write `data/status.json`.
-4. **Issue** (`src/issues.py`): open an Issue titled with the UTC date (for
+3. **News** (`src/news.py`): rebuild `data/news.json` from the latest raw news files.
+4. **Status** (`src/status.py`): write `data/status.json`.
+5. **Issue** (`src/issues.py`): open an Issue titled with the UTC date (for
    example `2026-12-01`) and close the previous day's Issue. This happens every
-   day, even a day with no changes.
-5. **Commit**: the workflow commits `data/` (raw files, history, status).
+   day, even a day with no changes. The Issue also lists the top 5 market
+   headlines and any headlines about that day's top movers.
+6. **Commit**: the workflow commits `data/` (raw files, history, news, status).
 
 **Same-day rerun:** a second run on the same UTC date overwrites that day's raw
 file, rebuilds the history (still one row per stock for that day), and edits
@@ -181,7 +224,9 @@ and compute everything in the browser (`site/common.js`).
 
 - **Today** (`index.html`): time of the last run, the status of each source,
   counts (stocks tracked, days with a successful run, advancers/decliners), the
-  biggest gain and loss, the top 5 movers, a chart of every stock's daily % change, and
+  biggest gain and loss, the top 5 movers, a **Market news** section (CNBC's top
+  market headlines, and headlines on the tracked stocks with a filter for each
+  stock), a chart of every stock's daily % change, and
   the latest values for every stock with their change since the previous run.
 - **Browse** (`browse.html`): every stock's latest values with
   - a search box (ticker or company name)
@@ -235,11 +280,12 @@ python -m pip install -r requirements.txt
 python -m src.pipeline           # fetch today's data, rebuild history, write status
 python -m src.pipeline --issue   # same, plus open/update the daily Issue (needs gh + GH_TOKEN)
 python -m src.history            # rebuild data/history.csv from data/raw/ only
+python -m src.news               # rebuild data/news.json from data/raw/ only
 python -m src.trends             # print the Trends figures computed in Python
 python -m pytest -v              # run the tests (test_trends.py needs Node; it is skipped without it)
 
 # view the site: copy the pages and the two data files together, then serve them
-mkdir -p _site/data && cp -r site/. _site/ && cp data/history.csv data/status.json _site/data/
+mkdir -p _site/data && cp -r site/. _site/ && cp data/history.csv data/status.json data/news.json _site/data/
 python -m http.server 8000 --directory _site   # open http://localhost:8000
 ```
 
@@ -249,7 +295,7 @@ python -m http.server 8000 --directory _site   # open http://localhost:8000
 |---|---|---|
 | `tests.yml` | every push and pull request | installs `requirements.txt`, runs `pytest` (the badge at the top) |
 | `daily.yml` | daily at 21:37 UTC, backup at 22:47 UTC, or by hand | runs the pipeline with `--issue`, commits `data/`, then calls `pages.yml` |
-| `pages.yml` | after the daily run, on pushes that touch `site/`, or by hand | copies `site/` plus `data/history.csv` and `data/status.json` into one folder and deploys it to GitHub Pages |
+| `pages.yml` | after the daily run, on pushes that touch `site/`, or by hand | copies `site/` plus `data/history.csv`, `data/status.json` and `data/news.json` into one folder and deploys it to GitHub Pages |
 
 U.S. markets close at 21:00 UTC (16:00 New York, standard time), so the 21:37
 run records the day's close. The 22:47 run is a backup in case GitHub delays
@@ -273,6 +319,7 @@ served at https://jalmanza12.github.io/stock-market-tracker/.
 | `src/fetch.py` | Source registry; downloads each source, validates it, saves the gzip raw file, records ok/failed |
 | `src/transform.py` | Converts a Yahoo raw response to rows with the common columns; the daily-change calculation |
 | `src/history.py` | Rebuilds `data/history.csv` from every raw file (`python -m src.history`) |
+| `src/news.py` | Parses the RSS news sources, matches headlines to tickers, builds `data/news.json` (`python -m src.news`) |
 | `src/status.py` | Compares the latest day with the previous one; writes `data/status.json` |
 | `src/issues.py` | Move rule, Issue body, and create/update/close of daily Issues via the `gh` CLI |
 | `src/pipeline.py` | Runs fetch → history → status → issue (`python -m src.pipeline`) |
@@ -281,6 +328,7 @@ served at https://jalmanza12.github.io/stock-market-tracker/.
 | `tests/test_transform.py` | Source conversion to common columns, missing values, move calculation |
 | `tests/test_history.py` | One row per item per day, sorting, dates, empty values, reproducible rebuild |
 | `tests/test_pipeline.py` | Same-day rerun, failed/invalid sources, status fields, new/gone, move ranking, Issue body |
+| `tests/test_news.py` | RSS parsing, ticker matching, `news.json` built from raw, news never touches history, failed feed |
 | `tests/test_trends.py` | Trends numbers from the browser code equal the Python computation |
 | `tests/helpers.py`, `tests/fixtures/` | Test builders and a real saved Yahoo response |
 | `site/index.html`, `site/app.js` | Today page |
@@ -293,6 +341,8 @@ served at https://jalmanza12.github.io/stock-market-tracker/.
 | `site/vendor/chart.umd.min.js` | Chart.js 4.4.7, stored in the repo so charts work offline |
 | `data/raw/<date>/yahoo.json.gz` | Raw daily responses, compressed |
 | `data/history.csv` | History, one row per stock per day |
+| `data/raw/<date>/cnbc_news.xml.gz`, `yahoo_news.xml.gz` | Raw daily news feeds, compressed |
+| `data/news.json` | Latest market and stock headlines |
 | `data/status.json` | Status of the latest run |
 | `.github/workflows/tests.yml` | Runs pytest on every push and pull request |
 | `.github/workflows/daily.yml` | Daily schedule: runs the pipeline, opens the Issue, commits `data/`, deploys the site |
