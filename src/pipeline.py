@@ -1,4 +1,4 @@
-"""Daily pipeline: fetch -> rebuild history from raw -> status -> issue.
+"""Daily pipeline: fetch -> rebuild history and news from raw -> status -> issue.
 
 Run from the repository root:
     python -m src.pipeline            # fetch, build, write status (no issue)
@@ -13,11 +13,12 @@ from datetime import datetime, timezone
 from . import config
 from .fetch import fetch_all
 from .history import rebuild
+from .news import rebuild as rebuild_news
 from .issues import build_body, publish
 from .status import build_status, compare_days, write_status
 
 
-def run(raw_dir=config.RAW_DIR, history_path=config.HISTORY_PATH, status_path=config.STATUS_PATH,
+def run(raw_dir=config.RAW_DIR, history_path=config.HISTORY_PATH, status_path=config.STATUS_PATH, news_path=config.NEWS_PATH,
         now=None, sources=None, downloader=None, issue=False):
     now = now or datetime.now(timezone.utc)
     today = now.strftime("%Y-%m-%d")  # every run uses the UTC date of the moment it runs
@@ -31,13 +32,14 @@ def run(raw_dir=config.RAW_DIR, history_path=config.HISTORY_PATH, status_path=co
         print(f"source {r['name']}: {'ok' if r['ok'] else 'FAILED'} count={r['count']} {r['error'] or ''}")
 
     rows = rebuild(raw_dir, history_path)
+    news = rebuild_news(raw_dir, news_path)
     status = build_status(rows, results, raw_dir, run_time, today)
     write_status(status, status_path)
     print(f"history rows={len(rows)} items today={status['items']} days={status['days_with_success']}")
 
     if issue:
         cur, prev, new, gone = compare_days(rows, today)
-        body = build_body(status, cur, prev, new, gone)
+        body = build_body(status, cur, prev, new, gone, news)
         try:
             num = publish(today, body)
             print(f"issue #{num} updated")

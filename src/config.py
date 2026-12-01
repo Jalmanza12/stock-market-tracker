@@ -10,6 +10,7 @@ DATA_DIR = ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"
 HISTORY_PATH = DATA_DIR / "history.csv"
 STATUS_PATH = DATA_DIR / "status.json"
+NEWS_PATH = DATA_DIR / "news.json"
 
 # ticker (item_id) -> (company name, sector)
 STOCKS = {

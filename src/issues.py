@@ -41,7 +41,7 @@ def _pct(v):
     return "—" if v is None else f"{v:+.2f}%"
 
 
-def build_body(status, cur, prev, new, gone):
+def build_body(status, cur, prev, new, gone, news=None):
     ok = sum(1 for s in status["sources"] if s["ok"])
     failed = len(status["sources"]) - ok
     lines = [
@@ -90,6 +90,14 @@ def build_body(status, cur, prev, new, gone):
     lines += ["", "### Appeared / disappeared since the previous run", ""]
     lines.append("- **Appeared:** " + (", ".join(f"{t} (new price {_money(cur[t]['price'])})" for t in new) or "none"))
     lines.append("- **Disappeared:** " + (", ".join(f"{t} (last price {_money(prev[t]['price'])})" for t in gone) or "none"))
+    if news and (news.get("market") or news.get("stocks")):
+        lines += ["", "### Market headlines", ""]
+        lines += [f"- [{h['title']}]({h['link']}) — {h['publisher']}" for h in news.get("market", [])[:5]]
+        movers_ids = {r["item_id"] for r in movers}
+        about = [h for h in news.get("stocks", []) if movers_ids & set(h["tickers"])][:5]
+        if about:
+            lines += ["", "**About today's top movers:**", ""]
+            lines += [f"- **{', '.join(t for t in h['tickers'] if t in movers_ids)}**: [{h['title']}]({h['link']}) — {h['publisher']}" for h in about]
     lines += ["", "_Opened automatically by the daily pipeline._", ""]
     return "\n".join(lines)
 

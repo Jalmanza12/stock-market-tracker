@@ -34,13 +34,27 @@ def validate_yahoo(raw: bytes) -> int:
     return len(rows)
 
 
+def validate_news(raw: bytes) -> int:
+    """Return how many headlines an RSS feed holds; raise if it is not valid RSS or empty."""
+    from .news import validate_rss  # local import avoids a cycle
+
+    return validate_rss(raw)
+
+
 SOURCES = [
+    # prices: converted into history.csv
     {"name": "yahoo", "format": "json", "url": yahoo_url, "validate": validate_yahoo},
+    # news: converted into news.json (not part of history.csv)
+    {"name": "cnbc_news", "format": "xml", "validate": validate_news,
+     "url": lambda tickers: "https://www.cnbc.com/id/20910258/device/rss/rss.html"},  # CNBC Markets
+    {"name": "yahoo_news", "format": "xml", "validate": validate_news,
+     "url": lambda tickers: "https://feeds.finance.yahoo.com/rss/2.0/headline"
+                            f"?s={','.join(tickers)}&region=US&lang=en-US"},
 ]
 
 
 def download(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json, application/rss+xml, application/xml;q=0.9, */*;q=0.8"})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
         return resp.read()
 
