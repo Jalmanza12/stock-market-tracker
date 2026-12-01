@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse · Stock Market Tracker</title>
+<meta name="description" content="Daily tracker for 15 U.S. stocks, built from a GitHub Actions pipeline.">
+<meta name="theme-color" content="#0e2340">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topnav"><div class="inner">
+  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt="">Stock Market Tracker</a>
+  <nav aria-label="Main">
+    <a href="index.html">Today</a>
+    <a href="browse.html" aria-current="page">Browse</a>
+    <a href="trends.html">Trends</a>
+  </nav>
+  <span class="spacer"></span>
+  <button id="install-btn" type="button">Install app</button>
+</div></header>
+<main>
+  <div id="offline-banner" class="banner">You are offline. Showing the last data this device loaded.</div>
+  <h1>Browse</h1>
+  <p class="sub" id="asof">Loading…</p>
+  <div id="root">
+    <section class="card">
+      <h2>★ Your shortlist</h2>
+      <div class="shortlist" id="shortlist"></div>
+    </section>
+    <section class="card">
+      <div class="controls">
+        <label>Search<input type="search" id="q" placeholder="Ticker or company name" autocomplete="off"></label>
+        <label>Sector<select id="f-sector"><option value="">All sectors</option></select></label>
+        <label>Daily move<select id="f-move"><option value="">All</option><option value="up">Gainers (▲)</option><option value="down">Losers (▼)</option></select></label>
+        <label>Min price ($)<input type="number" id="f-min" min="0" step="1" placeholder="0"></label>
+        <label>Sort by<select id="sort-col"></select></label>
+        <button class="btn" id="sort-dir" type="button" aria-label="Toggle sort direction">↓ High to low</button>
+        <label class="check"><input type="checkbox" id="f-starred"> Starred only</label>
+        <button class="btn" id="reset" type="button">Reset</button>
+      </div>
+      <div class="table-wrap"><table id="table"></table></div>
+      <p class="count" id="count"></p>
+    </section>
+  </div>
+</main>
+<footer>Data: Yahoo Finance via a daily GitHub Actions pipeline · every number is computed in your browser from <a href="data/history.csv">history.csv</a> and <a href="data/status.json">status.json</a></footer>
+<script src="common.js"></script>
+<script src="browse.js"></script>
+</body>
+</html>
