@@ -52,8 +52,69 @@
   async function loadData() {
     const [csv, status] = await Promise.all([fetchText("data/history.csv"), fetchText("data/status.json")]);
     const rows = parseHistory(csv);
-    return { rows, status: JSON.parse(status), dates: [...new Set(rows.map(r => r.date))].sort() };
+    const data = { rows, status: JSON.parse(status), dates: [...new Set(rows.map(r => r.date))].sort() };
+    const live = document.getElementById("live");
+    if (live) {
+      const t = new Date(data.status.run_time);
+      live.textContent = "Updated " + t.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+      live.title = "Last pipeline run " + data.status.run_time;
+      live.classList.toggle("off", !data.status.sources.every(s => s.ok));
+    }
+    return data;
   }
+
+  /* Price path per stock for sparklines: the previous close before its first
+     tracked run, then its price on each run date (all from history.csv). */
+  function priceSeries(rows) {
+    const m = new Map();
+    for (const r of rows.slice().sort((a, b) => a.date.localeCompare(b.date))) {
+      if (!m.has(r.item_id)) m.set(r.item_id, r.previous_close !== null ? [r.previous_close] : []);
+      if (r.price !== null) m.get(r.item_id).push(r.price);
+    }
+    return m;
+  }
+
+  // Inline SVG sparkline; green if the path ends above where it started, red if below.
+  function sparkline(values, { w = 96, h = 30, cls = "spark" } = {}) {
+    const v = (values || []).filter(x => x !== null && Number.isFinite(x));
+    if (v.length < 2) return `<svg class="${cls}" viewBox="0 0 ${w} ${h}" aria-hidden="true"></svg>`;
+    const lo = Math.min(...v), hi = Math.max(...v), span = hi - lo || 1, pad = 3;
+    const pts = v.map((y, i) => [pad + i * (w - 2 * pad) / (v.length - 1), pad + (1 - (y - lo) / span) * (h - 2 * pad)]);
+    const color = v[v.length - 1] >= v[0] ? css("--up") : css("--down");
+    const line = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+    const area = `${line} L${pts[pts.length - 1][0].toFixed(1)} ${h} L${pts[0][0].toFixed(1)} ${h} Z`;
+    const last = pts[pts.length - 1];
+    const id = "g" + Math.random().toString(36).slice(2, 8);
+    return `<svg class="${cls}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${color}" stop-opacity=".22"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
+      <path d="${area}" fill="url(#${id})"/><path d="${line}" fill="none" stroke="${color}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="2.4" fill="${color}"/></svg>`;
+  }
+
+  /* Diverging color for a % move: red (falls) - neutral gray (0) - green (rises),
+     saturating at +/-3%. Returns background and a readable text color. */
+  function heatColor(p) {
+    const hex = s => s.replace("#", "").match(/../g).map(x => parseInt(x, 16));
+    const mix = (a, b, t) => a.map((x, i) => Math.round(x + (b[i] - x) * t));
+    const neutral = hex(css("--flat") || "#d9dee6");
+    if (p === null || p === undefined) return { bg: `rgb(${neutral})`, fg: css("--text-2") };
+    const t = Math.min(Math.abs(p) / 3, 1);
+    const end = hex(p >= 0 ? (css("--up") || "#0a7d32") : (css("--down") || "#c8312f"));
+    const c = mix(neutral, end, 0.25 + 0.75 * t);
+    const lum = (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255;
+    return { bg: `rgb(${c})`, fg: lum > 0.6 ? "#121826" : "#ffffff" };
+  }
+
+  const pill = v => `<span class="pill-chg ${v > 0 ? "up" : v < 0 ? "down" : "flat"}">${v === null || v === undefined ? "—" : arrow(v) + Math.abs(v).toFixed(2) + "%"}</span>`;
+  // text on a colored badge: dark on light hues (yellow, aqua), white otherwise
+  const inkOn = color => {
+    const m = String(color).replace("#", "").match(/../g);
+    if (!m) return "#fff";
+    const [r, g, b] = m.map(x => parseInt(x, 16) / 255);
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.55 ? "#121826" : "#ffffff";
+  };
+  const stockCell = r => `<div class="stock"><span class="logo" style="background:${sectorColor(r.sector)};color:${inkOn(sectorColor(r.sector))}">${esc(r.item_id.slice(0, 4))}</span>
+    <span><span class="tk">${esc(r.item_id)}</span><span class="nm">${esc(r.item)}</span></span></div>`;
 
   // Latest row per item, plus that item's row from the previous run date.
   function latestView(rows) {
@@ -150,5 +211,6 @@
   chartDefaults();
 
   window.ST = { NUMERIC, SECTORS, parseCSV, parseHistory, loadData, latestView, rankMovers,
-    money, signedMoney, pct, int, compact, dir, arrow, esc, fmtTime, css, sectorColor, changeCell, showError };
+    money, signedMoney, pct, int, compact, dir, arrow, esc, fmtTime, css, sectorColor, changeCell, showError,
+    priceSeries, sparkline, heatColor, pill, stockCell, inkOn };
 })();
