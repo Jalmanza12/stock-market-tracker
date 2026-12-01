@@ -2,7 +2,7 @@
    Online, every request goes to the network (so the data files are always fresh)
    and the response is saved. Offline, the saved copy is served, so the site still
    opens and shows the last data it loaded. */
-const CACHE = "smt-v1";
+const CACHE = "smt-v2";
 const SHELL = [
   "./", "index.html", "browse.html", "trends.html", "styles.css",
   "common.js", "app.js", "browse.js", "trends.js", "analytics.js",
