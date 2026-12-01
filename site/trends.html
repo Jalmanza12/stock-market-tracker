@@ -13,35 +13,36 @@
 </head>
 <body>
 <header class="topnav"><div class="inner">
-  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt="">Stock Market Tracker</a>
+  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt=""><span>Stock Market Tracker</span></a>
   <nav aria-label="Main">
     <a href="index.html">Today</a>
     <a href="browse.html">Browse</a>
     <a href="trends.html" aria-current="page">Trends</a>
   </nav>
   <span class="spacer"></span>
+  <span class="live-dot" id="live">Loading…</span>
   <button id="install-btn" type="button">Install app</button>
 </div></header>
 <main>
   <div id="offline-banner" class="banner">You are offline. Showing the last data this device loaded.</div>
-  <h1>Trends</h1>
-  <p class="sub" id="asof">Loading…</p>
+  <div class="page-head">
+    <div><h1>Trends</h1><p class="sub" id="asof">Loading…</p></div>
+  </div>
+  <nav class="toc" id="toc" aria-label="Sections"></nav>
   <div id="root">
-    <section class="card">
-      <h2>Explore the history</h2>
-      <div class="controls">
-        <label>Value<select id="metric"></select></label>
-        <button class="btn" id="pick-all" type="button">All stocks</button>
-        <button class="btn" id="pick-none" type="button">None</button>
+    <section class="card" id="explore">
+      <div class="card-head"><h2>Explore the history</h2><p id="explore-note"></p></div>
+      <div class="toolbar">
+        <label class="field">Value<select id="metric"></select></label>
+        <span class="grow"></span>
+        <span class="field">&nbsp;<span style="display:flex;gap:6px"><button class="btn" id="pick-all" type="button">All stocks</button><button class="btn" id="pick-none" type="button">None</button></span></span>
       </div>
-      <div class="picker" id="picker"></div>
+      <div class="picker" id="picker" role="group" aria-label="Stocks shown on the chart"></div>
       <div class="chart-box tall"><canvas id="explore-chart" aria-label="Line chart of the selected value over time"></canvas></div>
-      <p class="count" id="explore-note"></p>
     </section>
     <div id="findings"></div>
-    <section class="card">
-      <h2>Per-stock statistics</h2>
-      <p class="muted" style="margin-top:0">All computed from the trading sessions in history.csv (one row per stock per distinct <code>session_date</code>).</p>
+    <section class="card" id="stats-card">
+      <div class="card-head"><h2>Per-stock statistics</h2><p>From the trading sessions in history.csv (one row per stock per distinct <code>session_date</code>)</p></div>
       <div class="table-wrap"><table id="stats"></table></div>
     </section>
   </div>
