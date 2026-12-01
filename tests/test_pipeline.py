@@ -11,10 +11,12 @@ from tests.helpers import spark, ticker
 DAY1 = datetime(2026, 12, 1, 22, 0, tzinfo=timezone.utc)
 DAY1_LATER = datetime(2026, 12, 1, 23, 30, tzinfo=timezone.utc)
 DAY2 = datetime(2026, 12, 2, 22, 0, tzinfo=timezone.utc)
+PRICE_ONLY = [SOURCES[0]]
 
 
 def paths(tmp_path):
-    return {"raw_dir": tmp_path / "raw", "history_path": tmp_path / "h.csv", "status_path": tmp_path / "s.json"}
+    return {"raw_dir": tmp_path / "raw", "history_path": tmp_path / "h.csv", "status_path": tmp_path / "s.json",
+            "news_path": tmp_path / "news.json"}
 
 
 def returns(payload):
@@ -32,8 +34,8 @@ def rows(p):
 
 def test_same_day_rerun_replaces_and_does_not_duplicate(tmp_path):
     p = paths(tmp_path)
-    run(**p, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99), ticker("MSFT", 200, 190))))
-    run(**p, now=DAY1_LATER, downloader=returns(spark(ticker("AAPL", 101, 99), ticker("MSFT", 201, 190))))
+    run(**p, sources=PRICE_ONLY, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99), ticker("MSFT", 200, 190))))
+    run(**p, sources=PRICE_ONLY, now=DAY1_LATER, downloader=returns(spark(ticker("AAPL", 101, 99), ticker("MSFT", 201, 190))))
     r = rows(p)
     assert len(r) == 2  # still one row per item for the day
     assert {x["item_id"]: x["price"] for x in r} == {"AAPL": "101.0", "MSFT": "201.0"}
@@ -46,8 +48,10 @@ def test_same_day_rerun_replaces_and_does_not_duplicate(tmp_path):
 def test_failed_source_writes_no_raw_file_and_run_completes(tmp_path):
     p = paths(tmp_path)
     status = run(**p, now=DAY1, downloader=fails)
-    assert status["sources"] == [{"name": "yahoo", "ok": False, "count": 0,
-                                  "error": "OSError: HTTP Error 429: Too Many Requests"}]
+    assert [s["name"] for s in status["sources"]] == ["yahoo", "cnbc_news", "yahoo_news"]
+    assert status["sources"][0] == {"name": "yahoo", "ok": False, "count": 0,
+                                    "error": "OSError: HTTP Error 429: Too Many Requests"}
+    assert not any(s["ok"] for s in status["sources"])
     assert not (tmp_path / "raw" / "2026-12-01").exists()
     assert status["items"] == 0 and status["days_with_success"] == 0
     assert p["history_path"].exists()
@@ -55,8 +59,8 @@ def test_failed_source_writes_no_raw_file_and_run_completes(tmp_path):
 
 def test_failed_rerun_keeps_the_earlier_success(tmp_path):
     p = paths(tmp_path)
-    run(**p, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99))))
-    status = run(**p, now=DAY1_LATER, downloader=fails)
+    run(**p, sources=PRICE_ONLY, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99))))
+    status = run(**p, sources=PRICE_ONLY, now=DAY1_LATER, downloader=fails)
     assert len(rows(p)) == 1
     assert status["sources"][0]["ok"] is False
     assert status["days_with_success"] == 1
@@ -64,7 +68,7 @@ def test_failed_rerun_keeps_the_earlier_success(tmp_path):
 
 def test_invalid_response_counts_as_failure(tmp_path):
     p = paths(tmp_path)
-    status = run(**p, now=DAY1, downloader=returns(b"<html>blocked</html>"))
+    status = run(**p, sources=PRICE_ONLY, now=DAY1, downloader=returns(b"<html>blocked</html>"))
     assert status["sources"][0]["ok"] is False
     assert not (tmp_path / "raw" / "2026-12-01").exists()
 
@@ -81,8 +85,8 @@ def test_one_failing_source_does_not_stop_the_others(tmp_path):
 
 def test_status_counts_new_and_gone_items(tmp_path):
     p = paths(tmp_path)
-    run(**p, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99), ticker("MSFT", 200, 190))))
-    status = run(**p, now=DAY2, downloader=returns(spark(ticker("AAPL", 101, 100), ticker("XOM", 50, 49))))
+    run(**p, sources=PRICE_ONLY, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99), ticker("MSFT", 200, 190))))
+    status = run(**p, sources=PRICE_ONLY, now=DAY2, downloader=returns(spark(ticker("AAPL", 101, 100), ticker("XOM", 50, 49))))
     assert status["run_time"] == "2026-12-02T22:00:00Z"
     assert status["first_run_date"] == "2026-12-01"
     assert status["days_with_success"] == 2
@@ -95,7 +99,7 @@ def test_status_counts_new_and_gone_items(tmp_path):
 
 
 def test_first_day_has_nothing_new_or_gone(tmp_path):
-    status = run(**paths(tmp_path), now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99))))
+    status = run(**paths(tmp_path), sources=PRICE_ONLY, now=DAY1, downloader=returns(spark(ticker("AAPL", 100, 99))))
     assert status["new_today"] == [] and status["gone_today"] == []
 
 
