@@ -294,5 +294,8 @@ served at https://jalmanza12.github.io/stock-market-tracker/.
 | `data/raw/<date>/yahoo.json.gz` | Raw daily responses, compressed |
 | `data/history.csv` | History, one row per stock per day |
 | `data/status.json` | Status of the latest run |
-| `.github/workflows/*.yml` | Tests, daily pipeline, Pages deploy |
+| `.github/workflows/tests.yml` | Runs pytest on every push and pull request |
+| `.github/workflows/daily.yml` | Daily schedule: runs the pipeline, opens the Issue, commits `data/`, deploys the site |
+| `.github/workflows/pages.yml` | Deploys `site/` plus the two data files to GitHub Pages (with retries) |
+| `README.md` | This file |
 | `requirements.txt` | Python dependencies (`pytest`) |
