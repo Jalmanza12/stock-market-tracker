@@ -31,6 +31,16 @@
     <div class="card-head"><h2>Top movers</h2><p>Ranked by the size of the daily move: <code>abs((price − previous_close) / previous_close × 100)</code></p></div>
     <div class="movers" id="movers"></div>
 
+    <section class="card" id="news-card">
+      <div class="card-head"><h2>Market news</h2><p id="news-meta">Loading…</p></div>
+      <div class="news-grid">
+        <div><h3 class="news-h">Top market headlines <span class="muted">· CNBC Markets, in editors' order</span></h3><ol class="news-list" id="news-market"></ol></div>
+        <div><h3 class="news-h">On the stocks we track <span class="muted">· Yahoo Finance, newest first</span></h3>
+          <div class="chips" id="news-filter" role="group" aria-label="Filter headlines by stock" style="margin-bottom:10px"></div>
+          <ul class="news-list" id="news-stocks"></ul></div>
+      </div>
+    </section>
+
     <div class="two-col">
       <section class="card">
         <div class="card-head"><h2>Sector heatmap</h2><p>Daily % change, by sector</p></div>

@@ -63,6 +63,19 @@
     return data;
   }
 
+  // news.json is optional: a missing or failed news file must never break a page
+  async function loadNews() {
+    try { return JSON.parse(await fetchText("data/news.json")); } catch { return null; }
+  }
+  const timeAgo = iso => {
+    if (!iso) return "";
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 1) return "just now";
+    if (m < 60) return m + "m ago";
+    if (m < 48 * 60) return Math.round(m / 60) + "h ago";
+    return new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  };
+
   /* Price path per stock for sparklines: the previous close before its first
      tracked run, then its price on each run date (all from history.csv). */
   function priceSeries(rows) {
@@ -212,5 +225,5 @@
 
   window.ST = { NUMERIC, SECTORS, parseCSV, parseHistory, loadData, latestView, rankMovers,
     money, signedMoney, pct, int, compact, dir, arrow, esc, fmtTime, css, sectorColor, changeCell, showError,
-    priceSeries, sparkline, heatColor, pill, stockCell, inkOn };
+    priceSeries, sparkline, heatColor, pill, stockCell, inkOn, loadNews, timeAgo };
 })();

@@ -31,6 +31,7 @@ jobs:
           mkdir -p _site/data
           cp -r site/. _site/
           cp data/history.csv data/status.json _site/data/
+          if [ -f data/news.json ]; then cp data/news.json _site/data/; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

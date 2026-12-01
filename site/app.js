@@ -94,6 +94,38 @@
       <td class="num">${pill(r.change_since_run_pct)}</td>
     </tr>`).join("") + "</tbody>";
 
+  // ---- market news (data/news.json, built by the pipeline from the raw RSS files)
+  const news = await ST.loadNews();
+  const moverIds = new Set(movers.map(r => r.item_id));
+  const byId = new Map(items.map(r => [r.item_id, r]));
+  const chipFor = t => { const r = byId.get(t); const c = sectorColor(r ? r.sector : "");
+    return `<span class="news-tk" style="background:${c};color:${ST.inkOn(c)}" title="${esc(r ? r.item : t)} ${r ? pct(r.daily_change_pct) : ""}">${esc(t)}${r && r.daily_change_pct !== null ? ` ${arrow(r.daily_change_pct)}${Math.abs(r.daily_change_pct).toFixed(1)}%` : ""}</span>`; };
+  const headline = h => `<li>
+      <a href="${esc(h.link)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a>
+      ${h.summary ? `<p class="news-sum">${esc(h.summary)}</p>` : ""}
+      <div class="news-meta">${(h.tickers || []).map(chipFor).join("")}<span>${esc(h.publisher)}${h.published ? " · " + ST.timeAgo(h.published) : ""}</span></div></li>`;
+  if (!news || (!news.market.length && !news.stocks.length)) {
+    $("news-meta").textContent = "No headlines available from the latest run.";
+    $("news-market").innerHTML = $("news-stocks").innerHTML = `<li class="muted">—</li>`;
+  } else {
+    $("news-meta").textContent = `Headlines saved by the ${news.date} run · links open the publisher's site`;
+    $("news-market").innerHTML = news.market.slice(0, 8).map(headline).join("") || `<li class="muted">The market feed was unavailable in the latest run.</li>`;
+    // stock headlines: today's top movers first, then everything else, newest first within each
+    const ordered = news.stocks.slice().sort((a, b) =>
+      (b.tickers.some(t => moverIds.has(t)) - a.tickers.some(t => moverIds.has(t))) || (b.published || "").localeCompare(a.published || ""));
+    const tickers = [...new Set(ordered.flatMap(h => h.tickers))].sort((a, b) => (moverIds.has(b) - moverIds.has(a)) || a.localeCompare(b));
+    let filter = "";
+    const drawStocks = () => {
+      const list = ordered.filter(h => !filter || h.tickers.includes(filter)).slice(0, 8);
+      $("news-stocks").innerHTML = list.map(headline).join("") || `<li class="muted">No headlines.</li>`;
+      $("news-filter").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === filter)));
+    };
+    $("news-filter").innerHTML = `<button type="button" class="chip-btn" data-v="">All</button>` +
+      tickers.map(t => `<button type="button" class="chip-btn" data-v="${esc(t)}"${moverIds.has(t) ? ' title="Top mover today"' : ""}>${moverIds.has(t) ? "🔥 " : ""}${esc(t)}</button>`).join("");
+    $("news-filter").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { filter = b.dataset.v; drawStocks(); } });
+    drawStocks();
+  }
+
   // ---- daily % chart: one bar per stock, sorted; color + ▲▼ sign carry direction
   const sorted = withPct.slice().sort((a, b) => b.daily_change_pct - a.daily_change_pct);
   const upC = css("--up"), downC = css("--down");
