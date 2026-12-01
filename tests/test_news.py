@@ -40,6 +40,12 @@ def test_parse_rss_keeps_headline_fields_only():
     assert first["rank"] == 1 and first["publisher"] == "CNBC"
 
 
+def test_aggregated_stories_name_the_real_outlet():
+    items = parse_rss(rss(("A", "https://www.cnn.com/x", "", ""), ("B", "https://finance.yahoo.com/y", "", "")), "Yahoo Finance")
+    assert [i["publisher"] for i in items] == ["cnn.com via Yahoo Finance", "Yahoo Finance"]
+    assert parse_rss(rss(("C", "https://www.cnbc.com/z", "", "")), "CNBC")[0]["publisher"] == "CNBC"
+
+
 def test_parse_rss_rejects_non_xml():
     with pytest.raises(Exception):
         parse_rss(b"<html><body>blocked", "x")

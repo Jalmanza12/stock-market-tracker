@@ -15,6 +15,7 @@ from datetime import timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
+from urllib.parse import urlparse
 
 from .config import NEWS_PATH, RAW_DIR, STOCKS
 from .fetch import load_raw
@@ -65,6 +66,14 @@ def _iso(pub):
         return None
 
 
+def _publisher(link, feed_name):
+    """Aggregator feeds (Yahoo) carry other outlets' stories: name the real site, e.g. 'cnn.com via Yahoo Finance'."""
+    host = re.sub(r"^www\.", "", urlparse(link).hostname or "")
+    if feed_name == "Yahoo Finance" and host and not host.endswith("yahoo.com"):
+        return f"{host} via Yahoo Finance"
+    return feed_name
+
+
 def parse_rss(raw: bytes, publisher: str) -> list:
     """RSS 2.0 bytes -> list of headline dicts, in feed order. Raises on non-XML."""
     root = ET.fromstring(raw)
@@ -80,7 +89,7 @@ def parse_rss(raw: bytes, publisher: str) -> list:
         items.append({
             "title": title,
             "link": link,
-            "publisher": publisher,
+            "publisher": _publisher(link, publisher),
             "published": _iso(it.findtext("pubDate")),
             "summary": summary,
             "tickers": match_tickers(title + " " + summary),
