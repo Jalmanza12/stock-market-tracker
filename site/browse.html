@@ -13,33 +13,40 @@
 </head>
 <body>
 <header class="topnav"><div class="inner">
-  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt="">Stock Market Tracker</a>
+  <a class="brand" href="index.html"><img src="icons/icon-192.png" alt=""><span>Stock Market Tracker</span></a>
   <nav aria-label="Main">
     <a href="index.html">Today</a>
     <a href="browse.html" aria-current="page">Browse</a>
     <a href="trends.html">Trends</a>
   </nav>
   <span class="spacer"></span>
+  <span class="live-dot" id="live">Loading…</span>
   <button id="install-btn" type="button">Install app</button>
 </div></header>
 <main>
   <div id="offline-banner" class="banner">You are offline. Showing the last data this device loaded.</div>
-  <h1>Browse</h1>
-  <p class="sub" id="asof">Loading…</p>
+  <div class="page-head">
+    <div><h1>Browse</h1><p class="sub" id="asof">Loading…</p></div>
+  </div>
   <div id="root">
     <section class="card">
-      <h2>★ Your shortlist</h2>
+      <div class="card-head"><h2>★ Your shortlist</h2><p>Saved in this browser · stays after a reload</p></div>
       <div class="shortlist" id="shortlist"></div>
     </section>
     <section class="card">
-      <div class="controls">
-        <label>Search<input type="search" id="q" placeholder="Ticker or company name" autocomplete="off"></label>
-        <label>Sector<select id="f-sector"><option value="">All sectors</option></select></label>
-        <label>Daily move<select id="f-move"><option value="">All</option><option value="up">Gainers (▲)</option><option value="down">Losers (▼)</option></select></label>
-        <label>Min price ($)<input type="number" id="f-min" min="0" step="1" placeholder="0"></label>
-        <label>Sort by<select id="sort-col"></select></label>
-        <button class="btn" id="sort-dir" type="button" aria-label="Toggle sort direction">↓ High to low</button>
-        <label class="check"><input type="checkbox" id="f-starred"> Starred only</label>
+      <div class="toolbar">
+        <label class="field">Search<span class="search"><input type="search" id="q" placeholder="Ticker or company name" autocomplete="off" aria-label="Search by ticker or company name"></span></label>
+        <label class="field">Min price ($)<input type="number" id="f-min" min="0" step="1" placeholder="0"></label>
+        <span class="field">Daily move<span class="seg" id="f-move" role="group" aria-label="Daily move filter">
+          <button type="button" data-v="" aria-pressed="true">All</button><button type="button" data-v="up" aria-pressed="false">▲ Gainers</button><button type="button" data-v="down" aria-pressed="false">▼ Losers</button></span></span>
+        <span class="grow"></span>
+        <label class="field">Sort by<select id="sort-col"></select></label>
+        <span class="field">&nbsp;<button class="btn" id="sort-dir" type="button" aria-label="Toggle sort direction">↓ High to low</button></span>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="f-sector" role="group" aria-label="Sector filter"></div>
+        <span class="grow"></span>
+        <label class="check"><input type="checkbox" id="f-starred"> ★ Starred only</label>
         <button class="btn" id="reset" type="button">Reset</button>
       </div>
       <div class="table-wrap"><table id="table"></table></div>
