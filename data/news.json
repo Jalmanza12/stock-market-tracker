@@ -116,6 +116,73 @@
   ],
   "stocks": [
     {
+      "title": "Dow Jones Futures: Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-techs.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T11:13:08Z",
+      "summary": "Tech futures tumble as OpenAI news hits Anthropic, Nvidia on renewed AI fears. The jobs report looms.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
+      "link": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-04T11:00:01Z",
+      "summary": "The CEO drama grabbed the headlines, but Nvidia's own cash flow statement raises a bigger question about how the AI boom is being paid for.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Goldman Sachs Wealth Management Expands Secondaries Capabilities for Private Wealth Clients",
+      "link": "https://www.wealthmanagement.com/alternative-investments/goldman-sachs-wealth-management-expands-secondaries-capabilities-for-private-wealth-clients?.tsrc=rss",
+      "publisher": "wealthmanagement.com via Yahoo Finance",
+      "published": "2026-12-04T11:00:00Z",
+      "summary": "The firm is working with Templum to enhance and streamline its quarterly secondary platform.",
+      "tickers": [
+        "GS"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "From Amazon's Early Days to Building Brands in America",
+      "link": "https://finance.yahoo.com/small-business/articles/amazons-early-days-building-brands-110000577.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T11:00:00Z",
+      "summary": "Mitch Gould, founder of Nutritional Products International, reflects on a landmark $40 million Amazon purchase order and the business principles that continue to drive NPI's growth today.BOCA RATON, FL / ACCESS…",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion",
+      "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-04T10:53:00Z",
+      "summary": "Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue stalled at $50 billion. Here is who sells to OpenAI, how far…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-04T10:49:30Z",
+      "summary": "Oil prices extended losses as rising U.S. supplies eased concerns over Middle East disruptions.",
+      "tickers": [
+        "NVDA",
+        "AMZN"
+      ],
+      "rank": 5
+    },
+    {
       "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
       "link": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -124,7 +191,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "3 Canadian AI Stocks To Own In December 2026",
@@ -137,84 +204,7 @@
         "NVDA",
         "GOOGL"
       ],
-      "rank": 15
-    },
-    {
-      "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
-      "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-04T10:05:26Z",
-      "summary": "Key TakeawaysGoldman Sachs upgraded Micron to Buy from Neutral on Dec. 3 and cut its price target to $1,100 from $1,250, 45% above the Dec.",
-      "tickers": [
-        "GS"
-      ],
-      "rank": 4
-    },
-    {
-      "title": "1 Stat That Makes Apple Hard to Ignore This December",
-      "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-04T10:05:02Z",
-      "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
-      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-04T10:03:42Z",
-      "summary": "Recent disclosures from Anthropic (ANT) and Microsoft-backed (MSFT) OpenAI have led to encryption wa",
-      "tickers": [
-        "MSFT"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
-      "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-04T09:55:20Z",
-      "summary": "Alphabet's (GOOG, GOOGL) Google has bought millions of dollars' worth of political violence insuranc",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
-      "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-04T09:52:09Z",
-      "summary": "Robert Kiyosaki says the crash from his book Rich Dad's Prophecy has begun. In the real 1929 crash, $500,000 in the Dow fell to about $54,070 by 1932, and the Dow took until 1954 to get back to its peak.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
-      "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-04T09:50:00Z",
-      "summary": "Nvidia stock was falling after CEO Jensen Huang was criticized by Senate members. But it has more to do with the wider AI trade.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-04T09:47:48Z",
-      "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
-      "tickers": [
-        "WMT"
-      ],
-      "rank": 9
+      "rank": 16
     }
   ]
 }

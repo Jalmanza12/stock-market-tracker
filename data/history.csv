@@ -46,7 +46,7 @@ date,item_id,item,source,sector,price,previous_close,daily_change,daily_change_p
 2026-12-03,XOM,Exxon Mobil,yahoo,Energy,161.37,163.06,-1.69,-1.0364,8260764,162.94,161.06,2026-12-03
 2026-12-04,AAPL,Apple,yahoo,Technology,346.85,350.95,-4.1,-1.1683,33063171,349.45,343.72,2026-12-03
 2026-12-04,AMZN,Amazon,yahoo,Technology,258.78,262.47,-3.69,-1.4059,34560670,260.96,255.176,2026-12-03
-2026-12-04,BAC,Bank of America,yahoo,Financial,47.49,48.5,-1.01,-2.0825,39685155,47.83,47.01,2026-12-03
+2026-12-04,BAC,Bank of America,yahoo,Financial,47.49,48.5,-1.01,-2.0825,39685155,47.825,47.01,2026-12-03
 2026-12-04,COST,Costco,yahoo,Consumer,1095.26,1090.29,4.97,0.4558,1978343,1107.16,1083.96,2026-12-03
 2026-12-04,GOOGL,Alphabet,yahoo,Technology,291.71,291.63,0.08,0.0274,27535654,292.15,288.772,2026-12-03
 2026-12-04,GS,Goldman Sachs,yahoo,Financial,842.57,846.95,-4.38,-0.5171,1762774,848.48,830.8,2026-12-03
