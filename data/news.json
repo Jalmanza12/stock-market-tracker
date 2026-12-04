@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "publisher": "CNBC",
+      "published": "2026-12-04T06:03:37Z",
+      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "tickers": [],
+      "rank": 1
+    },
     {
       "title": "The big November jobs report will be released Friday. Here's what to expect",
       "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
@@ -12,25 +21,25 @@
       "published": "2026-12-03T21:28:10Z",
       "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
       "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
       "publisher": "CNBC",
-      "published": "2026-12-03T21:13:49Z",
+      "published": "2026-12-03T22:50:01Z",
       "summary": "Trump said the pair discussed the economy and the labor market.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
       "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
       "publisher": "CNBC",
-      "published": "2026-12-03T02:44:30Z",
+      "published": "2026-12-04T09:46:44Z",
       "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -39,7 +48,7 @@
       "published": "2026-12-02T15:25:52Z",
       "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -48,7 +57,7 @@
       "published": "2026-12-02T09:18:21Z",
       "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -57,7 +66,7 @@
       "published": "2026-12-02T08:28:24Z",
       "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -66,7 +75,7 @@
       "published": "2026-12-01T19:57:38Z",
       "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Job openings rose in October to highest level in more than two years",
@@ -75,7 +84,7 @@
       "published": "2026-12-01T17:01:17Z",
       "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
@@ -84,7 +93,7 @@
       "published": "2026-12-01T11:23:18Z",
       "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "South Korea exports more than double in November as chip shipments surge 265%",
@@ -93,7 +102,7 @@
       "published": "2026-12-01T08:27:32Z",
       "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -102,184 +111,110 @@
       "published": "2026-12-01T05:07:54Z",
       "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "publisher": "CNBC",
-      "published": "2026-11-30T11:06:32Z",
-      "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag",
-      "link": "https://www.benzinga.com/markets/private-markets/26/12/63857736/blackstone-sequoia-looking-to-lead-waymo-tender-at-140b-price-tag?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "publisher": "benzinga.com via Yahoo Finance",
-      "published": "2026-12-03T21:46:02Z",
-      "summary": "Waymo, the self-driving unit of Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOGL), is looking to raise money for an employee share sale that would value the company at approximately $140 billion. Sequoia Capital and…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "Update: Dow 7-Day Rally Ends as Nvidia Falls After CEO's Testimony",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-7-day-rally-ends-213817417.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:38:17Z",
-      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 3
-    },
-    {
-      "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-      "link": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:36:33Z",
-      "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks.…",
-      "tickers": [
-        "NVDA",
-        "BAC"
-      ],
-      "rank": 4
-    },
-    {
-      "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:36:06Z",
-      "summary": "The stock market held support as senators grilled Nvidia CEO Jensen Huang. Cybersecurity stocks soared on an encryption warning.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:31:49Z",
-      "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and Apple Inc. (NASDAQ:AAPL) ranked 6th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The…",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:30:29Z",
-      "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and JPMorgan Chase & Co. (NYSE:JPM) ranked 7th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The…",
-      "tickers": [
-        "JPM"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-      "link": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:25:31Z",
-      "summary": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance. Deirdre Bosa takes a closer look at Huang's public statement about computers loaded…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 1
-    },
-    {
-      "title": "What Makes Johnson & Johnson (JNJ) One of the Top Dow Jones Stocks in 2026?",
-      "link": "https://finance.yahoo.com/healthcare/articles/makes-johnson-johnson-jnj-one-212500273.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:23:39Z",
-      "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now, and Johnson & Johnson (NYSE:JNJ) ranked 10th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The…",
-      "tickers": [
-        "JNJ"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "How Many Shares of Johnson & Johnson, Gilead Sciences or Merck Pay $1,000 a Month in Dividends?",
-      "link": "https://www.tikr.com/blog/how-many-shares-of-johnson-johnson-gilead-sciences-or-merck-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-8ccg74gg&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-03T21:20:51Z",
-      "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes about 3,410 shares of Merck ($486,800), 2,239 shares of Johnson & Johnson ($591,900) or 3,659 shares of Gilead Sciences ($628,600). Merck is the…",
-      "tickers": [
-        "JNJ"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "How major US stock indexes fared Thursday 12/3/2026",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:20:14Z",
-      "summary": "stock market swung through an unsettled day of trading as Nvidia zigzagged after its CEO faced tough questions from senators on Capitol Hill.1% Thursday after veering between an early loss of 0.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "US Equity Markets Mixed After Nvidia CEO's Testimony, Crypto Concerns",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-nvidia-211828019.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:18:28Z",
-      "summary": "US equity indexes were mixed Thursday as investors weighed Nvidia (NVDA) CEO Jensen Huang's testimon",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:18:08Z",
-      "summary": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee.",
+      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+      "link": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-04T10:17:01Z",
+      "summary": "President Trump’s investment team bought shares of Nvidia and Micron in September.",
       "tickers": [
         "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-warns-nvidia-could-face-211532827.html?.tsrc=rss",
+      "title": "3 Canadian AI Stocks To Own In December 2026",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:15:32Z",
-      "summary": "Investing.com -- Nvidia faces a potentially important disclosure test, with its quarterly 10-Q filing due tomorrow and questions emerging over whether the company has enough time to incorporate newly developing risks…",
+      "published": "2026-12-04T10:13:05Z",
+      "summary": "AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to bring in external auditors for their models by year end,…",
+      "tickers": [
+        "MSFT",
+        "NVDA",
+        "GOOGL"
+      ],
+      "rank": 15
+    },
+    {
+      "title": "Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside",
+      "link": "https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-04T10:05:26Z",
+      "summary": "Key TakeawaysGoldman Sachs upgraded Micron to Buy from Neutral on Dec. 3 and cut its price target to $1,100 from $1,250, 45% above the Dec.",
+      "tickers": [
+        "GS"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "1 Stat That Makes Apple Hard to Ignore This December",
+      "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-04T10:05:02Z",
+      "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+      "tickers": [
+        "AAPL"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Market Chatter: Disclosures From Anthropic, OpenAI Led to US NSA's Encryption Warnings",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-disclosures-anthropic-openai-100342139.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T10:03:42Z",
+      "summary": "Recent disclosures from Anthropic (ANT) and Microsoft-backed (MSFT) OpenAI have led to encryption wa",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Market Chatter: Alphabet's Saudi Data Centers Secure Political Violence Insurance Ahead of Refinancing",
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-saudi-095520518.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T09:55:20Z",
+      "summary": "Alphabet's (GOOG, GOOGL) Google has bought millions of dollars' worth of political violence insuranc",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 18
+    },
+    {
+      "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+      "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-04T09:52:09Z",
+      "summary": "Robert Kiyosaki says the crash from his book Rich Dad's Prophecy has begun. In the real 1929 crash, $500,000 in the Dow fell to about $54,070 by 1932, and the Dow took until 1954 to get back to its peak.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 12
+      "rank": 7
     },
     {
-      "title": "The Walt Disney Company Board Appoints Doug McMillon as New Director",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html?.tsrc=rss",
+      "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
+      "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:15:00Z",
-      "summary": "BURBANK, Calif., December 03, 2026--The Walt Disney Company (NYSE: DIS) Board of Directors announced today that it has appointed Doug McMillon, former President and Chief Executive Officer of Walmart Inc., as a new…",
+      "published": "2026-12-04T09:50:00Z",
+      "summary": "Nvidia stock was falling after CEO Jensen Huang was criticized by Senate members. But it has more to do with the wider AI trade.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T09:47:48Z",
+      "summary": "Walmart (WMT) is allowing Flipkart employees to sell back shares in the Indian subsidiary, Bloomberg",
       "tickers": [
         "WMT"
       ],
-      "rank": 14
-    },
-    {
-      "title": "3M expands its collaboration with AWS to scale enterprise AI",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3m-expands-collaboration-aws-scale-211500570.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T21:15:00Z",
-      "summary": "3M (NYSE: MMM) and Amazon Web Services (AWS), an Amazon.com company (NASDAQ: AMZN), today announced a strategic collaboration to help accelerate 3M's AI transformation, including rolling out AWS Quick to 30,000…",
-      "tickers": [
-        "AMZN"
-      ],
-      "rank": 17
+      "rank": 9
     }
   ]
 }
