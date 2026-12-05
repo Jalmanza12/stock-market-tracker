@@ -116,15 +116,37 @@
   ],
   "stocks": [
     {
+      "title": "Costco's holiday momentum just left analysts impressed",
+      "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-05T03:33:00Z",
+      "summary": "Costco members spent more in November, and Wall Street expects the stock to keep rising.",
+      "tickers": [
+        "COST"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-05T03:14:35Z",
+      "summary": "Nvidia’s latest governance and export-control headaches have turned one of the market’s biggest AI champions into a source of fresh questions. When a giant like Nvidia faces probes into internal controls and chip…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
       "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
       "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-05T02:27:47Z",
+      "published": "2026-12-05T02:58:01Z",
       "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
@@ -135,7 +157,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
@@ -146,7 +168,7 @@
       "tickers": [
         "GS"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "Nvidia delays quarterly report over Huang’s affair",
@@ -157,7 +179,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
@@ -168,7 +190,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -179,7 +201,18 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 8
+      "rank": 10
+    },
+    {
+      "title": "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony",
+      "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-extends-losses.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-05T01:27:00Z",
+      "summary": "The stock closed at its lowest levels since the reinstatement of CEO Jensen Huang.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 11
     },
     {
       "title": "Why Amazon fits this portfolio manager's defensive strategy",
@@ -190,29 +223,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 9
-    },
-    {
-      "title": "Google reveals major deadline amid quantum risks",
-      "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-05T01:00:00Z",
-      "summary": "Websites have until March 15, 2027, to replace certificates that rely on the affected keys or face warnings in Chrome.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 17
-    },
-    {
-      "title": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-after-hours-nvidia-s-jensen-huang-on-another-capitol-hill-hot-seat-next-week/cN5JZ2ZR9sF?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-05T00:51:22Z",
-      "summary": "Nvidia CEO Jensen Huang is scheduled to attend a closed-door classified House Intelligence Committee session on December 10.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
+      "rank": 12
     }
   ]
 }
