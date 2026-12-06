@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "AI is changing the labor market — even if it’s not killing jobs",
+      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "publisher": "CNBC",
+      "published": "2026-12-05T13:00:01Z",
+      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "tickers": [],
+      "rank": 1
+    },
     {
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
       "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
@@ -12,7 +21,7 @@
       "published": "2026-12-04T13:57:27Z",
       "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -21,7 +30,7 @@
       "published": "2026-12-04T15:52:20Z",
       "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -30,7 +39,7 @@
       "published": "2026-12-04T06:03:37Z",
       "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "The big November jobs report will be released Friday. Here's what to expect",
@@ -39,7 +48,7 @@
       "published": "2026-12-03T21:28:10Z",
       "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -48,7 +57,7 @@
       "published": "2026-12-04T13:25:44Z",
       "summary": "Trump said the pair discussed the economy and the labor market.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
@@ -57,7 +66,7 @@
       "published": "2026-12-04T09:46:44Z",
       "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -66,7 +75,7 @@
       "published": "2026-12-02T15:25:52Z",
       "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -75,7 +84,7 @@
       "published": "2026-12-02T09:18:21Z",
       "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -84,7 +93,7 @@
       "published": "2026-12-02T08:28:24Z",
       "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -93,7 +102,7 @@
       "published": "2026-12-01T19:57:38Z",
       "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Job openings rose in October to highest level in more than two years",
@@ -102,128 +111,90 @@
       "published": "2026-12-01T17:01:17Z",
       "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "publisher": "CNBC",
-      "published": "2026-12-01T11:23:18Z",
-      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Costco's holiday momentum just left analysts impressed",
-      "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed?.tsrc=rss",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-05T03:33:00Z",
-      "summary": "Costco members spent more in November, and Wall Street expects the stock to keep rising.",
+      "published": "2026-12-06T02:03:00Z",
+      "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
       "tickers": [
-        "COST"
+        "AAPL",
+        "MSFT",
+        "GOOGL"
       ],
       "rank": 1
     },
     {
-      "title": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-031435599.html?.tsrc=rss",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-05T03:14:35Z",
-      "summary": "Nvidia’s latest governance and export-control headaches have turned one of the market’s biggest AI champions into a source of fresh questions. When a giant like Nvidia faces probes into internal controls and chip…",
+      "published": "2026-12-06T00:54:28Z",
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
       "tickers": [
         "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+      "link": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-05T02:58:01Z",
-      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "published": "2026-12-06T00:45:10Z",
+      "summary": "Our list of the 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027 ranks Constellation Energy Corporation (NASDAQ:CEG) sixth. Meeting new electricity demand requires substations, transmission…",
       "tickers": [
-        "NVDA"
+        "GOOGL"
       ],
-      "rank": 3
+      "rank": 17
     },
     {
-      "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-05T02:15:17Z",
-      "summary": "Alibaba Group Holding (NYSE:BABA) is shifting some AI hardware budgets from Nvidia chips to domestic suppliers after fresh US export controls. Chinese cloud and internet firms are reportedly reallocating orders toward…",
+      "title": "Goldman Sachs is facing a question investors want answered",
+      "link": "https://www.thestreet.com/investing/stocks/goldman-sachs-is-facing-a-question-investors-want-answered?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-06T00:17:00Z",
+      "summary": "Bank of America thinks the answer to a question on investors’ minds could decide where Goldman stock goes next.",
       "tickers": [
-        "NVDA"
-      ],
-      "rank": 4
-    },
-    {
-      "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/short-sellers-eyeing-goldman-sachs-014722604.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-05T01:47:22Z",
-      "summary": "We just published the list of the 10 Worst Dow Jones Stocks to Buy Right Now and The Goldman Sachs Group Inc. (NYSE:GS) ranked 8th on this list. During the first quarter of 2026, the Dow Jones Industrial Average index…",
-      "tickers": [
+        "BAC",
         "GS"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
+      "link": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-06T00:00:00Z",
+      "summary": "Which chain offers the cheapest gallon of milk and box of Cheerios? The cheapest and the most expensive are sort of the same.",
+      "tickers": [
+        "WMT"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-05T23:40:01Z",
+      "summary": "Amazon's new open-weight Ergo model is served on its own Trainium chips on AWS Bedrock, not Nvidia's.",
+      "tickers": [
+        "NVDA",
+        "AMZN"
       ],
       "rank": 7
     },
     {
-      "title": "Nvidia delays quarterly report over Huang’s affair",
-      "link": "https://uk.finance.yahoo.com/news/nvidia-delays-quarterly-report-over-013449566.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-05T01:34:49Z",
-      "summary": "Nvidia has delayed filing its quarterly report over the investigation into Jensen Huang’s affair with a senior executive.",
+      "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+      "link": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-05T23:24:02Z",
+      "summary": "Investors have turned to “safe” stocks in recent months.",
       "tickers": [
-        "NVDA"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-      "link": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/?.tsrc=rss",
-      "publisher": "cbsnews.com via Yahoo Finance",
-      "published": "2026-12-05T01:34:31Z",
-      "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
-      "tickers": [
-        "NVDA"
+        "COST"
       ],
       "rank": 9
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-05T01:29:08Z",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony",
-      "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-extends-losses.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-05T01:27:00Z",
-      "summary": "The stock closed at its lowest levels since the reinstatement of CEO Jensen Huang.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "Why Amazon fits this portfolio manager's defensive strategy",
-      "link": "https://www.thestreet.com/investing/why-amazon-and-ferguson-fit-this-portfolio-managers-defensive-strategy?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-05T01:25:19Z",
-      "summary": "The Gabelli Funds portfolio manager sees room for more market declines but says some individual businesses have qualities that can help them weather a weaker economy.",
-      "tickers": [
-        "AMZN"
-      ],
-      "rank": 12
     }
   ]
 }
