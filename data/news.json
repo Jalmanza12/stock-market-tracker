@@ -116,6 +116,51 @@
   ],
   "stocks": [
     {
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-06T03:14:50Z",
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+      "link": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-06T03:13:00Z",
+      "summary": "Jensen Huang told senators that an heir apparent named ten years ago would be \"precisely the wrong person today.\" Nvidia lost more than $1 trillion of market value while he was gone in November. Here is what that did…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+      "link": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-06T02:47:00Z",
+      "summary": "Bill Gates just warned AI will erase jobs. Dividends from three trash haulers pay him and his foundation about $1 million a day, and the foundation’s trust no longer owns a share of Microsoft.",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Bank of America delivers a clear 2027 message on Amazon stock",
+      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-06T02:37:00Z",
+      "summary": "A quiet cloud showcase hides a bold bet.",
+      "tickers": [
+        "AMZN",
+        "BAC"
+      ],
+      "rank": 4
+    },
+    {
       "title": "Apple, Google and Microsoft issue a rare warning on encryption",
       "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
@@ -126,18 +171,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "rank": 1
-    },
-    {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-06T00:54:28Z",
-      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
@@ -160,7 +194,7 @@
         "BAC",
         "GS"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
@@ -170,29 +204,6 @@
       "summary": "Which chain offers the cheapest gallon of milk and box of Cheerios? The cheapest and the most expensive are sort of the same.",
       "tickers": [
         "WMT"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-      "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-05T23:40:01Z",
-      "summary": "Amazon's new open-weight Ergo model is served on its own Trainium chips on AWS Bedrock, not Nvidia's.",
-      "tickers": [
-        "NVDA",
-        "AMZN"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
-      "link": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-05T23:24:02Z",
-      "summary": "Investors have turned to “safe” stocks in recent months.",
-      "tickers": [
-        "COST"
       ],
       "rank": 9
     }
