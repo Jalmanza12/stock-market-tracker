@@ -119,12 +119,46 @@
       "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
       "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-07T02:37:32Z",
+      "published": "2026-12-07T03:37:41Z",
       "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline.",
       "tickers": [
         "NVDA"
       ],
       "rank": 1
+    },
+    {
+      "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-07T03:10:32Z",
+      "summary": "Fundstrat’s Tom Lee believes crypto networks can move faster than banks.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Morgan Stanley resets Bank of America stock price target",
+      "link": "https://www.thestreet.com/investing/morgan-stanley-resets-bank-of-america-stock-price-target?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-07T02:47:00Z",
+      "summary": "The Wall Street giant sees a growing challenge for one of America’s biggest banks heading into 2027.",
+      "tickers": [
+        "BAC"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+      "link": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-07T02:46:43Z",
+      "summary": "J&J will outline its growth plans, and Sanofi will update investors after agreeing to buy Insmed for $41 billion.",
+      "tickers": [
+        "JNJ",
+        "LLY"
+      ],
+      "rank": 4
     },
     {
       "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
@@ -135,7 +169,7 @@
       "tickers": [
         "WMT"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "JPMorgan backs five European business services stocks for 2027",
@@ -146,7 +180,7 @@
       "tickers": [
         "JPM"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
@@ -157,7 +191,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
@@ -168,7 +202,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 12
+      "rank": 15
     },
     {
       "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
@@ -179,7 +213,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
@@ -190,7 +224,7 @@
       "tickers": [
         "WMT"
       ],
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
@@ -201,7 +235,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 8
+      "rank": 12
     },
     {
       "title": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
@@ -212,7 +246,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
@@ -223,40 +257,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 14
-    },
-    {
-      "title": "Goldman Warns of “Not Enough Data Center Shells” by 2028. Micron Has 75% of 2027 Sold",
-      "link": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-06T23:35:15Z",
-      "summary": "Key TakeawaysMicron stock fell 14% on Nov. 20, after a Goldman Sachs note warned of too many chips and too few data center buildings by 2028.",
-      "tickers": [
-        "GS"
-      ],
-      "rank": 16
-    },
-    {
-      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
-      "link": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-06T23:27:00Z",
-      "summary": "Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia’s CEO Jensen Huang heads back to Capitol Hill.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-06T23:15:17Z",
-      "summary": "With the Federal Reserve expected to lift interest rates again to tackle stubborn inflation, investors are being paid to care about cash flows. Expensive borrowing and higher discount rates can put pressure on richly…",
-      "tickers": [
-        "MSFT"
-      ],
-      "rank": 11
+      "rank": 17
     }
   ]
 }
