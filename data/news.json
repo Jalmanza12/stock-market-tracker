@@ -1,18 +1,27 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
     {
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "publisher": "CNBC",
+      "published": "2026-12-07T00:52:54Z",
+      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
       "title": "AI is changing the labor market — even if it’s not killing jobs",
       "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
       "publisher": "CNBC",
-      "published": "2026-12-05T13:00:01Z",
+      "published": "2026-12-06T15:06:45Z",
       "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
@@ -21,7 +30,7 @@
       "published": "2026-12-04T13:57:27Z",
       "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -30,7 +39,7 @@
       "published": "2026-12-04T15:52:20Z",
       "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -39,7 +48,7 @@
       "published": "2026-12-04T06:03:37Z",
       "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "The big November jobs report will be released Friday. Here's what to expect",
@@ -48,7 +57,7 @@
       "published": "2026-12-03T21:28:10Z",
       "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -57,7 +66,7 @@
       "published": "2026-12-04T13:25:44Z",
       "summary": "Trump said the pair discussed the economy and the labor market.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
@@ -66,7 +75,7 @@
       "published": "2026-12-04T09:46:44Z",
       "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -75,7 +84,7 @@
       "published": "2026-12-02T15:25:52Z",
       "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
@@ -84,7 +93,7 @@
       "published": "2026-12-02T09:18:21Z",
       "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -93,7 +102,7 @@
       "published": "2026-12-02T08:28:24Z",
       "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -102,110 +111,152 @@
       "published": "2026-12-01T19:57:38Z",
       "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Job openings rose in October to highest level in more than two years",
-      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "publisher": "CNBC",
-      "published": "2026-12-01T17:01:17Z",
-      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-06T03:14:50Z",
-      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "published": "2026-12-07T02:37:32Z",
+      "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline.",
       "tickers": [
         "NVDA"
       ],
       "rank": 1
     },
     {
-      "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
-      "link": "https://247wallst.com/investing/2026/12/05/it-would-be-precisely-the-wrong-person-today-jensen-huang-just-sent-nvidia-shareholders-a-message-about-who-runs-the-company-after-him-the-stock-lost-more-than-1-trillion-while-he-was-gone/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-06T03:13:00Z",
-      "summary": "Jensen Huang told senators that an heir apparent named ten years ago would be \"precisely the wrong person today.\" Nvidia lost more than $1 trillion of market value while he was gone in November. Here is what that did…",
+      "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-07T02:07:35Z",
+      "summary": "Walmart (NasdaqGS:WMT) is offering Flipkart employees a chance to sell vested shares back to the company as IPO timing remains uncertain. The retailer is reshaping Flipkart staff pay packages, shifting more value into…",
       "tickers": [
-        "NVDA"
+        "WMT"
       ],
       "rank": 2
     },
     {
-      "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
-      "link": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-06T02:47:00Z",
-      "summary": "Bill Gates just warned AI will erase jobs. Dividends from three trash haulers pay him and his foundation about $1 million a day, and the foundation’s trust no longer owns a share of Microsoft.",
+      "title": "JPMorgan backs five European business services stocks for 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-backs-five-european-business-020631711.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-07T02:06:31Z",
+      "summary": "Investing.com -- JPMorgan highlighted five European business services stocks as preferred investments for 2027, favouring companies with scope for margin improvement and opportunities to accelerate earnings through…",
       "tickers": [
-        "MSFT"
+        "JPM"
       ],
       "rank": 3
     },
     {
-      "title": "Bank of America delivers a clear 2027 message on Amazon stock",
-      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-06T02:37:00Z",
-      "summary": "A quiet cloud showcase hides a bold bet.",
+      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-07T02:01:58Z",
+      "summary": "The week's developments shed light on AI’s gaming influence in financial markets and space infrastructure to cybersecurity, creating fresh catalysts for investor attention.",
       "tickers": [
-        "AMZN",
-        "BAC"
+        "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
-      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-06T02:03:00Z",
-      "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
+      "title": "Elon Musk Calls SpaceX’s GPU Rental Offers ‘Eye-Wateringly High’ — Here’s What CRWV And NBIS Are Charging",
+      "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-07T01:53:57Z",
+      "summary": "CoreWeave lists Nvidia’s B300 at $18.80 per GPU-hour on demand, nearly double Nebius’s $9.50 rate.",
       "tickers": [
-        "AAPL",
-        "MSFT",
-        "GOOGL"
+        "NVDA"
       ],
-      "rank": 5
+      "rank": 12
     },
     {
-      "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
-      "link": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-06T00:45:10Z",
-      "summary": "Our list of the 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027 ranks Constellation Energy Corporation (NASDAQ:CEG) sixth. Meeting new electricity demand requires substations, transmission…",
+      "published": "2026-12-07T01:31:08Z",
+      "summary": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
       "tickers": [
-        "GOOGL"
+        "NVDA"
       ],
-      "rank": 17
+      "rank": 6
     },
     {
-      "title": "Goldman Sachs is facing a question investors want answered",
-      "link": "https://www.thestreet.com/investing/stocks/goldman-sachs-is-facing-a-question-investors-want-answered?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-06T00:17:00Z",
-      "summary": "Bank of America thinks the answer to a question on investors’ minds could decide where Goldman stock goes next.",
+      "title": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-07T01:07:17Z",
+      "summary": "Walmart has delivered strong multi year gains for shareholders, which puts a sharper spotlight on whether the current share price around US$126 is still in line with what its earnings can justify. Over the past 5 years…",
       "tickers": [
-        "BAC",
-        "GS"
+        "WMT"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-07T00:30:06Z",
+      "summary": "Investing.com-- U.S. stock index futures turned lower on Sunday evening as markets grappled with a deepening probe into Nvidia and growing caution over an upcoming interest rate hike by the Federal Reserve.",
+      "tickers": [
+        "NVDA"
       ],
       "rank": 8
     },
     {
-      "title": "Price Check: Milk and cereal at Walmart, Publix, Kroger, more",
-      "link": "https://www.thestreet.com/retail/price-check-milk-and-cereal-at-walmart-publix-kroger-more?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-06T00:00:00Z",
-      "summary": "Which chain offers the cheapest gallon of milk and box of Cheerios? The cheapest and the most expensive are sort of the same.",
+      "title": "Amazon Could Scrap NYC Warehouse Plans Over Mamdani's Bill. Bill Ackman: 'This Would Be Bad'",
+      "link": "https://finance.yahoo.com/economy/policy/articles/amazon-could-scrap-nyc-warehouse-003006714.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-07T00:30:06Z",
+      "summary": "Quick Read Billionaire investor Bill Ackman is warning that Amazon could pull back from New York City if Mayor Zohran Mamdani’s proposed Delivery Protection Act passes without changes. Amazon has paused plans for new…",
       "tickers": [
-        "WMT"
+        "AMZN"
       ],
       "rank": 9
+    },
+    {
+      "title": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
+      "link": "https://finance.yahoo.com/technology/ai/articles/zscaler-zs-unveils-ai-guard-001138553.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-07T00:11:38Z",
+      "summary": "Zscaler (NasdaqGS: ZS) introduced AI Guard, a real-time audio inspection tool for enterprise AI security. The product uses NVIDIA Nemotron 3.5 ASR to transcribe and inspect audio streams directly on Zscaler's platform.…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Goldman Warns of “Not Enough Data Center Shells” by 2028. Micron Has 75% of 2027 Sold",
+      "link": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-06T23:35:15Z",
+      "summary": "Key TakeawaysMicron stock fell 14% on Nov. 20, after a Goldman Sachs note warned of too many chips and too few data center buildings by 2028.",
+      "tickers": [
+        "GS"
+      ],
+      "rank": 16
+    },
+    {
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+      "link": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-06T23:27:00Z",
+      "summary": "Futures are staying, 23-hour trading starts for five exchanges, the Fed meets, and Nvidia’s CEO Jensen Huang heads back to Capitol Hill.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-06T23:15:17Z",
+      "summary": "With the Federal Reserve expected to lift interest rates again to tackle stubborn inflation, investors are being paid to care about cash flows. Expensive borrowing and higher discount rates can put pressure on richly…",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 11
     }
   ]
 }
