@@ -1,8 +1,8 @@
 {
-  "run_time": "2026-12-07T03:47:53Z",
-  "run_date": "2026-12-07",
+  "run_time": "2026-12-08T07:16:18Z",
+  "run_date": "2026-12-08",
   "first_run_date": "2026-12-01",
-  "days_with_success": 7,
+  "days_with_success": 8,
   "items": 15,
   "new_today": [],
   "gone_today": [],
@@ -22,7 +22,7 @@
     {
       "name": "yahoo_news",
       "ok": true,
-      "count": 20,
+      "count": 19,
       "error": null
     }
   ]
