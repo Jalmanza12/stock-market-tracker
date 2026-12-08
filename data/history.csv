@@ -117,5 +117,5 @@ date,item_id,item,source,sector,price,previous_close,daily_change,daily_change_p
 2026-12-08,MSFT,Microsoft,yahoo,Technology,458.57,450.0,8.57,1.9044,21706517,460.17,450.52,2026-12-07
 2026-12-08,NVDA,NVIDIA,yahoo,Technology,130.87,138.81,-7.94,-5.72,327375715,132.46,126.54,2026-12-07
 2026-12-08,V,Visa,yahoo,Financial,433.56,430.97,2.59,0.601,4022390,438.12,433.17,2026-12-07
-2026-12-08,WMT,Walmart,yahoo,Consumer,125.72,126.76,-1.04,-0.8204,21889071,128.45,125.49,2026-12-07
+2026-12-08,WMT,Walmart,yahoo,Consumer,125.72,126.76,-1.04,-0.8204,21889071,128.45,125.48,2026-12-07
 2026-12-08,XOM,Exxon Mobil,yahoo,Energy,162.15,162.3,-0.15,-0.0924,9695268,164.9,161.965,2026-12-07
