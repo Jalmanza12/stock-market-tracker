@@ -116,6 +116,62 @@
   ],
   "stocks": [
     {
+      "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
+      "link": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-09T06:50:28Z",
+      "summary": "NVDA has tumbled nearly 15% already this month, taking its year-to-date fall to 30%.",
+      "tickers": [
+        "NVDA",
+        "JPM"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
+      "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-09T06:50:02Z",
+      "summary": "While most people focus on what Jensen Huang's return means for chip stocks, the implications for the healthcare sector should not be overlooked.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-09T05:59:00Z",
+      "summary": "Microsoft, McDonald's, Parker-Hannifin and Stratus are included in this Analyst Blog.",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
+      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-09T05:58:55Z",
+      "summary": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "publisher": "benzinga.com via Yahoo Finance",
+      "published": "2026-12-09T05:58:20Z",
+      "summary": "U.S. stock futures are sliding early Wednesday, led by a pullback in technology stocks, as Wall Street braces for the Federal Reserve’s final interest rate decision of 2026, Nvidia Corp.’s (NASDAQ:NVDA) deadline to…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 7
+    },
+    {
       "title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
       "link": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss",
       "publisher": "stocktwits.com via Yahoo Finance",
@@ -124,7 +180,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 1
+      "rank": 8
     },
     {
       "title": "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
@@ -138,6 +194,17 @@
       "rank": 20
     },
     {
+      "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-09T05:06:00Z",
+      "summary": "Palo Alto Networks and JPMorgan have been highlighted in this Investment Ideas article.",
+      "tickers": [
+        "JPM"
+      ],
+      "rank": 19
+    },
+    {
       "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
       "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
@@ -146,7 +213,7 @@
       "tickers": [
         "AAPL"
       ],
-      "rank": 2
+      "rank": 9
     },
     {
       "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
@@ -157,7 +224,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 3
+      "rank": 10
     },
     {
       "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
@@ -168,7 +235,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 11
     },
     {
       "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
@@ -179,7 +246,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 5
+      "rank": 12
     },
     {
       "title": "Wall Street turns defensive as further Fed rate hikes loom",
@@ -190,62 +257,7 @@
       "tickers": [
         "GS"
       ],
-      "rank": 7
-    },
-    {
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-09T03:41:02Z",
-      "summary": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
-      "link": "https://www.thestreet.com/investing/amazon-joins-a-10-billion-bet-on-elon-musks-biggest-rival?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-09T03:33:00Z",
-      "summary": "Jeff Bezos’ latest milestone could have far-reaching implications for America’s internet market.",
-      "tickers": [
-        "AMZN"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Morningstar (MORN) Could Be 4% Undervalued Following Its AI Push",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morningstar-morn-could-4-undervalued-031438604.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-09T03:14:38Z",
-      "summary": "Morningstar (MORN) just pushed deeper into AI, allowing Direct Advisory Suite and Advisor Workstation users to tap Morningstar research through platforms like Claude, ChatGPT and Microsoft Copilot via new MCP…",
-      "tickers": [
-        "MSFT"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-09T03:13:01Z",
-      "summary": "Why Fiserv’s Walmart Pay by Bank launch matters for investors Fiserv (FISV) has rolled out a real time Pay by Bank feature with Walmart, letting shoppers pay directly from their bank accounts in the retailer’s app and…",
-      "tickers": [
-        "WMT"
-      ],
-      "rank": 13
-    },
-    {
-      "title": "NET Stock Falls In Overnight Trade: Apple Services Report Disruption, Outage Rumors Swirl — But Cloudflare Says No Widespread Outage",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-09T02:23:46Z",
-      "summary": "Several Apple services, including App Store and Apple TV, face issues late Tuesday.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 18
+      "rank": 14
     }
   ]
 }
