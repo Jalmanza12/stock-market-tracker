@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "publisher": "CNBC",
+      "published": "2026-12-09T22:59:12Z",
+      "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "publisher": "CNBC",
+      "published": "2026-12-09T21:38:45Z",
+      "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "tickers": [],
+      "rank": 2
+    },
+    {
+      "title": "Here is what changed in the new Fed statement",
+      "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+      "publisher": "CNBC",
+      "published": "2026-12-09T19:17:00Z",
+      "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+      "tickers": [],
+      "rank": 3
+    },
+    {
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "publisher": "CNBC",
+      "published": "2026-12-09T17:41:15Z",
+      "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+      "tickers": [],
+      "rank": 4
+    },
     {
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
       "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
@@ -12,7 +48,7 @@
       "published": "2026-12-09T03:15:59Z",
       "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
       "tickers": [],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -21,7 +57,7 @@
       "published": "2026-12-09T02:19:47Z",
       "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
       "tickers": [],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -30,7 +66,7 @@
       "published": "2026-12-08T14:32:57Z",
       "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
       "tickers": [],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Peterson: Why this could be the last boring Fed meeting",
@@ -39,7 +75,7 @@
       "published": "2026-12-08T16:05:05Z",
       "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
       "tickers": [],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
@@ -48,7 +84,7 @@
       "published": "2026-12-07T00:52:54Z",
       "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
       "tickers": [],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "AI is changing the labor market — even if it’s not killing jobs",
@@ -57,7 +93,7 @@
       "published": "2026-12-06T15:06:45Z",
       "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
       "tickers": [],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
@@ -66,7 +102,7 @@
       "published": "2026-12-04T13:57:27Z",
       "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
       "tickers": [],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -75,189 +111,119 @@
       "published": "2026-12-04T15:52:20Z",
       "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
       "tickers": [],
-      "rank": 8
-    },
-    {
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "publisher": "CNBC",
-      "published": "2026-12-04T06:03:37Z",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "tickers": [],
-      "rank": 9
-    },
-    {
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "publisher": "CNBC",
-      "published": "2026-12-03T21:28:10Z",
-      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "tickers": [],
-      "rank": 10
-    },
-    {
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "publisher": "CNBC",
-      "published": "2026-12-04T13:25:44Z",
-      "summary": "Trump said the pair discussed the economy and the labor market.",
-      "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "publisher": "CNBC",
-      "published": "2026-12-04T09:46:44Z",
-      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "‘Months Of Scrutiny And Headline Risks’: JPMorgan Reportedly Maintains Underweight On NVDA Stock — Analyst Flags Financial Risks Building",
-      "link": "https://stocktwits.com/news-articles/markets/equity/months-of-scrutiny-and-headline-risks-jp-morgan-reportedly-maintains-underweight-on-nvda-stock-analyst-flags-financial-risks-building/cN5jVJyR9vF?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-09T06:50:28Z",
-      "summary": "NVDA has tumbled nearly 15% already this month, taking its year-to-date fall to 30%.",
+      "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
+      "link": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
+      "publisher": "retail-insight-network.com via Yahoo Finance",
+      "published": "2026-12-10T09:29:56Z",
+      "summary": "Prime members receive free same-day delivery on grocery orders above $25, and non-Prime customers can use the service for an additional fee.",
       "tickers": [
-        "NVDA",
-        "JPM"
+        "AMZN"
       ],
       "rank": 1
     },
     {
-      "title": "Jensen Huang Is Back at Nvidia. These Stocks Could Be Surprise Winners.",
-      "link": "https://www.fool.com/investing/2026/12/09/jensen-huang-is-back-at-nvidia-these-stocks-could-be-surprise-winners/?.tsrc=rss",
+      "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
+      "link": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-09T06:50:02Z",
-      "summary": "While most people focus on what Jensen Huang's return means for chip stocks, the implications for the healthcare sector should not be overlooked.",
+      "published": "2026-12-10T09:15:02Z",
+      "summary": "Nvidia shares sank after CEO Jensen Huang testified before Congress and reports the company may delay its 10-Q filing.",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
+      "link": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T09:00:00Z",
+      "summary": "AMSTERDAM, December 10, 2026--Management and technology consultancy BearingPoint has acquired Crimson, a UK-based specialist Microsoft consultancy headquartered in Birmingham, from Nash Squared. The acquisition…",
+      "tickers": [
+        "MSFT"
       ],
       "rank": 3
     },
     {
-      "title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-microsoft-055900959.html?.tsrc=rss",
+      "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T05:59:00Z",
-      "summary": "Microsoft, McDonald's, Parker-Hannifin and Stratus are included in this Analyst Blog.",
+      "published": "2026-12-10T08:49:44Z",
+      "summary": "Investing.com - European equities retreated on Thursday, swiftly surrendering the prior session’s hard-won rebound as a hawkish interest rate roadmap from the U.S. Federal Reserve and fresh governance disclosures from…",
       "tickers": [
-        "MSFT"
+        "NVDA"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
+      "link": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-10T08:35:02Z",
+      "summary": "Investors should weigh Amazon's strength in e-commerce and the cloud against its massive capital expenditures.",
+      "tickers": [
+        "AMZN"
       ],
       "rank": 5
     },
     {
-      "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-this-nuclear-energy-stock-offloads-technology-shares/cN5jmv6R9vj?.tsrc=rss",
+      "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+      "link": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
       "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-09T05:58:55Z",
-      "summary": "ARK Investment Management bought shares in X-Energy worth $1.3 million even as it sold off shares in multiple technology companies, including Nvidia, Meta Platforms and CrowdStrike.",
+      "published": "2026-12-10T08:34:25Z",
+      "summary": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price.",
       "tickers": [
-        "NVDA"
+        "AAPL"
       ],
       "rank": 6
     },
     {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63982008/stock-market-will-sp-500-open-up-or-down-today-91?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "publisher": "benzinga.com via Yahoo Finance",
-      "published": "2026-12-09T05:58:20Z",
-      "summary": "U.S. stock futures are sliding early Wednesday, led by a pullback in technology stocks, as Wall Street braces for the Federal Reserve’s final interest rate decision of 2026, Nvidia Corp.’s (NASDAQ:NVDA) deadline to…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "GRRR Stock In Focus: Gorilla Technology Reportedly Seeks $1.7B For Nvidia Chips, India AI Rollout",
-      "link": "https://stocktwits.com/news-articles/markets/equity/grrr-stock-gorilla-technology-nvidia-chips-india-ai-rollout-funding/cN5jmqPR9vS?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-09T05:53:04Z",
-      "summary": "Morgan Stanley is arranging the proposed loan to expand Gorilla Technology’s India AI project.",
+      "title": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T08:30:00Z",
+      "summary": "MUMBAI, India, December 10, 2026--LTM today announced that it has been named a Leader across all three quadrants in the ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. report.",
       "tickers": [
         "NVDA"
       ],
       "rank": 8
     },
     {
-      "title": "What Is DoorDash (DASH) Planning With Drone Delivery In 50 U.S. Communities?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/doordash-dash-planning-drone-delivery-054217116.html?.tsrc=rss",
+      "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+      "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T05:42:17Z",
-      "summary": "DoorDash (NasdaqGS:DASH) and Alphabet subsidiary Wing plan to expand drone delivery to 50 U.S. communities by 2027. The partners intend to target major metropolitan areas, with services covering food, grocery, and…",
+      "published": "2026-12-10T08:15:00Z",
+      "summary": "Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a long-term renewable energy agreement with Google.",
       "tickers": [
         "GOOGL"
       ],
-      "rank": 20
+      "rank": 16
     },
     {
-      "title": "Zacks Investment Ideas feature highlights: Palo Alto Networks and JPMorgan",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-050600503.html?.tsrc=rss",
+      "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T05:06:00Z",
-      "summary": "Palo Alto Networks and JPMorgan have been highlighted in this Investment Ideas article.",
+      "published": "2026-12-10T08:12:56Z",
+      "summary": "Fervo Energy (FRVO) is back in focus after its appearance at the Melius Research Conference on 9 December 2026. This follows shortly after fresh operational milestones and a new long-term contract with Google. Fervo…",
       "tickers": [
-        "JPM"
+        "GOOGL"
       ],
-      "rank": 19
+      "rank": 17
     },
     {
-      "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-09T04:54:00Z",
-      "summary": "Berkshire Hathaway, and Apple have been highlighted in this Value Investor article.",
+      "title": "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-cuts-jensen-huang-odds-nvidia-ceo-sees-decision-within-4-weeks/cN5ZwhSR9Dy?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-10T08:04:37Z",
+      "summary": "Ives said Huang cannot remain CEO if investigators find he knew restricted Blackwell chips were reaching China.",
       "tickers": [
-        "AAPL"
+        "NVDA"
       ],
       "rank": 9
-    },
-    {
-      "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-09T04:25:59Z",
-      "summary": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-      "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-09T04:21:08Z",
-      "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-09T04:05:55Z",
-      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Wall Street turns defensive as further Fed rate hikes loom",
-      "link": "https://investorshub.advfn.com/market-news/article/41500/wall-street-defensive-stocks-fed-rate-hikes-2027?.tsrc=rss",
-      "publisher": "investorshub.advfn.com via Yahoo Finance",
-      "published": "2026-12-09T04:00:00Z",
-      "summary": "Wall Street turns defensive as further Fed rate hikes loomKey highlights Goldman Sachs prime brokerage data suggests institutional investor positioning is approaching levels rarely seen over the past five years.…",
-      "tickers": [
-        "GS"
-      ],
-      "rank": 14
     }
   ]
 }
