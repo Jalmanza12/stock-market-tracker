@@ -116,6 +116,40 @@
   ],
   "stocks": [
     {
+      "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-10T10:25:02Z",
+      "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
+      "tickers": [
+        "AAPL",
+        "AMZN"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
+      "link": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "publisher": "investorshub.advfn.com via Yahoo Finance",
+      "published": "2026-12-10T09:57:31Z",
+      "summary": "US equity futures declined on Thursday as investors assessed the Federal Reserve’s latest interest rate increase, regulatory developments involving Nvidia (NASDAQ:NVDA) and upcoming inflation data. Meanwhile,…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Nvidia flags \"material\" fines; Warsh comments; CPI ahead - what’s moving markets",
+      "link": "https://finance.yahoo.com/news/nvidia-flags-material-fines-warsh-093458104.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T09:34:58Z",
+      "summary": "Investing.com - U.S. equity futures fall, dragged down by technology stocks, as investors parse a Federal Reserve interest rate hike and ongoing turmoil at Nvidia. The chip titan’s CEO Jensen Huang is due to make yet…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 4
+    },
+    {
       "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
       "link": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
       "publisher": "retail-insight-network.com via Yahoo Finance",
@@ -124,7 +158,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
@@ -135,7 +169,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
@@ -146,7 +180,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
@@ -157,7 +191,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
@@ -168,7 +202,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
@@ -179,51 +213,7 @@
       "tickers": [
         "AAPL"
       ],
-      "rank": 6
-    },
-    {
-      "title": "LTM Named a Leader Across All Three Quadrants in ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. Report",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ltm-named-leader-across-three-083000104.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T08:30:00Z",
-      "summary": "MUMBAI, India, December 10, 2026--LTM today announced that it has been named a Leader across all three quadrants in the ISG Provider Lens® NVIDIA Ecosystem 2026 U.S. report.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-      "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T08:15:00Z",
-      "summary": "Sumitomo and TEPCO Renewable Power are upgrading 16 Japanese hydropower plants backed by a long-term renewable energy agreement with Google.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 16
-    },
-    {
-      "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T08:12:56Z",
-      "summary": "Fervo Energy (FRVO) is back in focus after its appearance at the Melius Research Conference on 9 December 2026. This follows shortly after fresh operational milestones and a new long-term contract with Google. Fervo…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 17
-    },
-    {
-      "title": "Dan Ives Cuts Jensen Huang’s Odds Of Staying Nvidia CEO To 70% — Sees A Decision Within 4 Weeks",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-cuts-jensen-huang-odds-nvidia-ceo-sees-decision-within-4-weeks/cN5ZwhSR9Dy?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-10T08:04:37Z",
-      "summary": "Ives said Huang cannot remain CEO if investigators find he knew restricted Blackwell chips were reaching China.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 9
+      "rank": 10
     }
   ]
 }
