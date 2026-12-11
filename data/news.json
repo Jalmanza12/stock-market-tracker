@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "publisher": "CNBC",
+      "published": "2026-12-10T19:51:51Z",
+      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "publisher": "CNBC",
+      "published": "2026-12-10T22:57:36Z",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "tickers": [],
+      "rank": 2
+    },
+    {
+      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "publisher": "CNBC",
+      "published": "2026-12-10T12:52:50Z",
+      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
+      "tickers": [],
+      "rank": 3
+    },
+    {
+      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "publisher": "CNBC",
+      "published": "2026-12-10T16:51:27Z",
+      "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+      "tickers": [],
+      "rank": 4
+    },
     {
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
       "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
@@ -12,7 +48,7 @@
       "published": "2026-12-09T22:59:12Z",
       "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
       "tickers": [],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
@@ -21,7 +57,7 @@
       "published": "2026-12-09T21:38:45Z",
       "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
       "tickers": [],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Here is what changed in the new Fed statement",
@@ -30,7 +66,7 @@
       "published": "2026-12-09T19:17:00Z",
       "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
       "tickers": [],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
@@ -39,7 +75,7 @@
       "published": "2026-12-09T17:41:15Z",
       "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
       "tickers": [],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -48,7 +84,7 @@
       "published": "2026-12-09T03:15:59Z",
       "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
       "tickers": [],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -57,7 +93,7 @@
       "published": "2026-12-09T02:19:47Z",
       "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
       "tickers": [],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -66,7 +102,7 @@
       "published": "2026-12-08T14:32:57Z",
       "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
       "tickers": [],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "Peterson: Why this could be the last boring Fed meeting",
@@ -75,145 +111,110 @@
       "published": "2026-12-08T16:05:05Z",
       "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
       "tickers": [],
-      "rank": 8
-    },
-    {
-      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "publisher": "CNBC",
-      "published": "2026-12-07T00:52:54Z",
-      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-      "tickers": [],
-      "rank": 9
-    },
-    {
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "publisher": "CNBC",
-      "published": "2026-12-06T15:06:45Z",
-      "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "tickers": [],
-      "rank": 10
-    },
-    {
-      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "publisher": "CNBC",
-      "published": "2026-12-04T13:57:27Z",
-      "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-      "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "publisher": "CNBC",
-      "published": "2026-12-04T15:52:20Z",
-      "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
-      "link": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-10T10:25:02Z",
-      "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
-      "tickers": [
-        "AAPL",
-        "AMZN"
-      ],
-      "rank": 2
-    },
-    {
-      "title": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
-      "link": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "publisher": "investorshub.advfn.com via Yahoo Finance",
-      "published": "2026-12-10T09:57:31Z",
-      "summary": "US equity futures declined on Thursday as investors assessed the Federal Reserve’s latest interest rate increase, regulatory developments involving Nvidia (NASDAQ:NVDA) and upcoming inflation data. Meanwhile,…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 3
-    },
-    {
-      "title": "Nvidia flags \"material\" fines; Warsh comments; CPI ahead - what’s moving markets",
-      "link": "https://finance.yahoo.com/news/nvidia-flags-material-fines-warsh-093458104.html?.tsrc=rss",
+      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-10T09:34:58Z",
-      "summary": "Investing.com - U.S. equity futures fall, dragged down by technology stocks, as investors parse a Federal Reserve interest rate hike and ongoing turmoil at Nvidia. The chip titan’s CEO Jensen Huang is due to make yet…",
+      "published": "2026-12-11T10:54:11Z",
+      "summary": "Microsoft Warns Businesses to Patch Internet-Facing Servers Immediately",
       "tickers": [
-        "NVDA"
+        "MSFT"
       ],
       "rank": 4
     },
     {
-      "title": "Amazon widens same-day grocery delivery to 3,000-plus US cities and towns",
-      "link": "https://www.retail-insight-network.com/news/amazon-widens-same-day-grocery-delivery/?.tsrc=rss",
-      "publisher": "retail-insight-network.com via Yahoo Finance",
-      "published": "2026-12-10T09:29:56Z",
-      "summary": "Prime members receive free same-day delivery on grocery orders above $25, and non-Prime customers can use the service for an additional fee.",
+      "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good?",
+      "link": "https://www.fool.com/investing/2026/12/11/what-happens-to-nvidia-stock-if-jensen-huang-leaves-for-good/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-11T10:50:02Z",
+      "summary": "Nvidia lost its CEO and got him back within 11 days. Here is how to think about the shares if the board loses him again.",
       "tickers": [
-        "AMZN"
+        "NVDA"
       ],
       "rank": 5
     },
     {
-      "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
-      "link": "https://www.fool.com/investing/2026/12/10/buy-nvidia-dip-jensen-huang-congressional-hearing-noise-delayed-filing-change-ai-bull-case/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-10T09:15:02Z",
-      "summary": "Nvidia shares sank after CEO Jensen Huang testified before Congress and reports the company may delay its 10-Q filing.",
+      "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T10:38:05Z",
+      "summary": "Asian stock markets declined on Friday, as traders weighed reports that Nvidia (NVDA)-backed datac",
       "tickers": [
         "NVDA"
       ],
       "rank": 6
     },
     {
-      "title": "BearingPoint strengthens Microsoft capabilities with acquisition of UK consultancy Crimson",
-      "link": "https://finance.yahoo.com/technology/articles/bearingpoint-strengthens-microsoft-capabilities-acquisition-090000204.html?.tsrc=rss",
+      "title": "Goldman Sachs (GS) CEO Joins White House AI Cyber Roundtable",
+      "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-gs-ceo-joins-101512976.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-10T09:00:00Z",
-      "summary": "AMSTERDAM, December 10, 2026--Management and technology consultancy BearingPoint has acquired Crimson, a UK-based specialist Microsoft consultancy headquartered in Birmingham, from Nash Squared. The acquisition…",
+      "published": "2026-12-11T10:15:12Z",
+      "summary": "Goldman Sachs Group (NYSE:GS) CEO David Solomon joined a White House AI task force cyber roundtable focused on financial infrastructure security. The Washington D.C. session brought together bank executives, technology…",
       "tickers": [
-        "MSFT"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T08:49:44Z",
-      "summary": "Investing.com - European equities retreated on Thursday, swiftly surrendering the prior session’s hard-won rebound as a hawkish interest rate roadmap from the U.S. Federal Reserve and fresh governance disclosures from…",
-      "tickers": [
-        "NVDA"
+        "GS"
       ],
       "rank": 8
     },
     {
-      "title": "Is Buying Amazon Stock Now a Brilliant Move or a Disaster Waiting to Happen?",
-      "link": "https://www.fool.com/investing/2026/12/10/is-buying-amazon-stock-now-a-brilliant-move-or-a-disaster-waiting-to-happen/?.tsrc=rss",
+      "title": "Amazon Wants to Challenge Nvidia With Its AI Chip. Is This a Winning Strategy?",
+      "link": "https://www.fool.com/investing/2026/12/11/amazon-wants-to-challenge-nvidia-with-its-ai-chip-is-this-a-winning-strategy/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-10T08:35:02Z",
-      "summary": "Investors should weigh Amazon's strength in e-commerce and the cloud against its massive capital expenditures.",
+      "published": "2026-12-11T10:06:01Z",
+      "summary": "Amazon's rapidly growing chip business is encouraging, but what ultimately matters to shareholders is the financial value it creates.",
       "tickers": [
+        "NVDA",
         "AMZN"
       ],
       "rank": 9
     },
     {
-      "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
-      "link": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-10T08:34:25Z",
-      "summary": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price.",
+      "title": "Market Chatter: Nvidia-Linked Megaspeed Carried Out Business Dealings With Shuwei Shao Despite Rejecting Involvement",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-linked-megaspeed-100040167.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T10:00:40Z",
+      "summary": "Nvidia-linked (NVDA) Megaspeed denied any business connection with Chinese businessman Shuwei Shao,",
       "tickers": [
-        "AAPL"
+        "NVDA"
       ],
       "rank": 10
+    },
+    {
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "publisher": "benzinga.com via Yahoo Finance",
+      "published": "2026-12-11T09:59:38Z",
+      "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and…",
+      "tickers": [
+        "MSFT",
+        "NVDA"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T09:32:09Z",
+      "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to…",
+      "tickers": [
+        "BAC"
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Nvidia’s 10-Q Filing With No Retrospective Change, Strong Broadcom Report Soothed AI Investors This Week",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-11T09:24:30Z",
+      "summary": "Nvidia kept its previously reported figures intact, according to the 10-Q filed after a delay on Wednesday, providing some relief to investors.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 14
     }
   ]
 }
