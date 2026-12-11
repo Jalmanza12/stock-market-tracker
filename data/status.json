@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-11T11:06:57Z",
+  "run_time": "2026-12-11T11:47:55Z",
   "run_date": "2026-12-11",
   "first_run_date": "2026-12-01",
   "days_with_success": 11,
@@ -22,7 +22,7 @@
     {
       "name": "yahoo_news",
       "ok": true,
-      "count": 16,
+      "count": 20,
       "error": null
     }
   ]
