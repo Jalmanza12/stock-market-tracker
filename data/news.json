@@ -116,6 +116,17 @@
   ],
   "stocks": [
     {
+      "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
+      "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-12T11:22:41Z",
+      "summary": "Key TakeawaysThe Verge’s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight…",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 14
+    },
+    {
       "title": "Should You Buy Mastercard Stock With $10,000 in December?",
       "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -124,7 +135,7 @@
       "tickers": [
         "MA"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Costco Isn’t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score",
@@ -135,7 +146,7 @@
       "tickers": [
         "COST"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "GLP 1 Drug Stocks to Watch After Eli Lilly Foundayo Approval",
@@ -146,7 +157,18 @@
       "tickers": [
         "LLY"
       ],
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
+      "link": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-12T11:05:42Z",
+      "summary": "Key TakeawaysGoogle’s Gemini glasses went on sale Dec. 10 starting at $395, in frames from Warby Parker and Gentle Monster, a week after Snap began shipping its $2,195 Specs.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 19
     },
     {
       "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
@@ -157,7 +179,7 @@
       "tickers": [
         "BAC"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
@@ -168,7 +190,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
@@ -179,7 +201,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "There’s No Derailing the AI Revolution - Here’s Why",
@@ -190,7 +212,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
@@ -201,18 +223,7 @@
       "tickers": [
         "AAPL"
       ],
-      "rank": 11
-    },
-    {
-      "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
-      "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-12T08:36:09Z",
-      "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 13
+      "rank": 12
     }
   ]
 }
