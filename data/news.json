@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "publisher": "CNBC",
+      "published": "2026-12-11T20:37:45Z",
+      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "tickers": [],
+      "rank": 1
+    },
     {
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
       "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
@@ -12,7 +21,7 @@
       "published": "2026-12-10T19:51:51Z",
       "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -21,7 +30,7 @@
       "published": "2026-12-10T22:57:36Z",
       "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -30,7 +39,7 @@
       "published": "2026-12-10T12:52:50Z",
       "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -39,7 +48,7 @@
       "published": "2026-12-10T16:51:27Z",
       "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
@@ -48,7 +57,7 @@
       "published": "2026-12-09T22:59:12Z",
       "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
@@ -57,7 +66,7 @@
       "published": "2026-12-09T21:38:45Z",
       "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Here is what changed in the new Fed statement",
@@ -66,7 +75,7 @@
       "published": "2026-12-09T19:17:00Z",
       "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
@@ -75,7 +84,7 @@
       "published": "2026-12-09T17:41:15Z",
       "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -84,7 +93,7 @@
       "published": "2026-12-09T03:15:59Z",
       "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -93,7 +102,7 @@
       "published": "2026-12-09T02:19:47Z",
       "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -102,129 +111,108 @@
       "published": "2026-12-08T14:32:57Z",
       "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Peterson: Why this could be the last boring Fed meeting",
-      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "publisher": "CNBC",
-      "published": "2026-12-08T16:05:05Z",
-      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
-      "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-rise%2C-oil.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:37:38Z",
-      "summary": "The stock market dived, flashing bearish signals in a day two Fed reaction. Nvidia neared lows while recent buys faltered.",
+      "title": "Should You Buy Mastercard Stock With $10,000 in December?",
+      "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-12T11:18:01Z",
+      "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
       "tickers": [
-        "NVDA"
+        "MA"
       ],
       "rank": 1
     },
     {
-      "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why.",
-      "link": "https://finance.yahoo.com/m/fd07bf03-0de9-3b26-a301-6133693e9062/oil-prices-sink%2C-sending.html?.tsrc=rss",
+      "title": "Costco Isn’t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score",
+      "link": "https://finance.yahoo.com/general/articles/10-strange-things-costco-membership-153205066.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:16:00Z",
-      "summary": "Developments in the U.S. and Israel drag down oil prices—and energy stocks.",
+      "published": "2026-12-12T11:11:46Z",
+      "summary": "It’s a pretty big store, so it’s no surprise there are some strange products on the shelves. Check out these seven odd discounts you can get with your Costco membership. This was originally published on The Penny…",
       "tickers": [
-        "XOM"
+        "COST"
       ],
-      "rank": 16
+      "rank": 2
     },
     {
-      "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
-      "link": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html?.tsrc=rss",
+      "title": "GLP 1 Drug Stocks to Watch After Eli Lilly Foundayo Approval",
+      "link": "https://finance.yahoo.com/healthcare/articles/glp-1-drug-stocks-watch-110829407.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:13:51Z",
-      "summary": "Geopolitics is starting to redraw the AI supply chain, and Nvidia’s regulatory spotlight is forcing investors to rethink where the real leverage now sits. Export controls, licensing rules and “pick a side” pressure are…",
+      "published": "2026-12-12T11:08:29Z",
+      "summary": "Wall Street is suddenly treating GLP-1 diabetes drugs like a new power source for U.S. healthcare, and Eli Lilly’s freshly approved Foundayo pill just plugged into a much larger socket. This shift in attention creates…",
       "tickers": [
-        "NVDA"
+        "LLY"
       ],
-      "rank": 12
+      "rank": 3
     },
     {
-      "title": "3 Canadian AI Infrastructure Stocks To Own In December 2026",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-infrastructure-stocks-111350530.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:13:50Z",
-      "summary": "Rising interest rates have made it harder to fund massive artificial intelligence projects, and an Nvidia backed data centre operator even paused construction after financing concerns. When big US tech stocks sold off…",
+      "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
+      "link": "https://investorshub.advfn.com/market-news/article/41719/bank-of-america-expects-bank-of-england-to-raise-interest-rates-to-4-25-in-december?.tsrc=rss",
+      "publisher": "investorshub.advfn.com via Yahoo Finance",
+      "published": "2026-12-12T11:00:00Z",
+      "summary": "Bank of America Securities expects the Bank of England (BoE) to increase its benchmark interest rate by 25 basis points at next week’s monetary policy meeting, taking the Bank Rate from 4. 0% to 4.",
       "tickers": [
-        "NVDA"
+        "BAC"
       ],
       "rank": 4
     },
     {
-      "title": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ai-safety-warning-getting-111040447.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:10:40Z",
-      "summary": "Anthropic CEO Takes Aim at Nvidia and Meta Over Their AI Safety Blind Spots",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 13
-    },
-    {
-      "title": "Nvidia Shares Fall to $124.30 as AI Infrastructure Financing and Regulatory Concerns Persist",
-      "link": "https://investorshub.advfn.com/market-news/article/41672/nvidia-shares-fall-to-124-30-as-ai-infrastructure-financing-and-regulatory-concerns-persist?.tsrc=rss",
-      "publisher": "investorshub.advfn.com via Yahoo Finance",
-      "published": "2026-12-11T11:08:00Z",
-      "summary": "Nvidia (NASDAQ:NVDA) shares extended their losses in early Friday trading as concerns surrounding artificial intelligence infrastructure investment, project financing and regulatory scrutiny continued to weigh on…",
+      "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
+      "link": "https://www.fool.com/investing/2026/12/12/down-47-from-its-high-is-nvidia-a-must-buy-heading-into-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-12T10:54:01Z",
+      "summary": "The AI darling has a dark cloud hanging over its head.",
       "tickers": [
         "NVDA"
       ],
       "rank": 6
     },
     {
-      "title": "Alphabet Looks Cheap: Can The Stock Jump 40%?",
-      "link": "https://www.trefis.com/stock/googl/articles/633992/alphabet-looks-cheap-can-the-stock-jump-40/2026-12-11?.tsrc=rss",
-      "publisher": "trefis.com via Yahoo Finance",
-      "published": "2026-12-11T11:06:54Z",
-      "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 20
-    },
-    {
-      "title": "Eli Lilly Is Worth More Than $1.2 Trillion. Could Buying It Today Still Set You Up for Life?",
-      "link": "https://www.fool.com/investing/2026/12/11/eli-lilly-is-worth-more-than-1-2-trillion-could-buying-it-today-still-set-you-up-for-life/?.tsrc=rss",
+      "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
+      "link": "https://www.fool.com/investing/2026/12/12/if-you-had-invested-usd5-000-in-nvidia-at-the-beginning-of-the-year-here-s-how-much-you-d-have-today-and-how-much-you-could-have-by-2028/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-11T11:04:02Z",
-      "summary": "This stock is likely to continue growing, but it's best to keep your expectations in line with reality.",
+      "published": "2026-12-12T10:45:02Z",
+      "summary": "Nvidia has lost nearly half its value since October.",
       "tickers": [
-        "LLY"
+        "NVDA"
       ],
       "rank": 7
     },
     {
-      "title": "Costco's Profit Jumped 26%. Half Came From One-Offs",
-      "link": "https://www.trefis.com/stock/cost/articles/633936/costco-s-profit-jumped-26-half-of-that-jump-won-t-repeat/2026-12-11?.tsrc=rss",
-      "publisher": "trefis.com via Yahoo Finance",
-      "published": "2026-12-11T11:02:44Z",
-      "summary": "For questions about this article or underlying research, email help@trefis.com.",
+      "title": "There’s No Derailing the AI Revolution - Here’s Why",
+      "link": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-12T10:14:40Z",
+      "summary": "The stock market sold off hard in November amid fears that the Blue Wave in Congress would halt the AI and data center revolution.Following the midterm elections, the scandal at NVIDIA Corporation (NVDA), the death of…",
       "tickers": [
-        "COST"
+        "NVDA"
       ],
       "rank": 8
     },
     {
-      "title": "Why Love The Yo-Yo Economy?",
-      "link": "https://www.trefis.com/stock/spy/articles/633812/why-love-the-yo-yo-economy/2026-12-11?.tsrc=rss",
-      "publisher": "trefis.com via Yahoo Finance",
-      "published": "2026-12-11T11:00:40Z",
-      "summary": "The market's yo-yo is the deal. Nvidia halved seven times since 1999 and still turned $1,000 into about $3.3 million, and Amazon fell 94% and turned $1,000 into $2.9 million. In our view, what matters is how low a fall…",
+      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+      "link": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-12T09:35:02Z",
+      "summary": "Apple is making some smart moves, but its shares look pricey.",
       "tickers": [
-        "NVDA",
-        "AMZN"
+        "AAPL"
       ],
-      "rank": 9
+      "rank": 11
+    },
+    {
+      "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
+      "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-12T08:36:09Z",
+      "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 13
     }
   ]
 }
