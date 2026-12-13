@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,114 +116,137 @@
   ],
   "stocks": [
     {
-      "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
-      "link": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6&.tsrc=rss",
+      "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+      "link": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
       "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-12T11:22:41Z",
-      "summary": "Key TakeawaysThe Verge’s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight…",
+      "published": "2026-12-13T08:36:04Z",
+      "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending…",
       "tickers": [
-        "GOOGL"
+        "MSFT",
+        "NVDA"
       ],
-      "rank": 14
+      "rank": 1
     },
     {
-      "title": "Should You Buy Mastercard Stock With $10,000 in December?",
-      "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-12T11:18:01Z",
-      "summary": "Wall Street feared AI and stablecoins would bypass card networks, but this payments giant appears to be building those rails.",
+      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-13T08:30:50Z",
+      "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
       "tickers": [
-        "MA"
+        "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Costco Isn’t Just Bulk Toilet Paper: 10 Weirdly Useful Things You Can Score",
-      "link": "https://finance.yahoo.com/general/articles/10-strange-things-costco-membership-153205066.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-12T11:11:46Z",
-      "summary": "It’s a pretty big store, so it’s no surprise there are some strange products on the shelves. Check out these seven odd discounts you can get with your Costco membership. This was originally published on The Penny…",
+      "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
+      "link": "https://beincrypto.com/bofa-bear-market-warning-signs-flashing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "publisher": "beincrypto.com via Yahoo Finance",
+      "published": "2026-12-13T08:00:00Z",
+      "summary": "Bank of America says 4 of 10 bear market warning signs are flashing red. Here is what the signals show for stocks.",
       "tickers": [
-        "COST"
+        "BAC"
       ],
       "rank": 3
     },
     {
-      "title": "GLP 1 Drug Stocks to Watch After Eli Lilly Foundayo Approval",
-      "link": "https://finance.yahoo.com/healthcare/articles/glp-1-drug-stocks-watch-110829407.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-12T11:08:29Z",
-      "summary": "Wall Street is suddenly treating GLP-1 diabetes drugs like a new power source for U.S. healthcare, and Eli Lilly’s freshly approved Foundayo pill just plugged into a much larger socket. This shift in attention creates…",
+      "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+      "link": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-13T07:52:02Z",
+      "summary": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%.",
       "tickers": [
-        "LLY"
+        "NVDA"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/13/spacex-anthropic-or-nvidia-which-is-the-best-artificial-intelligence-ai-stock-to-buy-for-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-13T07:47:01Z",
+      "summary": "These tech stocks have all been in the spotlight recently.",
+      "tickers": [
+        "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
-      "link": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-12T11:05:42Z",
-      "summary": "Key TakeawaysGoogle’s Gemini glasses went on sale Dec. 10 starting at $395, in frames from Warby Parker and Gentle Monster, a week after Snap began shipping its $2,195 Specs.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 19
-    },
-    {
-      "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
-      "link": "https://investorshub.advfn.com/market-news/article/41719/bank-of-america-expects-bank-of-england-to-raise-interest-rates-to-4-25-in-december?.tsrc=rss",
-      "publisher": "investorshub.advfn.com via Yahoo Finance",
-      "published": "2026-12-12T11:00:00Z",
-      "summary": "Bank of America Securities expects the Bank of England (BoE) to increase its benchmark interest rate by 25 basis points at next week’s monetary policy meeting, taking the Bank Rate from 4. 0% to 4.",
-      "tickers": [
-        "BAC"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
-      "link": "https://www.fool.com/investing/2026/12/12/down-47-from-its-high-is-nvidia-a-must-buy-heading-into-2027/?.tsrc=rss",
+      "title": "The Obesity Drug Race Isn't a 2-Horse Race Anymore. Meet 3 Underdogs Worth Watching.",
+      "link": "https://www.fool.com/investing/2026/12/13/the-obesity-drug-race-isnt-a-2-horse-race-anymore-meet-3-underdogs-worth-watching/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-12T10:54:01Z",
-      "summary": "The AI darling has a dark cloud hanging over its head.",
+      "published": "2026-12-13T07:20:02Z",
+      "summary": "One large cap pharma company and two lesser-known pharma companies have late-stage drug candidates that could challenge Eli Lilly and Novo Nordisk in the weight-loss drug market.",
+      "tickers": [
+        "LLY"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
+      "link": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-13T02:47:00Z",
+      "summary": "The Dow removed Exxon Mobil for Salesforce in 2020 after 92 years. A retiree who bought 2,000 shares that day lost about $17,000 in Friday’s oil plunge and is still up about $225,000. Salesforce is down 40%.",
+      "tickers": [
+        "XOM"
+      ],
+      "rank": 18
+    },
+    {
+      "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+      "link": "https://www.thestreet.com/investing/dan-ives-says-jensen-huangs-time-at-nvidia-may-be-running-out?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-13T02:03:00Z",
+      "summary": "Wall Street’s loudest Nvidia bull just named his AI winners for 2027. The company he calls the linchpin of the boom isn’t on the list.",
       "tickers": [
         "NVDA"
       ],
       "rank": 7
     },
     {
-      "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
-      "link": "https://www.fool.com/investing/2026/12/12/if-you-had-invested-usd5-000-in-nvidia-at-the-beginning-of-the-year-here-s-how-much-you-d-have-today-and-how-much-you-could-have-by-2028/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-12T10:45:02Z",
-      "summary": "Nvidia has lost nearly half its value since October.",
+      "title": "JPMorgan Just Cut Its Hims & Hers Target From $24 to $16. Even That Looks Generous",
+      "link": "https://www.tikr.com/blog/jpmorgan-just-cut-its-hims-hers-target-from-24-to-16-even-that-looks-generous?ref=yahoofinance&tlnk=yf-261213-6x3rm774&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-13T01:41:10Z",
+      "summary": "Key TakeawaysJPMorgan cut its Hims & Hers price target to $16 from $24 on Dec. 11 and kept its Neutral rating, with the stock down 66% over the past year.",
       "tickers": [
-        "NVDA"
+        "JPM"
       ],
       "rank": 8
     },
     {
-      "title": "There’s No Derailing the AI Revolution - Here’s Why",
-      "link": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-12T10:14:40Z",
-      "summary": "The stock market sold off hard in November amid fears that the Blue Wave in Congress would halt the AI and data center revolution.Following the midterm elections, the scandal at NVIDIA Corporation (NVDA), the death of…",
+      "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
+      "link": "https://www.tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?ref=yahoofinance&tlnk=yf-261212-jm4cwcvj&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-13T00:50:30Z",
+      "summary": "Key TakeawaysElon Musk told Tim Pool that AI has been improving itself for a while, and that each cycle now comes faster. A faster loop means more training experiments, and more demand for Nvidia’s chips.",
       "tickers": [
         "NVDA"
       ],
       "rank": 9
     },
     {
-      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
-      "link": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-12T09:35:02Z",
-      "summary": "Apple is making some smart moves, but its shares look pricey.",
+      "title": "Anthropic raises a red flag weeks before training its next model",
+      "link": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-13T00:37:00Z",
+      "summary": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic’s newest risk disclosure suggests why he’s sounding the alarm now.",
       "tickers": [
-        "AAPL"
+        "NVDA"
       ],
-      "rank": 12
+      "rank": 16
+    },
+    {
+      "title": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
+      "link": "https://www.tikr.com/blog/opinion-nvidia-might-only-earn-1-25-a-share-per-george-noble-wall-street-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261212-2vhr8jpr&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-13T00:35:24Z",
+      "summary": "Key TakeawaysGeorge Noble said Nvidia “might only earn $1. 25 a share,” about an eighth of the $9.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 10
     }
   ]
 }
