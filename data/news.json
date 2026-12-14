@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "publisher": "CNBC",
+      "published": "2026-12-13T22:47:31Z",
+      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "tickers": [],
+      "rank": 1
+    },
     {
       "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
       "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
@@ -12,7 +21,7 @@
       "published": "2026-12-11T20:37:45Z",
       "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -21,7 +30,7 @@
       "published": "2026-12-10T19:51:51Z",
       "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -30,7 +39,7 @@
       "published": "2026-12-10T22:57:36Z",
       "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -39,7 +48,7 @@
       "published": "2026-12-10T12:52:50Z",
       "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -48,7 +57,7 @@
       "published": "2026-12-10T16:51:27Z",
       "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
@@ -57,7 +66,7 @@
       "published": "2026-12-09T22:59:12Z",
       "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
@@ -66,7 +75,7 @@
       "published": "2026-12-09T21:38:45Z",
       "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Here is what changed in the new Fed statement",
@@ -75,7 +84,7 @@
       "published": "2026-12-09T19:17:00Z",
       "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
@@ -84,7 +93,7 @@
       "published": "2026-12-09T17:41:15Z",
       "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -93,7 +102,7 @@
       "published": "2026-12-09T03:15:59Z",
       "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
@@ -102,151 +111,143 @@
       "published": "2026-12-09T02:19:47Z",
       "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "publisher": "CNBC",
-      "published": "2026-12-08T14:32:57Z",
-      "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
-      "link": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+      "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+      "link": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
       "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-13T08:36:04Z",
-      "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending…",
+      "published": "2026-12-14T09:28:28Z",
+      "summary": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making…",
       "tickers": [
-        "MSFT",
-        "NVDA"
+        "MSFT"
       ],
       "rank": 1
     },
     {
-      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-13T08:30:50Z",
-      "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
+      "title": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
+      "link": "https://247wallst.com/investing/2026/12/14/in-1998-jeff-bezos-wrote-a-250000-check-to-two-stanford-students-their-names-were-larry-page-and-sergey-brin-by-2004-bezos-google-stock-was-worth-280-million/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-14T09:24:22Z",
+      "summary": "Bezos got in at four cents a share, years before the public could touch Google stock. Now the company he backed is selling new shares again to fund its AI race, and one upcoming report could decide whether today's…",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Market Chatter: Nvidia Chip Probe Draws Scrutiny to Alice Huang's Continued Role at Megaspeed",
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-chip-probe-091954999.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-14T09:19:54Z",
+      "summary": "Alice Huang continued directing business for Megaspeed through a closely affiliated Chinese company",
       "tickers": [
         "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
-      "link": "https://beincrypto.com/bofa-bear-market-warning-signs-flashing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "publisher": "beincrypto.com via Yahoo Finance",
-      "published": "2026-12-13T08:00:00Z",
-      "summary": "Bank of America says 4 of 10 bear market warning signs are flashing red. Here is what the signals show for stocks.",
+      "title": "Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India",
+      "link": "https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-14T09:13:21Z",
+      "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions",
       "tickers": [
-        "BAC"
+        "MSFT"
       ],
       "rank": 3
     },
     {
-      "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-      "link": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-13T07:52:02Z",
-      "summary": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/13/spacex-anthropic-or-nvidia-which-is-the-best-artificial-intelligence-ai-stock-to-buy-for-2027/?.tsrc=rss",
+      "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
+      "link": "https://www.fool.com/investing/2026/12/14/nvidia-investors-who-bought-peak-need-84-gain-to-break-even-what-it-would-take/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-13T07:47:01Z",
-      "summary": "These tech stocks have all been in the spotlight recently.",
+      "published": "2026-12-14T09:10:02Z",
+      "summary": "Nvidia's business is still growing fast, but the stock needs more than good numbers to return to its October 2026 high.",
       "tickers": [
         "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "The Obesity Drug Race Isn't a 2-Horse Race Anymore. Meet 3 Underdogs Worth Watching.",
-      "link": "https://www.fool.com/investing/2026/12/13/the-obesity-drug-race-isnt-a-2-horse-race-anymore-meet-3-underdogs-worth-watching/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-13T07:20:02Z",
-      "summary": "One large cap pharma company and two lesser-known pharma companies have late-stage drug candidates that could challenge Eli Lilly and Novo Nordisk in the weight-loss drug market.",
-      "tickers": [
-        "LLY"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
-      "link": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/?.tsrc=rss",
+      "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father?",
+      "link": "https://247wallst.com/personal-finance/2026/12/14/how-much-capital-gains-tax-will-a-59-year-old-owe-on-500000-of-nvidia-stock-she-inherits-from-her-father/?.tsrc=rss",
       "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-13T02:47:00Z",
-      "summary": "The Dow removed Exxon Mobil for Salesforce in 2020 after 92 years. A retiree who bought 2,000 shares that day lost about $17,000 in Friday’s oil plunge and is still up about $225,000. Salesforce is down 40%.",
-      "tickers": [
-        "XOM"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
-      "link": "https://www.thestreet.com/investing/dan-ives-says-jensen-huangs-time-at-nvidia-may-be-running-out?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-13T02:03:00Z",
-      "summary": "Wall Street’s loudest Nvidia bull just named his AI winners for 2027. The company he calls the linchpin of the boom isn’t on the list.",
+      "published": "2026-12-14T09:07:40Z",
+      "summary": "She expects the IRS to claim a huge slice of her father's decades of Nvidia gains. A little-known tax rule changes the math, but the same stock's recent slide and one lifetime-gift mistake could flip everything.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 7
+      "rank": 5
     },
     {
-      "title": "JPMorgan Just Cut Its Hims & Hers Target From $24 to $16. Even That Looks Generous",
-      "link": "https://www.tikr.com/blog/jpmorgan-just-cut-its-hims-hers-target-from-24-to-16-even-that-looks-generous?ref=yahoofinance&tlnk=yf-261213-6x3rm774&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-13T01:41:10Z",
-      "summary": "Key TakeawaysJPMorgan cut its Hims & Hers price target to $16 from $24 on Dec. 11 and kept its Neutral rating, with the stock down 66% over the past year.",
+      "title": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
+      "link": "https://www.power-technology.com/news/uk-atomic-energy-authority-suspends-microsoft-cyber-breach/?.tsrc=rss",
+      "publisher": "power-technology.com via Yahoo Finance",
+      "published": "2026-12-14T08:47:06Z",
+      "summary": "The authority is working with the NCSC and external experts while staff face varying operational arrangements during recovery.",
       "tickers": [
-        "JPM"
+        "MSFT"
       ],
-      "rank": 8
+      "rank": 6
     },
     {
-      "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-      "link": "https://www.tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?ref=yahoofinance&tlnk=yf-261212-jm4cwcvj&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-13T00:50:30Z",
-      "summary": "Key TakeawaysElon Musk told Tim Pool that AI has been improving itself for a while, and that each cycle now comes faster. A faster loop means more training experiments, and more demand for Nvidia’s chips.",
+      "title": "Black Hat Europe 2026 Sees Record Attendance with Focus on AI Security and Cybercrime",
+      "link": "https://finance.yahoo.com/technology/ai/articles/black-hat-europe-2026-sees-080000722.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "LONDON, December 14, 2026--Black Hat Europe returned to Excel London last week with four days of programming, including sessions from NVIDIA, Google Cloud, Microsoft, and more. The event welcomed over 5,800 verified…",
       "tickers": [
-        "NVDA"
+        "MSFT",
+        "NVDA",
+        "GOOGL"
       ],
       "rank": 9
     },
     {
-      "title": "Anthropic raises a red flag weeks before training its next model",
-      "link": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-13T00:37:00Z",
-      "summary": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic’s newest risk disclosure suggests why he’s sounding the alarm now.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 16
-    },
-    {
-      "title": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
-      "link": "https://www.tikr.com/blog/opinion-nvidia-might-only-earn-1-25-a-share-per-george-noble-wall-street-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261212-2vhr8jpr&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-13T00:35:24Z",
-      "summary": "Key TakeawaysGeorge Noble said Nvidia “might only earn $1. 25 a share,” about an eighth of the $9.",
+      "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-should-lower-its-guidance-in-2027-to-help-semiconductor-industry-bottom-says-klay-group-analyst/cN5vnppR9Co?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-14T07:55:44Z",
+      "summary": "Aadil Ebrahim, head of equities at Klay Group, told CNBC in an interview that if the chipmaker lowers its 2027 revenue growth forecast from 75% to between 55% and 60% in the first quarter, it would reset expectations…",
       "tickers": [
         "NVDA"
       ],
       "rank": 10
+    },
+    {
+      "title": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-publicly-clashes-070657178.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-14T07:06:57Z",
+      "summary": "Anthropic PBC (NasdaqGS:ANT) and key supplier Nvidia publicly disagreed this week over US AI chip export controls to China. Nvidia executives warned that tighter export limits could restrict its GPU shipments, while…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "BofA names top picks in European hearing aids sector",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-top-picks-european-070108317.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-14T07:01:08Z",
+      "summary": "Investing.com -- Bank of America has ranked its top picks in the European hearing aids sector, with both stocks carrying a \"Buy\" rating.",
+      "tickers": [
+        "BAC"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
+      "link": "https://stocktwits.com/news-articles/markets/equity/google-reportedly-keeps-next-gen-ai-chips-in-house-cathie-wood-says-ai-agents-put-google-search-in-harm-s-way/cN5vN34R9Cl?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-14T06:56:53Z",
+      "summary": "Google plans to reserve its next-generation TPU V9 AI chips for internal use.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 20
     }
   ]
 }
