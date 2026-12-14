@@ -116,6 +116,39 @@
   ],
   "stocks": [
     {
+      "title": "2026 Is Almost Over. Here Are 3 Things Every Amazon Investor Should Know Heading Into 2027.",
+      "link": "https://www.fool.com/investing/2026/12/14/2026-is-almost-over-here-are-3-things-every-amazon-investor-should-know-heading-into-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-14T10:05:02Z",
+      "summary": "Amazon is entering 2027 from a position of strength.",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+      "link": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-14T09:50:01Z",
+      "summary": "SpaceX is benefiting from extraordinary demand for artificial intelligence infrastructure, but the stock trades at a remarkably expensive valuation.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 19
+    },
+    {
+      "title": "AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel",
+      "link": "https://www.ccn.com/news/crypto/aws-executive-highlights-xrp-ledger-analyst-draws-amazon-parallel/?.tsrc=rss",
+      "publisher": "ccn.com via Yahoo Finance",
+      "published": "2026-12-14T09:46:21Z",
+      "summary": "AWS executive Greg Pierce discussed how banks could restrict participation in certain XRP Ledger transactions to accounts that meet their requirements. ChartNerd reiterated long-term XRP…",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 2
+    },
+    {
       "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
       "link": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
       "publisher": "tikr.com via Yahoo Finance",
@@ -124,7 +157,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
@@ -135,7 +168,7 @@
       "tickers": [
         "GOOGL"
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "Market Chatter: Nvidia Chip Probe Draws Scrutiny to Alice Huang's Continued Role at Megaspeed",
@@ -146,7 +179,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India",
@@ -157,7 +190,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
@@ -168,7 +201,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father?",
@@ -179,7 +212,18 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "title": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off",
+      "link": "https://www.tikr.com/blog/nvidia-is-not-pursuing-licenses-for-an-h200-successor-in-china-holders-should-write-china-off?ref=yahoofinance&tlnk=yf-261214-v5536pp6&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-14T09:05:52Z",
+      "summary": "Key TakeawaysNvidia isn’t seeking licenses for an H200 successor in China, its 10-Q says. Holders should count China’s data centers as zero.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 8
     },
     {
       "title": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
@@ -190,7 +234,18 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 6
+      "rank": 9
+    },
+    {
+      "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
+      "link": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-14T08:36:07Z",
+      "summary": "Key TakeawaysNvidia’s forward P/E hit its five-year low of 8. 7x on Dec.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 10
     },
     {
       "title": "Black Hat Europe 2026 Sees Record Attendance with Focus on AI Security and Cybercrime",
@@ -203,51 +258,7 @@
         "NVDA",
         "GOOGL"
       ],
-      "rank": 9
-    },
-    {
-      "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-should-lower-its-guidance-in-2027-to-help-semiconductor-industry-bottom-says-klay-group-analyst/cN5vnppR9Co?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-14T07:55:44Z",
-      "summary": "Aadil Ebrahim, head of equities at Klay Group, told CNBC in an interview that if the chipmaker lowers its 2027 revenue growth forecast from 75% to between 55% and 60% in the first quarter, it would reset expectations…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-publicly-clashes-070657178.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-14T07:06:57Z",
-      "summary": "Anthropic PBC (NasdaqGS:ANT) and key supplier Nvidia publicly disagreed this week over US AI chip export controls to China. Nvidia executives warned that tighter export limits could restrict its GPU shipments, while…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "BofA names top picks in European hearing aids sector",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-top-picks-european-070108317.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-14T07:01:08Z",
-      "summary": "Investing.com -- Bank of America has ranked its top picks in the European hearing aids sector, with both stocks carrying a \"Buy\" rating.",
-      "tickers": [
-        "BAC"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Google Reportedly Keeps Next-Gen AI Chips In-House — Cathie Wood Says AI Agents Put Google Search In Harm’s Way",
-      "link": "https://stocktwits.com/news-articles/markets/equity/google-reportedly-keeps-next-gen-ai-chips-in-house-cathie-wood-says-ai-agents-put-google-search-in-harm-s-way/cN5vN34R9Cl?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-14T06:56:53Z",
-      "summary": "Google plans to reserve its next-generation TPU V9 AI chips for internal use.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 20
+      "rank": 13
     }
   ]
 }
