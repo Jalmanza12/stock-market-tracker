@@ -1,18 +1,63 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
     {
+      "title": "The economy isn't doing Main Street many favors",
+      "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "publisher": "CNBC",
+      "published": "2026-12-15T14:45:59Z",
+      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "publisher": "CNBC",
+      "published": "2026-12-15T14:20:51Z",
+      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "tickers": [],
+      "rank": 2
+    },
+    {
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "publisher": "CNBC",
+      "published": "2026-12-15T03:30:00Z",
+      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+      "tickers": [],
+      "rank": 3
+    },
+    {
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "publisher": "CNBC",
+      "published": "2026-12-14T11:07:32Z",
+      "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "tickers": [],
+      "rank": 4
+    },
+    {
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "publisher": "CNBC",
+      "published": "2026-12-14T14:21:00Z",
+      "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+      "tickers": [],
+      "rank": 5
+    },
+    {
       "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
       "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
       "publisher": "CNBC",
-      "published": "2026-12-13T22:47:31Z",
+      "published": "2026-12-14T13:08:20Z",
       "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
       "tickers": [],
-      "rank": 1
+      "rank": 6
     },
     {
       "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
@@ -21,7 +66,7 @@
       "published": "2026-12-11T20:37:45Z",
       "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
       "tickers": [],
-      "rank": 2
+      "rank": 7
     },
     {
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -30,7 +75,7 @@
       "published": "2026-12-10T19:51:51Z",
       "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
       "tickers": [],
-      "rank": 3
+      "rank": 8
     },
     {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -39,7 +84,7 @@
       "published": "2026-12-10T22:57:36Z",
       "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "tickers": [],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -48,7 +93,7 @@
       "published": "2026-12-10T12:52:50Z",
       "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
       "tickers": [],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -57,7 +102,7 @@
       "published": "2026-12-10T16:51:27Z",
       "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
       "tickers": [],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
@@ -66,199 +111,136 @@
       "published": "2026-12-09T22:59:12Z",
       "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
       "tickers": [],
-      "rank": 7
-    },
-    {
-      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-      "publisher": "CNBC",
-      "published": "2026-12-09T21:38:45Z",
-      "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-      "tickers": [],
-      "rank": 8
-    },
-    {
-      "title": "Here is what changed in the new Fed statement",
-      "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-      "publisher": "CNBC",
-      "published": "2026-12-09T19:17:00Z",
-      "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-      "tickers": [],
-      "rank": 9
-    },
-    {
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "publisher": "CNBC",
-      "published": "2026-12-09T17:41:15Z",
-      "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-      "tickers": [],
-      "rank": 10
-    },
-    {
-      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "publisher": "CNBC",
-      "published": "2026-12-09T03:15:59Z",
-      "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-      "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "publisher": "CNBC",
-      "published": "2026-12-09T02:19:47Z",
-      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "2026 Is Almost Over. Here Are 3 Things Every Amazon Investor Should Know Heading Into 2027.",
-      "link": "https://www.fool.com/investing/2026/12/14/2026-is-almost-over-here-are-3-things-every-amazon-investor-should-know-heading-into-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-14T10:05:02Z",
-      "summary": "Amazon is entering 2027 from a position of strength.",
+      "title": "Nvidia share price crash wipes £10bn off UK pensions",
+      "link": "https://uk.finance.yahoo.com/news/nvidia-share-price-crash-wipes-153138912.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:31:38Z",
+      "summary": "Nvidia’s share price crash wiped £10bn off UK pensions after its chief executive was embroiled in a honeytrap scandal, analysis suggests.",
       "tickers": [
-        "AMZN"
-      ],
-      "rank": 1
-    },
-    {
-      "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
-      "link": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-14T09:50:01Z",
-      "summary": "SpaceX is benefiting from extraordinary demand for artificial intelligence infrastructure, but the stock trades at a remarkably expensive valuation.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 19
-    },
-    {
-      "title": "AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel",
-      "link": "https://www.ccn.com/news/crypto/aws-executive-highlights-xrp-ledger-analyst-draws-amazon-parallel/?.tsrc=rss",
-      "publisher": "ccn.com via Yahoo Finance",
-      "published": "2026-12-14T09:46:21Z",
-      "summary": "AWS executive Greg Pierce discussed how banks could restrict participation in certain XRP Ledger transactions to accounts that meet their requirements. ChartNerd reiterated long-term XRP…",
-      "tickers": [
-        "AMZN"
-      ],
-      "rank": 2
-    },
-    {
-      "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
-      "link": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-14T09:28:28Z",
-      "summary": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making…",
-      "tickers": [
-        "MSFT"
+        "NVDA"
       ],
       "rank": 3
     },
     {
-      "title": "In 1998, Jeff Bezos Wrote A $250,000 Check To Two Stanford Students. Their Names Were Larry Page And Sergey Brin. By 2004, Bezos’ Google Stock Was Worth $280 Million",
-      "link": "https://247wallst.com/investing/2026/12/14/in-1998-jeff-bezos-wrote-a-250000-check-to-two-stanford-students-their-names-were-larry-page-and-sergey-brin-by-2004-bezos-google-stock-was-worth-280-million/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-14T09:24:22Z",
-      "summary": "Bezos got in at four cents a share, years before the public could touch Google stock. Now the company he backed is selling new shares again to fund its AI race, and one upcoming report could decide whether today's…",
+      "title": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees “A Notable but Temporary Overhang”",
+      "link": "https://www.tikr.com/blog/anthropic-soars-7-on-lockup-day-as-oracle-lifts-ai-jpmorgan-sees-a-notable-but-temporary-overhang?ref=yahoofinance&tlnk=yf-261215-mh422vx9&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-15T15:25:59Z",
+      "summary": "Key TakeawaysAnthropic shares jumped 7% on the first day its IPO lockup began to expire. JPMorgan doesn’t expect Amazon or Alphabet to sell in size soon.",
       "tickers": [
-        "GOOGL"
-      ],
-      "rank": 15
-    },
-    {
-      "title": "Market Chatter: Nvidia Chip Probe Draws Scrutiny to Alice Huang's Continued Role at Megaspeed",
-      "link": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-chip-probe-091954999.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-14T09:19:54Z",
-      "summary": "Alice Huang continued directing business for Megaspeed through a closely affiliated Chinese company",
-      "tickers": [
-        "NVDA"
+        "GOOGL",
+        "AMZN",
+        "JPM"
       ],
       "rank": 4
     },
     {
-      "title": "Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India",
-      "link": "https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-14T09:13:21Z",
-      "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions",
+      "title": "Nvidia Lets Amazon Buy Now, Pay in 364 Days",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lets-amazon-buy-now-152338285.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:23:38Z",
+      "summary": "Nvidia's receivables have more than doubled in a year to $81 billion",
       "tickers": [
-        "MSFT"
+        "NVDA",
+        "AMZN"
       ],
       "rank": 5
     },
     {
-      "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
-      "link": "https://www.fool.com/investing/2026/12/14/nvidia-investors-who-bought-peak-need-84-gain-to-break-even-what-it-would-take/?.tsrc=rss",
+      "title": "Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.",
+      "link": "https://www.fool.com/investing/2026/12/15/amazon-alphabet-and-meta-platforms-spent-usd163-billion-on-ai-capex-in-one-quarter-the-depreciation-bill-is-just-arriving/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-14T09:10:02Z",
-      "summary": "Nvidia's business is still growing fast, but the stock needs more than good numbers to return to its October 2026 high.",
+      "published": "2026-12-15T15:20:02Z",
+      "summary": "A slower-moving accounting cost could decide who wins the AI boom.",
       "tickers": [
-        "NVDA"
+        "GOOGL",
+        "AMZN"
       ],
       "rank": 6
     },
     {
-      "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father?",
-      "link": "https://247wallst.com/personal-finance/2026/12/14/how-much-capital-gains-tax-will-a-59-year-old-owe-on-500000-of-nvidia-stock-she-inherits-from-her-father/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-14T09:07:40Z",
-      "summary": "She expects the IRS to claim a huge slice of her father's decades of Nvidia gains. A little-known tax rule changes the math, but the same stock's recent slide and one lifetime-gift mistake could flip everything.",
+      "title": "JPMorgan, Jefferies slash 2027 S&P 500 targets: Here's why",
+      "link": "https://finance.yahoo.com/video/jpmorgan-jefferies-slash-2027-sp-500-targets-heres-why-151353223.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:13:53Z",
+      "summary": "JPMorgan Chase (JPM) cuts its S&P 500 (^GSPC) target to 7,700, citing tighter financial conditions and risks surrounding the AI investment cycle. Jefferies (JEF) also trimmed its 2027 forecast from 9,000 to 8,200. \"The…",
       "tickers": [
-        "NVDA"
+        "JPM"
       ],
-      "rank": 7
+      "rank": 1
     },
     {
-      "title": "Nvidia Is “Not Pursuing Licenses” for an H200 Successor in China. Holders Should Write China Off",
-      "link": "https://www.tikr.com/blog/nvidia-is-not-pursuing-licenses-for-an-h200-successor-in-china-holders-should-write-china-off?ref=yahoofinance&tlnk=yf-261214-v5536pp6&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-14T09:05:52Z",
-      "summary": "Key TakeawaysNvidia isn’t seeking licenses for an H200 successor in China, its 10-Q says. Holders should count China’s data centers as zero.",
+      "title": "Johnson & Johnson (JNJ) Could Be 8% Overvalued Following Fresh Pipeline Updates",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-8-151147153.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:11:47Z",
+      "summary": "Fresh clinical data has put Johnson & Johnson (JNJ) back in focus for many investors. New readouts across leukemia, autoimmune anemia and multiple myeloma raise practical questions about how its late stage pipeline…",
       "tickers": [
-        "NVDA"
+        "JNJ"
       ],
       "rank": 8
     },
     {
-      "title": "UK Atomic Energy Authority suspends Microsoft use after cyber breach",
-      "link": "https://www.power-technology.com/news/uk-atomic-energy-authority-suspends-microsoft-cyber-breach/?.tsrc=rss",
-      "publisher": "power-technology.com via Yahoo Finance",
-      "published": "2026-12-14T08:47:06Z",
-      "summary": "The authority is working with the NCSC and external experts while staff face varying operational arrangements during recovery.",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-pauses-ai-chip-151114501.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:11:14Z",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
       "tickers": [
-        "MSFT"
+        "NVDA"
       ],
       "rank": 9
     },
     {
-      "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
-      "link": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-14T08:36:07Z",
-      "summary": "Key TakeawaysNvidia’s forward P/E hit its five-year low of 8. 7x on Dec.",
+      "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+      "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:09:41Z",
+      "summary": "Nvidia stops shipments of approved chips to China.",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Hyper-Automation Market Forecast to Grow from $16.91 Billion (2026) to $39.40 Billion by 2030, Profiling IBM, Microsoft, UiPath & 12 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/ai/articles/hyper-automation-market-forecast-grow-150900548.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:09:00Z",
+      "summary": "Robotic process automation is the largest technology segment at $5.8 billion in 2026, while artificial intelligence is forecast to reach $11.28 billion by 2030.Dublin, Dec. 15, 2026 (GLOBE NEWSWIRE) --…",
+      "tickers": [
+        "MSFT"
       ],
       "rank": 10
     },
     {
-      "title": "Black Hat Europe 2026 Sees Record Attendance with Focus on AI Security and Cybercrime",
-      "link": "https://finance.yahoo.com/technology/ai/articles/black-hat-europe-2026-sees-080000722.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-14T08:00:00Z",
-      "summary": "LONDON, December 14, 2026--Black Hat Europe returned to Excel London last week with four days of programming, including sessions from NVIDIA, Google Cloud, Microsoft, and more. The event welcomed over 5,800 verified…",
+      "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
+      "link": "https://www.tikr.com/blog/broadcom-is-taking-some-incremental-share-at-amazon-and-google-per-an-analyst-amazons-nvidia-order-says-otherwise?ref=yahoofinance&tlnk=yf-261215-5652m8vm&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-15T15:08:05Z",
+      "summary": "Key TakeawaysBroadcom’s AI chip revenue rose 245% to $22. 3 billion in its fiscal fourth quarter, and management raised its fiscal 2027 AI outlook to about $125 billion.",
       "tickers": [
-        "MSFT",
         "NVDA",
-        "GOOGL"
+        "GOOGL",
+        "AMZN"
       ],
-      "rank": 13
+      "rank": 11
+    },
+    {
+      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
+      "link": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-15T15:08:00Z",
+      "summary": "Two Azure outages in two days rattled Microsoft shares, and a hacking campaign piled on. The real question for investors is whether one bad weekend dents enterprise trust, or whether something bigger has to break first.",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 12
     }
   ]
 }
