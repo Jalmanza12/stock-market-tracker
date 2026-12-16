@@ -1,18 +1,27 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
     {
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "publisher": "CNBC",
+      "published": "2026-12-16T01:30:39Z",
+      "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
       "title": "The economy isn't doing Main Street many favors",
       "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
       "publisher": "CNBC",
-      "published": "2026-12-15T14:45:59Z",
+      "published": "2026-12-15T17:00:32Z",
       "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -21,7 +30,7 @@
       "published": "2026-12-15T15:45:12Z",
       "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -30,7 +39,7 @@
       "published": "2026-12-15T03:30:00Z",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -39,7 +48,7 @@
       "published": "2026-12-14T11:07:32Z",
       "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
@@ -48,7 +57,7 @@
       "published": "2026-12-14T14:21:00Z",
       "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
@@ -57,7 +66,7 @@
       "published": "2026-12-14T13:08:20Z",
       "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
@@ -66,7 +75,7 @@
       "published": "2026-12-11T20:37:45Z",
       "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -75,7 +84,7 @@
       "published": "2026-12-10T19:51:51Z",
       "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -84,7 +93,7 @@
       "published": "2026-12-10T22:57:36Z",
       "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
@@ -93,7 +102,7 @@
       "published": "2026-12-10T12:52:50Z",
       "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
@@ -102,95 +111,140 @@
       "published": "2026-12-10T16:51:27Z",
       "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "publisher": "CNBC",
-      "published": "2026-12-09T22:59:12Z",
-      "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Bank of America warns Big Tech investors on $4.8T 2027 reset",
-      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-warns-big-tech-investors-2027-reset?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-15T16:07:00Z",
-      "summary": "One familiar stock market playbook is cracking fast.",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T09:36:40Z",
+      "summary": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
       "tickers": [
-        "BAC"
+        "NVDA"
+      ],
+      "rank": 17
+    },
+    {
+      "title": "Amazon expands 30-minute delivery service to 300 US locations",
+      "link": "https://www.retail-insight-network.com/news/amazon-30-minute-delivery-300-us-locations/?.tsrc=rss",
+      "publisher": "retail-insight-network.com via Yahoo Finance",
+      "published": "2026-12-16T09:07:51Z",
+      "summary": "The expanded footprint covers major metropolitan areas including Los Angeles, Chicago, Houston, Miami, Washington, DC, and Nashville.",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+      "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-16T09:07:02Z",
+      "summary": "This year's loss looks a lot more like 2010's than 2022's, and what followed those two years was very different.",
+      "tickers": [
+        "MSFT"
       ],
       "rank": 2
     },
     {
-      "title": "Microsoft Stock Called Oversold After Service Outages",
-      "link": "https://finance.yahoo.com/m/57501c44-f7b4-3111-b457-0a739dc95267/microsoft-stock-called.html?.tsrc=rss",
+      "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-unveils-flow-agent-expand-090126699.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-15T15:54:51Z",
-      "summary": "JPMorgan believes the pullback in Microsoft stock after its recent service outages offers an attractive entry point to the software giant.",
+      "published": "2026-12-16T09:01:26Z",
+      "summary": "The new feature allows users to create and edit AI-generated videos lasting up to 60 seconds.",
       "tickers": [
-        "MSFT",
-        "JPM"
+        "GOOGL"
+      ],
+      "rank": 18
+    },
+    {
+      "title": "Walmart's Myntra Wins Court Relief in $535 Million India Case",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmarts-myntra-wins-court-relief-090101385.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T09:01:01Z",
+      "summary": "An Indian court temporarily halts proceedings over alleged violations of foreign investment rules.",
+      "tickers": [
+        "WMT"
       ],
       "rank": 3
     },
     {
-      "title": "Why Eli Lilly Shows No Sign of a Stock Split in 2027",
-      "link": "https://247wallst.com/investing/2026/12/15/why-eli-lilly-shows-no-sign-of-a-stock-split-in-2027/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-15T15:51:44Z",
-      "summary": "A four-figure share price, a 400% five-year run, and no split since the Clinton era. Lilly's board has been quietly signaling where its attention and cash really go, and it may tell investors more than any ratio could.",
+      "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+      "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-16T08:56:14Z",
+      "summary": "The Pentagon is seeking the funds mainly for compute to support AI used in combat operations, intelligence collection and analysis, The Washington Post reported.",
       "tickers": [
-        "LLY"
+        "GOOGL",
+        "AMZN"
       ],
       "rank": 4
     },
     {
-      "title": "Cathie Wood Keeps Selling Nvidia Stock -- The AI Chip Giant Is Near 52-Week Low",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-155021689.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-15T15:50:21Z",
-      "summary": "Cathie Wood Dumps Another $5.26 Million in Nvidia Stock",
+      "title": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
+      "link": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-16T08:30:19Z",
+      "summary": "Key TakeawaysGoldman Sachs analyst Eric Sheridan believes investors are overestimating the near-term threat to Uber (UBER) from Alphabet (GOOG) and its Waymo business, as well as Tesla (TSLA). Uber’s Delivery gross…",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 19
+    },
+    {
+      "title": "Where Will Nvidia Stock Be in 3 Years?",
+      "link": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-16T08:30:02Z",
+      "summary": "The next phase of AI growth could be enormously lucrative for the chipmaker.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
-      "title": "Apple Loses at the Supreme Court and Delays Siri Features",
-      "link": "https://247wallst.com/investing/2026/12/15/apple-loses-at-the-supreme-court-and-delays-siri-features/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-15T15:42:06Z",
-      "summary": "The Supreme Court closed the book on Apple's Masimo fight in one line, yet the same day's quieter Siri decision may threaten the stock far more. Why does a delayed watch feature matter more than a legal loss?",
+      "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-16T08:16:52Z",
+      "summary": "The investment research firm expects TSM stock to gain 120% over the next 12 months.",
       "tickers": [
-        "AAPL"
+        "GS"
       ],
       "rank": 7
     },
     {
-      "title": "OpenAI Is Reportedly Missing Its Q4 Targets. That’s a Bigger Problem for Cerebras Than for Nvidia",
-      "link": "https://www.tikr.com/blog/openai-is-reportedly-missing-its-q4-targets-thats-a-bigger-problem-for-cerebras-than-for-nvidia?ref=yahoofinance&tlnk=yf-261215-8jqxh4ww&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-15T15:38:19Z",
-      "summary": "Key TakeawaysOpenAI reportedly fell short of its fourth-quarter revenue targets in November, and its enterprise revenue grew just 1% from October. Cerebras has far more riding on OpenAI than Nvidia does: OpenAI made up…",
+      "title": "3 Compliance Software Stocks Investors May Watch As Export Rules Tighten",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-compliance-software-stocks-investors-080935640.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-16T08:09:35Z",
+      "summary": "Export controls on advanced chips and AI servers are no longer a backstage policy issue; they now sit on the same table as your portfolio decisions. Tightening scrutiny around Nvidia hardware shipments to ByteDance,…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+      "link": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
+      "publisher": "euronews.com via Yahoo Finance",
+      "published": "2026-12-16T08:06:36Z",
+      "summary": "Nvidia shares fell a further 3.6% on Tuesday, bringing the company's losses to half its market value since October's record high. CEO Jensen Huang reportedly admitted to multiple affairs with foreign nationals at a…",
       "tickers": [
         "NVDA"
       ],
       "rank": 8
     },
     {
-      "title": "Costco promises new benefits to answer Walmart’s $120 membership",
-      "link": "https://www.thestreet.com/retail/costco-promises-new-benefits-to-answer-walmart-120-membership?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-15T15:37:00Z",
-      "summary": "Walmart+ offers members benefits that Costco doesn’t offer.",
+      "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
+      "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-16T08:05:02Z",
+      "summary": "Nvidia has bounced back from past drawdowns, but it could take a while.",
       "tickers": [
-        "WMT",
-        "COST"
+        "NVDA"
       ],
       "rank": 9
     }
