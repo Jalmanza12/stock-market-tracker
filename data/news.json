@@ -116,6 +116,18 @@
   ],
   "stocks": [
     {
+      "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?",
+      "link": "https://www.fool.com/investing/2026/12/16/alphabet-vs-amazon-which-is-the-better-ai-stock-to-own-for-the-next-10-years/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-16T09:39:01Z",
+      "summary": "Two of the biggest AI infrastructure spenders could see huge returns on those investments over the next decade.",
+      "tickers": [
+        "GOOGL",
+        "AMZN"
+      ],
+      "rank": 2
+    },
+    {
       "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
@@ -124,7 +136,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 17
+      "rank": 1
     },
     {
       "title": "Amazon expands 30-minute delivery service to 300 US locations",
@@ -135,7 +147,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
@@ -146,7 +158,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Google Unveils New Flow Agent to Expand AI Video Creation",
@@ -168,7 +180,7 @@
       "tickers": [
         "WMT"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
@@ -180,7 +192,7 @@
         "GOOGL",
         "AMZN"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Uber Is “One of the Most Misunderstood and Mispriced Names,” per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
@@ -202,7 +214,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
@@ -213,7 +225,7 @@
       "tickers": [
         "GS"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "3 Compliance Software Stocks Investors May Watch As Export Rules Tighten",
@@ -224,29 +236,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 14
-    },
-    {
-      "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-      "link": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge?.tsrc=rss",
-      "publisher": "euronews.com via Yahoo Finance",
-      "published": "2026-12-16T08:06:36Z",
-      "summary": "Nvidia shares fell a further 3.6% on Tuesday, bringing the company's losses to half its market value since October's record high. CEO Jensen Huang reportedly admitted to multiple affairs with foreign nationals at a…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
-      "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-16T08:05:02Z",
-      "summary": "Nvidia has bounced back from past drawdowns, but it could take a while.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 9
+      "rank": 15
     }
   ]
 }
