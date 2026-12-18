@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "publisher": "CNBC",
+      "published": "2026-12-18T00:00:10Z",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "publisher": "CNBC",
+      "published": "2026-12-17T15:09:51Z",
+      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "tickers": [],
+      "rank": 2
+    },
+    {
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "publisher": "CNBC",
+      "published": "2026-12-17T08:56:23Z",
+      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "tickers": [],
+      "rank": 3
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "publisher": "CNBC",
+      "published": "2026-12-17T03:52:12Z",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "tickers": [],
+      "rank": 4
+    },
     {
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
       "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
@@ -12,7 +48,7 @@
       "published": "2026-12-17T00:01:01Z",
       "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
       "tickers": [],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -21,7 +57,7 @@
       "published": "2026-12-16T01:30:39Z",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "tickers": [],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "The economy isn't doing Main Street many favors",
@@ -30,7 +66,7 @@
       "published": "2026-12-15T17:00:32Z",
       "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
       "tickers": [],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -39,7 +75,7 @@
       "published": "2026-12-15T15:45:12Z",
       "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
       "tickers": [],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -48,7 +84,7 @@
       "published": "2026-12-15T03:30:00Z",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "tickers": [],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -57,7 +93,7 @@
       "published": "2026-12-14T11:07:32Z",
       "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
       "tickers": [],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
@@ -66,7 +102,7 @@
       "published": "2026-12-14T14:21:00Z",
       "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
       "tickers": [],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
@@ -75,203 +111,130 @@
       "published": "2026-12-14T13:08:20Z",
       "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
       "tickers": [],
-      "rank": 8
-    },
-    {
-      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "publisher": "CNBC",
-      "published": "2026-12-11T20:37:45Z",
-      "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-      "tickers": [],
-      "rank": 9
-    },
-    {
-      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "publisher": "CNBC",
-      "published": "2026-12-10T19:51:51Z",
-      "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-      "tickers": [],
-      "rank": 10
-    },
-    {
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "publisher": "CNBC",
-      "published": "2026-12-10T22:57:36Z",
-      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "publisher": "CNBC",
-      "published": "2026-12-10T12:52:50Z",
-      "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
-      "link": "https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-17T02:35:24Z",
-      "summary": "On April 30, 2026, Tim Cook, who was CEO of Apple (NASDAQ:AAPL) at the time, made a promise on the company's earnings call: \"In terms of applying for a refund of tariffs paid, we are following the established…",
+      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T00:46:14Z",
+      "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
       "tickers": [
-        "AAPL"
+        "NVDA"
       ],
       "rank": 1
     },
     {
-      "title": "Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech",
-      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
       "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-17T02:22:03Z",
-      "summary": "Trump called the White House Accord on Super Intelligence, first announced in September, a “resounding success.”",
+      "published": "2026-12-18T00:29:22Z",
+      "summary": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
       "tickers": [
-        "MSFT",
-        "GOOGL",
-        "AMZN"
+        "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-      "link": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-17T02:17:00Z",
-      "summary": "A scandal at Nvidia could now hurt the company that helps make its chips.",
+      "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+      "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-18T00:26:01Z",
+      "summary": "Nvidia sold Intel stock at the right time.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/could-cerebras-systems-cbrs-change-001453126.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T00:14:53Z",
+      "summary": "Cerebras Systems (NasdaqGS:CBRS) announced a multi-year partnership with Nvidia to combine their technologies for accelerated AI workloads. The joint offerings are planned to be available on Cerebras Cloud by the end…",
       "tickers": [
         "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin",
-      "link": "https://finance.yahoo.com/energy/articles/chevron-cvx-gets-texas-approval-021647108.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-17T02:16:47Z",
-      "summary": "Chevron (NYSE: CVX) and a partner have received Texas approval for a 2.7 gigawatt power plant tied to a Microsoft data center in the Permian Basin. The permitted facility is described as one of the largest proposed…",
+      "title": "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvo-stock-advances-after-hours-on-glemway-fda-nod-intensifying-obesity-market-share-fight-with-lilly/cNddP6VRa2y?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-18T00:13:16Z",
+      "summary": "Glemway pairs semaglutide—the active ingredient in Wegovy and Ozempic—with cagrilintide, another compound that promotes satiety.",
       "tickers": [
-        "MSFT"
+        "LLY"
       ],
       "rank": 5
     },
     {
-      "title": "How Investors May Respond To Google (GOOGL) FTC Privacy Settlement",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-google-googl-021108586.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-17T02:11:08Z",
-      "summary": "Alphabet’s Google resolved Federal Trade Commission allegations over children’s privacy with a US$1b settlement and agreed to let parents and schools switch off AI Mode and AI Overviews in Search, while partners such…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 17
-    },
-    {
-      "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-      "link": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "publisher": "beincrypto.com via Yahoo Finance",
-      "published": "2026-12-17T02:11:00Z",
-      "summary": "Micron stock jumped on an $8.5 billion Apple deal. Can Thursday's earnings report keep the rally going after a few green days?",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Nvidia Finally Filed Its 10-Q. Could It Kickstart a Rally to End 2026?",
-      "link": "https://www.fool.com/investing/2026/12/16/nvidia-finally-filed-its-10-q-could-it-could-kickstart-a-rally-to-end-2026/?.tsrc=rss",
+      "title": "American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-mastercard-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-17T02:10:02Z",
-      "summary": "The chipmaker's official quarterly filing addressed some issues, but left a lot of questions open.",
+      "published": "2026-12-18T00:05:02Z",
+      "summary": "Amex lends to its cardholders while Mastercard earns fees without taking on credit risk, and their valuations sit far apart.",
       "tickers": [
-        "NVDA"
+        "MA"
       ],
       "rank": 7
     },
     {
-      "title": "JBL Stock Heads For Best Week Since March 2020: What’s Driving Goldman Sachs’s Bullish Call Despite Price Target Cut?",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jbl-stock-jabil-goldman-sachs-bullish-q1-earnings-price-target/cNdT6rWRac7?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-17T02:02:14Z",
-      "summary": "Goldman Sachs sees multiple streams of revenue opportunities for Jabil.",
+      "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-18T00:00:00Z",
+      "summary": "One surprise pick left his host completely stunned.",
       "tickers": [
-        "GS"
+        "NVDA"
       ],
       "rank": 8
     },
     {
-      "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-get-out-nvidia-micron-picks-elon-musk-spacex-own-next-10-years/cNdTCNfRace?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-17T01:57:46Z",
-      "summary": "Jim Cramer warned investors to exit Nvidia and Micron, calling them “bears disguised as bulls” amid concerns over earnings estimates.",
+      "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
+      "link": "https://finance.yahoo.com/economy/policy/articles/amazon-faces-nyc-delivery-curbs-232854571.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-17T23:28:54Z",
+      "summary": "Investing.com -- New York City lawmakers voted 41-8 on Thursday to pass the Delivery Protection Act, a Mayor Zohran Mamdani-backed measure that forces Amazon.com Inc (NASDAQ:AMZN) to relinquish operational control over…",
       "tickers": [
-        "NVDA"
+        "AMZN"
       ],
       "rank": 9
     },
     {
-      "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
-      "link": "https://www.fool.com/investing/2026/12/16/nvidia-is-down-nearly-50-from-its-high-history-says-a-usd10-000-investment-made-now-could-be-worth-this-much-by-2027/?.tsrc=rss",
+      "title": "Is Nvidia Stock a Bargain or a Falling Knife?",
+      "link": "https://www.fool.com/investing/2026/12/17/is-nvidia-stock-a-bargain-or-a-falling-knife/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-17T01:38:01Z",
-      "summary": "Nvidia's stock is priced like failure is right around the corner.",
+      "published": "2026-12-17T23:20:02Z",
+      "summary": "Nvidia's sell-off has pushed its valuation to remarkably low levels despite accelerating earnings growth.",
       "tickers": [
         "NVDA"
       ],
       "rank": 10
     },
     {
-      "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-      "link": "https://finance.yahoo.com/technology/ai/articles/agreed-allow-amazon-microsoft-trump-013532974.html?.tsrc=rss",
+      "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-17T01:35:32Z",
-      "summary": "On Wednesday, President Donald Trump said that Amazon.com, Inc. (NASDAQ:AMZN) and Microsoft Corp. (NASDAQ:MSFT) will be allowed to join the White House Accord on Super Intelligence. Amazon, Microsoft to Make Same AI…",
+      "published": "2026-12-17T23:19:25Z",
+      "summary": "Micron Technology announced an expanded partnership with Apple to produce advanced LPDDR5X memory for Apple’s in-house 5G modems at its Manassas, Virginia facility, backed by about $8.5b in purchase commitments and…",
       "tickers": [
-        "MSFT",
-        "AMZN"
+        "AAPL"
       ],
       "rank": 11
     },
     {
-      "title": "Apple, Not Nvidia, Could Trigger Nasdaq 100's 6% Drop Before Christmas, Strategist Warns: 'Eventually the Market Comes for Everyone'",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-not-nvidia-could-trigger-013005855.html?.tsrc=rss",
+      "title": "Creator Advertising Rollout Might Change The Case For Investing In Walmart (WMT)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/creator-advertising-rollout-might-change-231846710.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-17T01:30:05Z",
-      "summary": "Quick Read BTIG’s Jonathan Krinsky says the Nasdaq 100 has set off a rare warning sign that has shown up in past bear markets. After it appeared before, the index fell a median 6% over the next 10 days. Apple...",
+      "published": "2026-12-17T23:18:46Z",
+      "summary": "Wet Brush and Goody announced a colorful Vera Bradley collaboration, with 25 printed hair accessories and brushes rolling out exclusively at Walmart in stores and online, priced between $7.99 and $17.99 and fully…",
       "tickers": [
-        "AAPL",
-        "NVDA"
+        "WMT"
       ],
       "rank": 12
-    },
-    {
-      "title": "Google Locks In 519K SF In San Francisco Financial District Office Complex",
-      "link": "https://www.bisnow.com/news/san-francisco/office/google-locks-in-519k-sf-in-financial-district-office-complex?.tsrc=rss",
-      "publisher": "bisnow.com via Yahoo Finance",
-      "published": "2026-12-17T01:21:36Z",
-      "summary": "Google renews and expands its Rincon Center office lease through 2038, occupying both San Francisco towers.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
-      "link": "https://www.cnn.com/business/video/commerce-secretary-howard-lutnick-nvidia-scandal?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-      "publisher": "cnn.com via Yahoo Finance",
-      "published": "2026-12-17T01:12:35Z",
-      "summary": "As Howard Lutnick prepares to testify before the Senate on Thursday, questions swirl around whether his department was too lax in regulating Nvidia when it came to export licensing and controls on its chips. CNN’s…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 14
     }
   ]
 }
