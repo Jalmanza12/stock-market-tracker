@@ -116,93 +116,115 @@
   ],
   "stocks": [
     {
-      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T01:15:55Z",
-      "summary": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-19T01:02:35Z",
-      "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
-      "tickers": [
-        "MSFT",
-        "BAC"
-      ],
-      "rank": 1
-    },
-    {
-      "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
-      "link": "https://www.fool.com/investing/2026/12/18/if-you-had-invested-usd10-000-in-nvidia-stock-20-years-ago-here-s-how-much-you-d-have-today/?.tsrc=rss",
+      "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+      "link": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-19T00:53:01Z",
-      "summary": "Spoiler alert: Despite the recent plunge, you'd still have a huge return on that investment.",
+      "published": "2026-12-19T23:05:01Z",
+      "summary": "Nvidia's upside is greater, but it must have positive headlines to turn it around.",
       "tickers": [
         "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
-      "link": "https://finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T00:49:00Z",
-      "summary": "Stocks hit by scandals can take almost a year to claw back losses.",
+      "title": "Novo's newest weapon could shake up its fight with Lilly",
+      "link": "https://www.thestreet.com/investing/stocks/novos-newest-weapon-could-shake-up-its-fight-with-lilly?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-19T22:33:00Z",
+      "summary": "Novo Nordisk’s new weekly shot costs less than Zepbound, but Lilly has a stronger drug on the way.",
       "tickers": [
-        "NVDA"
+        "LLY"
       ],
       "rank": 3
     },
     {
-      "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
-      "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-19T00:34:06Z",
-      "summary": "Apple's first Houston-built Mac minis are shipping, but the label on the box hides what actually comes from Texas. Before shareholders cheer, look at who does the work, what still arrives from overseas, and the memory…",
+      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+      "link": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data?.tsrc=rss",
+      "publisher": "foxbusiness.com via Yahoo Finance",
+      "published": "2026-12-19T21:35:30Z",
+      "summary": "Commerce Secretary Howard Lutnick testified on Capitol Hill as New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
       "tickers": [
-        "AAPL"
-      ],
-      "rank": 4
-    },
-    {
-      "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T00:25:47Z",
-      "summary": "Dell Technologies was recently added to the Russell Top 50 Index and is supplying AI infrastructure for TerraFlow Energy's new Center of Excellence, which integrates the Dell AI Factory with NVIDIA and a large scale…",
-      "tickers": [
-        "NVDA"
+        "AMZN"
       ],
       "rank": 5
     },
     {
-      "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
-      "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-19T00:17:00Z",
-      "summary": "One hidden shipping cost rattles the crude forecast.",
+      "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
+      "link": "https://finance.yahoo.com/technology/ai/articles/super-bullish-elon-musk-spacex-213004339.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T21:30:04Z",
+      "summary": "Quick Read Apollo Global Management and Goldman Sachs secured approximately $44 billion in financing for SpaceX to acquire Nvidia’s next-generation AI chips, in a deal that drew strong institutional investor demand.…",
       "tickers": [
+        "NVDA",
         "GS"
       ],
       "rank": 6
     },
     {
-      "title": "Mastercard (MA) Stock Looks Undervalued On Its 87% Five Year Run",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-stock-looks-undervalued-001623352.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T00:16:23Z",
-      "summary": "Mastercard has delivered strong long term share gains, yet with the stock now reflecting years of optimism, the live question is whether the price still lines up with the returns it earns on its capital. Over the past…",
+      "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/19/here-s-what-nvidia-s-stock-price-could-be-by-the-end-of-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-19T21:12:01Z",
+      "summary": "The iconic chipmaker is going through a difficult stretch.",
       "tickers": [
-        "MA"
+        "NVDA"
       ],
       "rank": 7
+    },
+    {
+      "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T21:08:12Z",
+      "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities.…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+      "link": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-19T20:20:02Z",
+      "summary": "Apple doesn't need to spend on AI data centers -- as its peers do -- to win with the technology.",
+      "tickers": [
+        "AAPL"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
+      "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-19T20:17:00Z",
+      "summary": "Satya Nadella sold 838,584 Microsoft shares for $285 million in November 2021, less than six weeks before Washington's 7% capital gains tax began. Five years later, a 66-year-old retiree with 2,500 shares can sell half…",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Why Is Johnson & Johnson (JNJ) Backing $285 Million In Biologics And Robotics?",
+      "link": "https://finance.yahoo.com/healthcare/articles/why-johnson-johnson-jnj-backing-200631160.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T20:06:31Z",
+      "summary": "Johnson & Johnson (NYSE: JNJ) backed Airfield Bio's US$285m launch focused on biologic therapies for COPD and asthma. The company reported positive clinical results for its OTTAVAT robotic surgical system in bariatric…",
+      "tickers": [
+        "JNJ"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-joined-white-200631297.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T20:06:31Z",
+      "summary": "Amazon.com (NasdaqGS:AMZN) signed the White House Super Intelligence Accord on 19 December 2026 alongside other major AI developers. The accord sets government backed oversight for Amazon's advanced AI models,…",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 12
     }
   ]
 }
