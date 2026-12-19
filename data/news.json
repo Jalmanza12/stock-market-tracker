@@ -116,6 +116,51 @@
   ],
   "stocks": [
     {
+      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T01:15:55Z",
+      "summary": "Alphabet (NasdaqGS:GOOGL) is facing lawsuits from four U.S. states seeking to pause advanced AI model development pending safety reviews. The complaints target Alphabet and several large AI developers over alleged…",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-19T01:02:35Z",
+      "summary": "Cybersecurity stocks were among the top gainers after BofA highlighted a “golden age” for cybersecurity.",
+      "tickers": [
+        "MSFT",
+        "BAC"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+      "link": "https://www.fool.com/investing/2026/12/18/if-you-had-invested-usd10-000-in-nvidia-stock-20-years-ago-here-s-how-much-you-d-have-today/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-19T00:53:01Z",
+      "summary": "Spoiler alert: Despite the recent plunge, you'd still have a huge return on that investment.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+      "link": "https://finance.yahoo.com/m/f0ca9ce8-911a-3723-9cb0-06b52d9f23c4/nvidia-stock%E2%80%99s-recovery-is-an.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T00:49:00Z",
+      "summary": "Stocks hit by scandals can take almost a year to claw back losses.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 3
+    },
+    {
       "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
       "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
       "publisher": "247wallst.com via Yahoo Finance",
@@ -124,7 +169,7 @@
       "tickers": [
         "AAPL"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
@@ -135,7 +180,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
@@ -146,7 +191,7 @@
       "tickers": [
         "GS"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Mastercard (MA) Stock Looks Undervalued On Its 87% Five Year Run",
@@ -157,107 +202,7 @@
       "tickers": [
         "MA"
       ],
-      "rank": 4
-    },
-    {
-      "title": "Why Quantinuum Stock Popped on Friday",
-      "link": "https://www.fool.com/investing/2026/12/18/why-quantinuum-stock-popped-on-friday/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-19T00:01:17Z",
-      "summary": "JPMorgan just set a July 1 deadline for achieving Post-Quantum Cryptography.",
-      "tickers": [
-        "JPM"
-      ],
-      "rank": 13
-    },
-    {
-      "title": "Costco, Sam’s Club finally agree on key store policy",
-      "link": "https://www.thestreet.com/retail/costco-sams-club-closed-christmas-day-december-25-2026?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-19T00:00:00Z",
-      "summary": "The two warehouse club giants may be competitors, but there’s one area where they see eye to eye.",
-      "tickers": [
-        "COST"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-      "link": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-18T23:30:01Z",
-      "summary": "Apple's first foldable iPhone is finally easy to find in stores, and I think the real test is how many people holding older iPhones decide 2027 is the year to trade up.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-18T23:00:04Z",
-      "summary": "Quick Read Eli Lilly is being compared to Nvidia as one wealth manager sees its weight-loss drug opportunity as still in the early innings, despite the company’s massive valuation. Morgan Stanley raised its price…",
-      "tickers": [
-        "NVDA",
-        "LLY"
-      ],
       "rank": 7
-    },
-    {
-      "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
-      "link": "https://www.tikr.com/blog/forget-nvidia-spacex-has-more-to-lose-from-anthropics-possible-17-billion-chip-borrowing?ref=yahoofinance&tlnk=yf-261218-85x4ccw8&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-18T22:48:36Z",
-      "summary": "Key TakeawaysAnthropic (ANT) is reportedly in talks to borrow $17 billion to purchase chips from Nvidia (NVDA). SpaceX (SPCX) has more to lose because Anthropic rents computing capacity from the company for $1.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 15
-    },
-    {
-      "title": "What Visa (V) Got for Roughly $2.4 Billion",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-got-roughly-2-223737107.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-18T22:37:37Z",
-      "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Visa Inc. (NYSE:V) ranked 8th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025,…",
-      "tickers": [
-        "V"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Why Guggenheim Started Mastercard (MA) at Buy",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-guggenheim-started-mastercard-ma-223731552.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-18T22:37:31Z",
-      "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Mastercard Incorporated (NYSE:MA) ranked 9th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors…",
-      "tickers": [
-        "MA"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-hire-former-walmart-executive-223640886.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-18T22:36:40Z",
-      "summary": "Investing.com -- Kroger Company (NYSE:KR) is tapping a veteran Walmart executive to lead its merchandising and pricing strategy as the grocer works to defend market share against intensifying competition, according to…",
-      "tickers": [
-        "WMT"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Apple and 4 More Stocks Get Analyst Attention",
-      "link": "https://finance.yahoo.com/m/9f583491-8878-343c-83e0-9fd9c943e075/apple-and-4-more-stocks-get.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-18T22:34:00Z",
-      "summary": "Analysts also report on Sphere Entertainment, Lyft, Veeva Systems, and Oracle.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 11
     }
   ]
 }
