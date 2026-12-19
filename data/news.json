@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
     {
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
       "publisher": "CNBC",
-      "published": "2026-12-18T00:00:10Z",
+      "published": "2026-12-18T03:58:03Z",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "tickers": [],
       "rank": 1
@@ -116,92 +116,148 @@
   ],
   "stocks": [
     {
-      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
-      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-18T01:34:22Z",
-      "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+      "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
+      "link": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-19T00:34:06Z",
+      "summary": "Apple's first Houston-built Mac minis are shipping, but the label on the box hides what actually comes from Texas. Before shareholders cheer, look at who does the work, what still arrives from overseas, and the memory…",
       "tickers": [
-        "NVDA"
+        "AAPL"
       ],
       "rank": 1
     },
     {
-      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-18T00:29:22Z",
-      "summary": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+      "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-ai-server-demand-change-002547920.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-19T00:25:47Z",
+      "summary": "Dell Technologies was recently added to the Russell Top 50 Index and is supplying AI infrastructure for TerraFlow Energy's new Center of Excellence, which integrates the Dell AI Factory with NVIDIA and a large scale…",
       "tickers": [
         "NVDA"
       ],
       "rank": 2
     },
     {
-      "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
-      "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-18T00:26:01Z",
-      "summary": "Nvidia sold Intel stock at the right time.",
+      "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
+      "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-19T00:17:00Z",
+      "summary": "One hidden shipping cost rattles the crude forecast.",
       "tickers": [
-        "NVDA"
+        "GS"
       ],
       "rank": 3
     },
     {
-      "title": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/could-cerebras-systems-cbrs-change-001453126.html?.tsrc=rss",
+      "title": "Mastercard (MA) Stock Looks Undervalued On Its 87% Five Year Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-stock-looks-undervalued-001623352.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-18T00:14:53Z",
-      "summary": "Cerebras Systems (NasdaqGS:CBRS) announced a multi-year partnership with Nvidia to combine their technologies for accelerated AI workloads. The joint offerings are planned to be available on Cerebras Cloud by the end…",
+      "published": "2026-12-19T00:16:23Z",
+      "summary": "Mastercard has delivered strong long term share gains, yet with the stock now reflecting years of optimism, the live question is whether the price still lines up with the returns it earns on its capital. Over the past…",
       "tickers": [
-        "NVDA"
+        "MA"
       ],
       "rank": 4
     },
     {
-      "title": "NVO Stock Advances After-Hours On Glemway FDA Nod, Intensifying Obesity Market Share Fight With Lilly",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvo-stock-advances-after-hours-on-glemway-fda-nod-intensifying-obesity-market-share-fight-with-lilly/cNddP6VRa2y?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-18T00:13:16Z",
-      "summary": "Glemway pairs semaglutide—the active ingredient in Wegovy and Ozempic—with cagrilintide, another compound that promotes satiety.",
+      "title": "Why Quantinuum Stock Popped on Friday",
+      "link": "https://www.fool.com/investing/2026/12/18/why-quantinuum-stock-popped-on-friday/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-19T00:01:17Z",
+      "summary": "JPMorgan just set a July 1 deadline for achieving Post-Quantum Cryptography.",
       "tickers": [
-        "LLY"
+        "JPM"
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Costco, Sam’s Club finally agree on key store policy",
+      "link": "https://www.thestreet.com/retail/costco-sams-club-closed-christmas-day-december-25-2026?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-19T00:00:00Z",
+      "summary": "The two warehouse club giants may be competitors, but there’s one area where they see eye to eye.",
+      "tickers": [
+        "COST"
       ],
       "rank": 5
     },
     {
-      "title": "American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/17/american-express-vs-mastercard-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
+      "link": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-18T00:05:02Z",
-      "summary": "Amex lends to its cardholders while Mastercard earns fees without taking on credit risk, and their valuations sit far apart.",
+      "published": "2026-12-18T23:30:01Z",
+      "summary": "Apple's first foldable iPhone is finally easy to find in stores, and I think the real test is how many people holding older iPhones decide 2027 is the year to trade up.",
       "tickers": [
-        "MA"
+        "AAPL"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-next-nvidia-cio-230004663.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T23:00:04Z",
+      "summary": "Quick Read Eli Lilly is being compared to Nvidia as one wealth manager sees its weight-loss drug opportunity as still in the early innings, despite the company’s massive valuation. Morgan Stanley raised its price…",
+      "tickers": [
+        "NVDA",
+        "LLY"
       ],
       "rank": 7
     },
     {
-      "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-18T00:00:00Z",
-      "summary": "One surprise pick left his host completely stunned.",
+      "title": "Forget Nvidia: SpaceX Has More to Lose From Anthropic’s Possible $17 Billion Chip Borrowing",
+      "link": "https://www.tikr.com/blog/forget-nvidia-spacex-has-more-to-lose-from-anthropics-possible-17-billion-chip-borrowing?ref=yahoofinance&tlnk=yf-261218-85x4ccw8&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-18T22:48:36Z",
+      "summary": "Key TakeawaysAnthropic (ANT) is reportedly in talks to borrow $17 billion to purchase chips from Nvidia (NVDA). SpaceX (SPCX) has more to lose because Anthropic rents computing capacity from the company for $1.",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 15
+    },
+    {
+      "title": "What Visa (V) Got for Roughly $2.4 Billion",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-got-roughly-2-223737107.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T22:37:37Z",
+      "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Visa Inc. (NYSE:V) ranked 8th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025,…",
+      "tickers": [
+        "V"
       ],
       "rank": 8
     },
     {
-      "title": "Amazon faces new NYC delivery curbs as lawmakers pass Mamdani-backed bill",
-      "link": "https://finance.yahoo.com/economy/policy/articles/amazon-faces-nyc-delivery-curbs-232854571.html?.tsrc=rss",
+      "title": "Why Guggenheim Started Mastercard (MA) at Buy",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-guggenheim-started-mastercard-ma-223731552.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-17T23:28:54Z",
-      "summary": "Investing.com -- New York City lawmakers voted 41-8 on Thursday to pass the Delivery Protection Act, a Mayor Zohran Mamdani-backed measure that forces Amazon.com Inc (NASDAQ:AMZN) to relinquish operational control over…",
+      "published": "2026-12-18T22:37:31Z",
+      "summary": "We just published a list of the Hedge Funds’ 10 Favorite Stocks Right Now and Mastercard Incorporated (NYSE:MA) ranked 9th on this list. Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors…",
       "tickers": [
-        "AMZN"
+        "MA"
       ],
       "rank": 9
+    },
+    {
+      "title": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-hire-former-walmart-executive-223640886.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T22:36:40Z",
+      "summary": "Investing.com -- Kroger Company (NYSE:KR) is tapping a veteran Walmart executive to lead its merchandising and pricing strategy as the grocer works to defend market share against intensifying competition, according to…",
+      "tickers": [
+        "WMT"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Apple and 4 More Stocks Get Analyst Attention",
+      "link": "https://finance.yahoo.com/m/9f583491-8878-343c-83e0-9fd9c943e075/apple-and-4-more-stocks-get.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-18T22:34:00Z",
+      "summary": "Analysts also report on Sphere Entertainment, Lyft, Veeva Systems, and Oracle.",
+      "tickers": [
+        "AAPL"
+      ],
+      "rank": 11
     }
   ]
 }
