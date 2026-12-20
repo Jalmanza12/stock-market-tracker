@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,6 +116,39 @@
   ],
   "stocks": [
     {
+      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
+      "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-20T01:16:26Z",
+      "summary": "Vistra shares have slid even as AI power demand surges, and Texas data center doubts are a big reason why. A reported Pennsylvania nuclear deal with a familiar customer could shift the story, but only if investors read…",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Bank of America rethinks Anthropic stock ahead of 2027",
+      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-rethinks-anthropic-stock-ahead-of-2027?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-20T01:03:00Z",
+      "summary": "Bank of America sizes up Anthropic stock, and one prediction carries most of the weight",
+      "tickers": [
+        "BAC"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Amazon loses NYC delivery fight, warns of potential $5 fee",
+      "link": "https://www.thestreet.com/employment/amazon-loses-nyc-delivery-fight-warns-of-potential-5-fee?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-20T00:37:00Z",
+      "summary": "A landmark 41-8 vote could reshape Amazon’s delivery network, with potential consequences for shoppers beyond New York.",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 3
+    },
+    {
       "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
       "link": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -124,7 +157,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Novo's newest weapon could shake up its fight with Lilly",
@@ -135,7 +168,7 @@
       "tickers": [
         "LLY"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
@@ -146,7 +179,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
@@ -158,7 +191,7 @@
         "NVDA",
         "GS"
       ],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
@@ -169,7 +202,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
@@ -180,51 +213,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 14
-    },
-    {
-      "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
-      "link": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-19T20:20:02Z",
-      "summary": "Apple doesn't need to spend on AI data centers -- as its peers do -- to win with the technology.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
-      "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-19T20:17:00Z",
-      "summary": "Satya Nadella sold 838,584 Microsoft shares for $285 million in November 2021, less than six weeks before Washington's 7% capital gains tax began. Five years later, a 66-year-old retiree with 2,500 shares can sell half…",
-      "tickers": [
-        "MSFT"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Why Is Johnson & Johnson (JNJ) Backing $285 Million In Biologics And Robotics?",
-      "link": "https://finance.yahoo.com/healthcare/articles/why-johnson-johnson-jnj-backing-200631160.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T20:06:31Z",
-      "summary": "Johnson & Johnson (NYSE: JNJ) backed Airfield Bio's US$285m launch focused on biologic therapies for COPD and asthma. The company reported positive clinical results for its OTTAVAT robotic surgical system in bariatric…",
-      "tickers": [
-        "JNJ"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-joined-white-200631297.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T20:06:31Z",
-      "summary": "Amazon.com (NasdaqGS:AMZN) signed the White House Super Intelligence Accord on 19 December 2026 alongside other major AI developers. The accord sets government backed oversight for Amazon's advanced AI models,…",
-      "tickers": [
-        "AMZN"
-      ],
-      "rank": 12
+      "rank": 16
     }
   ]
 }
