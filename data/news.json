@@ -116,6 +116,17 @@
   ],
   "stocks": [
     {
+      "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+      "link": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-21T01:09:22Z",
+      "summary": "Nvidia has bounced back from some nasty years in the stock market. This one, however, is unlike any other.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
       "title": "Why Is Procter & Gamble (PG) Tracking Influencer Content To Sales?",
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-tracking-231100577.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
@@ -124,7 +135,7 @@
       "tickers": [
         "WMT"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
@@ -135,7 +146,7 @@
       "tickers": [
         "LLY"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
@@ -146,7 +157,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
@@ -168,7 +179,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
@@ -180,7 +191,7 @@
         "WMT",
         "COST"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
@@ -191,7 +202,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
@@ -202,7 +213,7 @@
       "tickers": [
         "AAPL"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
@@ -224,7 +235,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 12
+      "rank": 13
     }
   ]
 }
