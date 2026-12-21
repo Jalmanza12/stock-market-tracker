@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,104 +116,115 @@
   ],
   "stocks": [
     {
-      "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
-      "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-20T01:16:26Z",
-      "summary": "Vistra shares have slid even as AI power demand surges, and Texas data center doubts are a big reason why. A reported Pennsylvania nuclear deal with a familiar customer could shift the story, but only if investors read…",
+      "title": "Why Is Procter & Gamble (PG) Tracking Influencer Content To Sales?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-tracking-231100577.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-20T23:11:00Z",
+      "summary": "Procter & Gamble (NYSE:PG) and Walmart are piloting a closed-loop creator measurement program tying influencer content directly to sales. The test connects creator campaigns to both in-store and Walmart.com…",
       "tickers": [
-        "AMZN"
-      ],
-      "rank": 1
-    },
-    {
-      "title": "Bank of America rethinks Anthropic stock ahead of 2027",
-      "link": "https://www.thestreet.com/investing/stocks/bank-of-america-rethinks-anthropic-stock-ahead-of-2027?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-20T01:03:00Z",
-      "summary": "Bank of America sizes up Anthropic stock, and one prediction carries most of the weight",
-      "tickers": [
-        "BAC"
+        "WMT"
       ],
       "rank": 2
     },
     {
-      "title": "Amazon loses NYC delivery fight, warns of potential $5 fee",
-      "link": "https://www.thestreet.com/employment/amazon-loses-nyc-delivery-fight-warns-of-potential-5-fee?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-20T00:37:00Z",
-      "summary": "A landmark 41-8 vote could reshape Amazon’s delivery network, with potential consequences for shoppers beyond New York.",
+      "title": "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
+      "link": "https://www.fool.com/investing/2026/12/20/eli-lilly-s-ceo-david-ricks-just-announced-great-news-for-investors/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-20T22:20:02Z",
+      "summary": "The untapped anti-obesity drug market makes for a strong bull case for the stock.",
       "tickers": [
-        "AMZN"
+        "LLY"
       ],
       "rank": 3
     },
     {
-      "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-      "link": "https://www.fool.com/investing/2026/12/19/better-ai-stock-for-2027-nvidia-vs-anthropic/?.tsrc=rss",
+      "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-20T21:07:03Z",
+      "summary": "NVIDIA (NasdaqGS: NVDA) faces fresh regulatory pressure after the U.S. Senate passed broad AI chip export control legislation in December 2026. The Senate package targets advanced semiconductor exports and tightens…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+      "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-19T23:05:01Z",
-      "summary": "Nvidia's upside is greater, but it must have positive headlines to turn it around.",
+      "published": "2026-12-20T20:50:02Z",
+      "summary": "Costco, Hermès, and Ferrari each get customers to pay up in a different way, and I think that ability matters even more when prices stay high.",
+      "tickers": [
+        "COST"
+      ],
+      "rank": 20
+    },
+    {
+      "title": "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
+      "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+      "publisher": "intellinews.com via Yahoo Finance",
+      "published": "2026-12-20T20:21:15Z",
+      "summary": "Nvidia’s participation in Kazakhstan’s Data Center Valley megaproject is “more of a PR stunt” than anything else, according to one observer, whose remarks underline how the investment is mired in uncertainty. Data…",
       "tickers": [
         "NVDA"
       ],
       "rank": 6
     },
     {
-      "title": "Novo's newest weapon could shake up its fight with Lilly",
-      "link": "https://www.thestreet.com/investing/stocks/novos-newest-weapon-could-shake-up-its-fight-with-lilly?.tsrc=rss",
+      "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+      "link": "https://www.thestreet.com/retail/major-bread-maker-recalls-36-products-sold-at-walmart-costco-aldi-target?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-19T22:33:00Z",
-      "summary": "Novo Nordisk’s new weekly shot costs less than Zepbound, but Lilly has a stronger drug on the way.",
+      "published": "2026-12-20T19:33:00Z",
+      "summary": "The recall affects eight bread brands, including Dave’s Killer Bread.",
       "tickers": [
-        "LLY"
+        "WMT",
+        "COST"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
-      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
-      "link": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data?.tsrc=rss",
-      "publisher": "foxbusiness.com via Yahoo Finance",
-      "published": "2026-12-19T21:35:30Z",
-      "summary": "Commerce Secretary Howard Lutnick testified on Capitol Hill as New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
+      "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+      "link": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-20T19:05:01Z",
+      "summary": "Wondering what's next for Nvidia? These factors will play important roles in shaping the stock's 2027 performance.",
       "tickers": [
-        "AMZN"
+        "NVDA"
       ],
       "rank": 9
     },
     {
-      "title": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
-      "link": "https://finance.yahoo.com/technology/ai/articles/super-bullish-elon-musk-spacex-213004339.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-19T21:30:04Z",
-      "summary": "Quick Read Apollo Global Management and Goldman Sachs secured approximately $44 billion in financing for SpaceX to acquire Nvidia’s next-generation AI chips, in a deal that drew strong institutional investor demand.…",
+      "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
+      "link": "https://www.barchart.com/story/news/9372424/apple-has-given-micron-an-8-5-billion-opportunity-3-missing-details-matter-for-mu-stock?.tsrc=rss",
+      "publisher": "barchart.com via Yahoo Finance",
+      "published": "2026-12-20T18:30:03Z",
+      "summary": "Micron has the earnings momentum and a major Apple deal, but the missing contract details could limit its stock’s upside.",
       "tickers": [
-        "NVDA",
-        "GS"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/19/here-s-what-nvidia-s-stock-price-could-be-by-the-end-of-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-19T21:12:01Z",
-      "summary": "The iconic chipmaker is going through a difficult stretch.",
-      "tickers": [
-        "NVDA"
+        "AAPL"
       ],
       "rank": 11
     },
     {
-      "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-      "link": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+      "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-19T21:08:12Z",
-      "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities.…",
+      "published": "2026-12-20T18:29:42Z",
+      "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 16
+      "rank": 1
+    },
+    {
+      "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+      "link": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-20T18:24:08Z",
+      "summary": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 12
     }
   ]
 }
