@@ -6,13 +6,22 @@
   ],
   "market": [
     {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "publisher": "CNBC",
+      "published": "2026-12-22T02:48:32Z",
+      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "tickers": [],
+      "rank": 1
+    },
+    {
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
       "publisher": "CNBC",
       "published": "2026-12-18T03:58:03Z",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -21,7 +30,7 @@
       "published": "2026-12-17T15:09:51Z",
       "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -30,7 +39,7 @@
       "published": "2026-12-17T08:56:23Z",
       "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -39,7 +48,7 @@
       "published": "2026-12-17T03:52:12Z",
       "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
@@ -48,7 +57,7 @@
       "published": "2026-12-17T00:01:01Z",
       "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -57,7 +66,7 @@
       "published": "2026-12-16T01:30:39Z",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "The economy isn't doing Main Street many favors",
@@ -66,7 +75,7 @@
       "published": "2026-12-15T17:00:32Z",
       "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -75,7 +84,7 @@
       "published": "2026-12-15T15:45:12Z",
       "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -84,7 +93,7 @@
       "published": "2026-12-15T03:30:00Z",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
@@ -93,7 +102,7 @@
       "published": "2026-12-14T11:07:32Z",
       "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
@@ -102,19 +111,21 @@
       "published": "2026-12-14T14:21:00Z",
       "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "publisher": "CNBC",
-      "published": "2026-12-14T13:08:20Z",
-      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
+    {
+      "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
+      "link": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T02:21:30Z",
+      "summary": "China’s Moonshot AI unveiled a new flash artificial intelligence model, the company’s first release following US moves to further limit China’s AI development by restricting the country’s remote access to Nvidia Corp.…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 15
+    },
     {
       "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
       "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
@@ -236,29 +247,6 @@
         "AMZN"
       ],
       "rank": 13
-    },
-    {
-      "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-      "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-22T00:05:01Z",
-      "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
-      "tickers": [
-        "MSFT"
-      ],
-      "rank": 14
-    },
-    {
-      "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
-      "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21T23:51:37Z",
-      "summary": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo",
-      "tickers": [
-        "JPM",
-        "BAC"
-      ],
-      "rank": 15
     }
   ]
 }
