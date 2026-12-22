@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,126 +116,149 @@
   ],
   "stocks": [
     {
-      "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-      "link": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-21T01:09:22Z",
-      "summary": "Nvidia has bounced back from some nasty years in the stock market. This one, however, is unlike any other.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 2
-    },
-    {
-      "title": "Why Is Procter & Gamble (PG) Tracking Influencer Content To Sales?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-procter-gamble-pg-tracking-231100577.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-20T23:11:00Z",
-      "summary": "Procter & Gamble (NYSE:PG) and Walmart are piloting a closed-loop creator measurement program tying influencer content directly to sales. The test connects creator campaigns to both in-store and Walmart.com…",
-      "tickers": [
-        "WMT"
-      ],
-      "rank": 3
-    },
-    {
-      "title": "Eli Lilly’s CEO, David Ricks, Just Announced Great News for Investors",
-      "link": "https://www.fool.com/investing/2026/12/20/eli-lilly-s-ceo-david-ricks-just-announced-great-news-for-investors/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-20T22:20:02Z",
-      "summary": "The untapped anti-obesity drug market makes for a strong bull case for the stock.",
-      "tickers": [
-        "LLY"
-      ],
-      "rank": 4
-    },
-    {
-      "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-20T21:07:03Z",
-      "summary": "NVIDIA (NasdaqGS: NVDA) faces fresh regulatory pressure after the U.S. Senate passed broad AI chip export control legislation in December 2026. The Senate package targets advanced semiconductor exports and tightens…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
-      "link": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-20T20:50:02Z",
-      "summary": "Costco, Hermès, and Ferrari each get customers to pay up in a different way, and I think that ability matters even more when prices stay high.",
-      "tickers": [
-        "COST"
-      ],
-      "rank": 20
-    },
-    {
-      "title": "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
-      "link": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
-      "publisher": "intellinews.com via Yahoo Finance",
-      "published": "2026-12-20T20:21:15Z",
-      "summary": "Nvidia’s participation in Kazakhstan’s Data Center Valley megaproject is “more of a PR stunt” than anything else, according to one observer, whose remarks underline how the investment is mired in uncertainty. Data…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
-      "link": "https://www.thestreet.com/retail/major-bread-maker-recalls-36-products-sold-at-walmart-costco-aldi-target?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-20T19:33:00Z",
-      "summary": "The recall affects eight bread brands, including Dave’s Killer Bread.",
-      "tickers": [
-        "WMT",
-        "COST"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
-      "link": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-20T19:05:01Z",
-      "summary": "Wondering what's next for Nvidia? These factors will play important roles in shaping the stock's 2027 performance.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
-    },
-    {
-      "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
-      "link": "https://www.barchart.com/story/news/9372424/apple-has-given-micron-an-8-5-billion-opportunity-3-missing-details-matter-for-mu-stock?.tsrc=rss",
-      "publisher": "barchart.com via Yahoo Finance",
-      "published": "2026-12-20T18:30:03Z",
-      "summary": "Micron has the earnings momentum and a major Apple deal, but the missing contract details could limit its stock’s upside.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-      "link": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-20T18:29:42Z",
-      "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-22T02:15:43Z",
+      "summary": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors.",
       "tickers": [
         "NVDA"
       ],
       "rank": 1
     },
     {
-      "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-      "link": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
+      "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-20T18:24:08Z",
-      "summary": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended…",
+      "published": "2026-12-22T02:09:10Z",
+      "summary": "In recent days, Microsoft CEO Satya Nadella has warned that AI driven cyberattacks are raising security costs, calling this a potential permanent tax on businesses and urging tighter controls on powerful models…",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific",
+      "link": "https://finance.yahoo.com/media-advertising/articles/visa-ubisoft-expand-strategic-partnership-020000626.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T02:00:00Z",
+      "summary": "Visa, a global leader in digital payments, and leading video game creator and publisher Ubisoft today announced the expansion of their partnership into Asia Pacific, enabling Visa's partners in the region to access…",
+      "tickers": [
+        "V"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+      "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-22T01:43:02Z",
+      "summary": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 16
+    },
+    {
+      "title": "Nvidia faces uncertain future as Senate targets AI exports",
+      "link": "https://www.thestreet.com/investing/nvidia-senate-ai-chip-exports?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-22T01:37:00Z",
+      "summary": "The China business is already shrinking, and the pressure is rising.",
       "tickers": [
         "NVDA"
       ],
+      "rank": 6
+    },
+    {
+      "title": "‘We Should Not Have Transition of Value From One Generation to the Next,’ Says Microsoft AI CEO Mustafa Suleyman, Who Just Called for a Massive Inheritance Tax Increase. A 68-Year-Old Widow With $2 Million Owes No Federal Estate Tax Today",
+      "link": "https://247wallst.com/investing/2026/12/21/we-should-not-have-transition-of-value-from-one-generation-to-the-next-says-microsoft-ai-ceo-mustafa-suleyman-who-just-called-for-a-massive-inheritance-tax-increase-a-68-year-old-widow-with-2/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-22T01:17:00Z",
+      "summary": "Microsoft AI chief Mustafa Suleyman said Britain should \"massively increase inheritance tax\" so most people start \"broadly afresh.\" Under U.S. law today, a 68-year-old widow with $2 million owes no federal estate tax,…",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "3 Cybersecurity Stocks Investors Are Watching As AI Threats Put Verification In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-cybersecurity-stocks-investors-watching-010932218.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T01:09:32Z",
+      "summary": "AI-driven cyber threats are moving faster than many defenses, and Microsoft’s public push for tougher rules and “verification by design” has turned cybersecurity and software verification from a niche interest into…",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
+      "link": "https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-22T00:50:02Z",
+      "summary": "Headlines coming from Huang's actions hurt Nvidia's stock weekly.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "The detail missing from data-center builder's $45B pause",
+      "link": "https://www.thestreet.com/investing/nscale-missing-detail-anthropic-monarch-ai-data-center-pause?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-22T00:34:59Z",
+      "summary": "A December statement from Nvidia-backed AI infrastructure company Nscale cited incomplete funding. But Anthropic may have been told more than the public.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-22T00:17:46Z",
+      "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+      "tickers": [
+        "NVDA",
+        "AMZN"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "3 Nuclear Energy Stocks for AI Data Center Power",
+      "link": "https://finance.yahoo.com/energy/articles/3-nuclear-energy-stocks-ai-001440348.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-22T00:14:40Z",
+      "summary": "Amazon’s plan to back small modular reactors for data center power has pushed nuclear energy from niche to front-page finance story. That move hints at long-lived cash flows, big capital projects, and shifting…",
+      "tickers": [
+        "AMZN"
+      ],
       "rank": 13
+    },
+    {
+      "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
+      "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-22T00:05:01Z",
+      "summary": "The special committees of the respective companies could not come to a comprehensive agreement.",
+      "tickers": [
+        "MSFT"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+      "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-21T23:51:37Z",
+      "summary": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo",
+      "tickers": [
+        "JPM",
+        "BAC"
+      ],
+      "rank": 15
     }
   ]
 }
