@@ -1,7 +1,8 @@
 {
   "date": "2026-12-23",
   "sources": [
-    "cnbc_news"
+    "cnbc_news",
+    "yahoo_news"
   ],
   "market": [
     {
@@ -113,5 +114,107 @@
       "rank": 12
     }
   ],
-  "stocks": []
+  "stocks": [
+    {
+      "title": "5 Stocks I'm Most Excited to Own in 2027",
+      "link": "https://www.fool.com/investing/2026/12/22/5-stocks-im-most-excited-to-own-in-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-23T02:50:02Z",
+      "summary": "Amazon, Royal Caribbean, Ulta Beauty, Starbucks, and Home Depot each have a clear reason to earn a spot in a portfolio built for 2027.",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Should Oral GLP 1 Approval Require Action From Eli Lilly (LLY) Investors?",
+      "link": "https://finance.yahoo.com/healthcare/articles/oral-glp-1-approval-require-020954726.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T02:09:54Z",
+      "summary": "Edison Scientific and PeptiDream disclosed new or expanded research collaborations with Eli Lilly, while Lilly ended its Foghorn oncology alliance and secured US and EU approvals for Foundayo, an oral GLP-1 therapy for…",
+      "tickers": [
+        "LLY"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
+      "link": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T02:09:27Z",
+      "summary": "Washington just fired a warning shot at Nvidia and its peers, and the Export Controls Modernization Act is already reshaping how investors think about semiconductor manufacturers and equipment suppliers with China…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+      "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-23T01:27:22Z",
+      "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+      "tickers": [
+        "AAPL",
+        "AMZN",
+        "LLY"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Should Holiday Sales Growth Require Action From Mastercard (MA) Investors?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-growth-require-action-011107981.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T01:11:07Z",
+      "summary": "AppZen announced an expanded relationship with Mastercard to layer its AI powered Card Audit tool on Mastercard's commercial payments rails, aiming to give issuers and corporates real time spend oversight, 100%…",
+      "tickers": [
+        "MA"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
+      "link": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T00:44:49Z",
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Marvell Technology, Inc. (NASDAQ:MRVL) ranked 6th on this list. Investors’ views on AI expenditure are…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
+      "link": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T00:43:38Z",
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Synopsys, Inc. (NASDAQ:SNPS) ranked 8th on this list. Investors’ views on AI expenditure are changing.…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+      "link": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T00:41:29Z",
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and KLA Corporation (NASDAQ:KLAC) ranked 9th on this list. Investors’ views on AI expenditure are…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-23T00:40:09Z",
+      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Astera Labs, Inc. (NASDAQ:ALAB) ranked 10th on this list. Investors’ views on AI expenditure are…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 9
+    }
+  ]
 }
