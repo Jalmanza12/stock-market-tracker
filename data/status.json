@@ -1,8 +1,8 @@
 {
-  "run_time": "2026-12-22T03:30:19Z",
-  "run_date": "2026-12-22",
+  "run_time": "2026-12-23T01:42:25Z",
+  "run_date": "2026-12-23",
   "first_run_date": "2026-12-01",
-  "days_with_success": 22,
+  "days_with_success": 23,
   "items": 15,
   "new_today": [],
   "gone_today": [],
@@ -21,9 +21,9 @@
     },
     {
       "name": "yahoo_news",
-      "ok": true,
-      "count": 20,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
     }
   ]
 }
