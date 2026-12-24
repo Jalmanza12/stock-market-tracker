@@ -116,6 +116,39 @@
   ],
   "stocks": [
     {
+      "title": "Nvidia stumbled in China; now Intel wants its spot",
+      "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-24T02:37:00Z",
+      "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Here's Where Nvidia Will Be by 2030",
+      "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-24T02:35:01Z",
+      "summary": "Nvidia's business could triple to quadruple if its projection is right.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
+      "link": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-24T02:11:11Z",
+      "summary": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 4
+    },
+    {
       "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
       "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -125,7 +158,7 @@
         "GOOGL",
         "AMZN"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
@@ -136,7 +169,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
@@ -147,7 +180,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
@@ -158,7 +191,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
@@ -166,50 +199,6 @@
       "publisher": "ibtimes.com via Yahoo Finance",
       "published": "2026-12-23T23:35:01Z",
       "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-23T23:15:36Z",
-      "summary": "IREN has brought its first managed AI Cloud services online at the Mackenzie campus, handing a Kubernetes-based NVIDIA B300 deployment to a customer and using its k0rdent AI control plane to run the managed…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-      "link": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
-      "publisher": "investorshub.advfn.com via Yahoo Finance",
-      "published": "2026-12-23T23:10:32Z",
-      "summary": "Key TakeawaysThe Dow Jones Industrial Average rose 0. 65% to 50,106.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
-      "link": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-23T23:10:25Z",
-      "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and Coherent Corp. (NYSE:COHR) ranked 7th on this list. Investors’ views on AI expenditure are changing.…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-23T23:10:10Z",
-      "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
       "tickers": [
         "NVDA"
       ],
