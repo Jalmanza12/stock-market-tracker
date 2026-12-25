@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "publisher": "CNBC",
+      "published": "2026-12-24T06:41:17Z",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "tickers": [],
+      "rank": 1
+    },
     {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
       "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
@@ -12,7 +21,7 @@
       "published": "2026-12-23T15:16:06Z",
       "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Japan’s megabanks are betting billions on India’s credit boom",
@@ -21,7 +30,7 @@
       "published": "2026-12-23T05:07:39Z",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -30,7 +39,7 @@
       "published": "2026-12-22T02:48:32Z",
       "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -39,7 +48,7 @@
       "published": "2026-12-18T03:58:03Z",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -48,7 +57,7 @@
       "published": "2026-12-17T15:09:51Z",
       "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -57,7 +66,7 @@
       "published": "2026-12-17T08:56:23Z",
       "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -66,7 +75,7 @@
       "published": "2026-12-17T03:52:12Z",
       "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
@@ -75,7 +84,7 @@
       "published": "2026-12-17T00:01:01Z",
       "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -84,7 +93,7 @@
       "published": "2026-12-16T01:30:39Z",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "The economy isn't doing Main Street many favors",
@@ -93,7 +102,7 @@
       "published": "2026-12-15T17:00:32Z",
       "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -102,107 +111,109 @@
       "published": "2026-12-15T15:45:12Z",
       "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "publisher": "CNBC",
-      "published": "2026-12-15T03:30:00Z",
-      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Nvidia stumbled in China; now Intel wants its spot",
-      "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+      "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+      "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-24T02:37:00Z",
-      "summary": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
+      "published": "2026-12-25T00:00:00Z",
+      "summary": "A new law could end the endless loop of unhelpful AI customer service.",
       "tickers": [
-        "NVDA"
+        "AMZN",
+        "WMT"
       ],
       "rank": 1
     },
     {
-      "title": "Here's Where Nvidia Will Be by 2030",
-      "link": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-24T02:35:01Z",
-      "summary": "Nvidia's business could triple to quadruple if its projection is right.",
+      "published": "2026-12-24T22:24:47Z",
+      "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
-      "title": "S&P 500 Could Fall To 6,800 In 2027 As Tech Stocks Lose Their Grip, Says Piper Sandler’s Craig Johnson — What NVDA, CSCO Reveal On Next Market Rotation",
-      "link": "https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-24T02:11:11Z",
-      "summary": "Piper Sandler’s Chief Market Technician Craig Johnson cited a heavy concentration in technology, the recent rout in the semiconductor sector, slower earnings growth, and further rate hikes from the Federal Reserve as…",
+      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-24T22:20:02Z",
+      "summary": "Strong demand for artificial intelligence doesn't guarantee a good investment in every AI stock. Three ETFs that screen for cash flow and balance sheet strength could help.",
       "tickers": [
         "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-      "link": "https://www.fool.com/investing/2026/12/23/prediction-these-will-be-amazons-and-alphabets-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-24T01:20:02Z",
-      "summary": "Amazon and Alphabet both benefit from AI demand, but their cloud growth and valuations suggest one stock has more room to run over the next year.",
+      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-24T22:17:00Z",
+      "summary": "One green session did not erase deeper doubts.",
       "tickers": [
-        "GOOGL",
-        "AMZN"
+        "NVDA"
       ],
       "rank": 5
     },
     {
-      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-      "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "publisher": "beincrypto.com via Yahoo Finance",
-      "published": "2026-12-24T00:31:33Z",
-      "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
+      "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-221126055.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-24T22:11:26Z",
+      "summary": "Washington is about to redraw the lines of global tech trade, and the Export Controls Modernization Act on advanced AI chips puts Nvidia and the wider U.S.–China rivalry back under the spotlight. That kind of policy…",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-24T21:57:02Z",
+      "summary": "Apple has enjoyed a fantastic year.",
+      "tickers": [
+        "AAPL"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-24T21:45:06Z",
+      "summary": "Eli Lilly (LLY) concluded the recent trading session at $1, signifying a +1.55% move from its prior day's close.",
+      "tickers": [
+        "LLY"
       ],
       "rank": 7
     },
     {
-      "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-      "link": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-24T00:03:19Z",
-      "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+      "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-24T21:45:05Z",
+      "summary": "Alphabet Inc. (GOOG) closed at $289.2 in the latest trading session, marking a +1.3% move from the prior day.",
       "tickers": [
-        "NVDA"
+        "GOOGL"
       ],
-      "rank": 8
+      "rank": 20
     },
     {
-      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-      "link": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-23T23:55:38Z",
-      "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
+      "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-24T21:45:05Z",
+      "summary": "Alphabet (GOOGL) closed at $292.91 in the latest trading session, marking a +1.21% move from the prior day.",
       "tickers": [
-        "NVDA"
+        "GOOGL"
       ],
-      "rank": 9
-    },
-    {
-      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-      "link": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
-      "publisher": "ibtimes.com via Yahoo Finance",
-      "published": "2026-12-23T23:35:01Z",
-      "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
+      "rank": 19
     }
   ]
 }
