@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,93 +116,103 @@
   ],
   "stocks": [
     {
-      "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-faces-dealmaking-021737879.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-25T02:17:37Z",
-      "summary": "The Goldman Sachs Group, Inc. (NYSE:GS) ranked sixth in our article, Bank Stocks Just Entered a Bear Market—Here’s Why Hedge Funds Are Betting on These 10 Stocks. Bank stocks have had a tough few months, pushing the…",
+      "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-26T01:20:02Z",
+      "summary": "Raymond James’ Simon Leopold has the Street’s highest price target on Nvidia. His record on the stock tells a more complicated story.",
       "tickers": [
-        "GS"
+        "NVDA"
       ],
       "rank": 1
     },
     {
-      "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-25T02:10:21Z",
-      "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a…",
-      "tickers": [
-        "GS"
-      ],
-      "rank": 17
-    },
-    {
-      "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-      "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
+      "title": "Walmart’s pricing controversy is now under federal scrutiny",
+      "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-25T00:00:00Z",
-      "summary": "A new law could end the endless loop of unhelpful AI customer service.",
+      "published": "2026-12-25T23:17:00Z",
+      "summary": "Two shoppers, same aisle, different totals at checkout.",
       "tickers": [
-        "AMZN",
         "WMT"
       ],
       "rank": 2
     },
     {
-      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+      "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+      "link": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-24T22:24:47Z",
-      "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
+      "published": "2026-12-25T23:05:01Z",
+      "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
       "tickers": [
-        "NVDA"
+        "LLY"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
+      "link": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-25T22:42:00Z",
+      "summary": "TV on rent in Mumbai and smart TV rental in Mumbai across nine in-stock models from 32 to 55 inches, LED, smart LED, Google TV and Samsung sets, with what each costs on the 36-month plan, which size fits a studio in…",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 15
+    },
+    {
+      "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
+      "link": "https://www.tikr.com/blog/how-many-shares-of-bank-of-america-or-wells-fargo-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-j263pvc7&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-25T22:30:29Z",
+      "summary": "Key TakeawaysAt today’s prices, collecting $1,000 a month takes about 9,375 shares of Bank of America (about $444,800) or about 6,000 shares of Wells Fargo (about $479,000). Both banks raised their dividends this year,…",
+      "tickers": [
+        "BAC"
       ],
       "rank": 4
     },
     {
-      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-24T22:20:02Z",
-      "summary": "Strong demand for artificial intelligence doesn't guarantee a good investment in every AI stock. Three ETFs that screen for cash flow and balance sheet strength could help.",
+      "published": "2026-12-25T22:25:01Z",
+      "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
       "tickers": [
         "NVDA"
       ],
       "rank": 5
     },
     {
-      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-24T22:17:00Z",
-      "summary": "One green session did not erase deeper doubts.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-retail-investors-221126055.html?.tsrc=rss",
+      "title": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
+      "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-24T22:11:26Z",
-      "summary": "Washington is about to redraw the lines of global tech trade, and the Export Controls Modernization Act on advanced AI chips puts Nvidia and the wider U.S.–China rivalry back under the spotlight. That kind of policy…",
+      "published": "2026-12-25T22:07:09Z",
+      "summary": "Johnson & Johnson (NYSE:JNJ) reported new clinical data in hematologic oncology across essential thrombocythemia, acute myeloid leukemia, and multiple myeloma. Pipeline updates included interim and long-term trial…",
       "tickers": [
-        "NVDA"
-      ],
-      "rank": 13
-    },
-    {
-      "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/24/prediction-a-usd12-000-investment-in-apple-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-24T21:57:02Z",
-      "summary": "Apple has enjoyed a fantastic year.",
-      "tickers": [
-        "AAPL"
+        "JNJ"
       ],
       "rank": 7
+    },
+    {
+      "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-25T22:07:07Z",
+      "summary": "Amazon.com (NasdaqGS: AMZN) has cancelled the planned release of Artificial, a US$45 million biopic on OpenAI CEO Sam Altman. The film was in development for Amazon's Prime Video unit and had been expected to anchor a…",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
+      "link": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-25T21:50:02Z",
+      "summary": "Johnson & Johnson, Abbott, and AbbVie sell medicines and devices people rely on. See how each could fit a defensive portfolio and where the risks lie.",
+      "tickers": [
+        "JNJ"
+      ],
+      "rank": 9
     }
   ]
 }
