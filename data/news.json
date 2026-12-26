@@ -116,6 +116,17 @@
   ],
   "stocks": [
     {
+      "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-26T02:05:39Z",
+      "summary": "Alphabet (NasdaqGS:GOOGL) unit Waymo faces a proposed US$2.5 million fine from California regulators over unaccompanied minors in its robotaxis. State officials allege Waymo allowed children to ride without adult…",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 16
+    },
+    {
       "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
       "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -157,7 +168,7 @@
       "tickers": [
         "GOOGL"
       ],
-      "rank": 15
+      "rank": 18
     },
     {
       "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
@@ -213,6 +224,17 @@
         "JNJ"
       ],
       "rank": 9
+    },
+    {
+      "title": "What Eli Lilly (LLY) Bulls Got Right",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-bulls-got-210746027.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-25T21:07:46Z",
+      "summary": "Foundayo approvals, blockbuster GLP-1 sales and a string of high profile trials kept Eli Lilly in headlines this year, yet the shareholder payoff looks more modest at first glance. Holding Eli Lilly over the past year…",
+      "tickers": [
+        "LLY"
+      ],
+      "rank": 11
     }
   ]
 }
