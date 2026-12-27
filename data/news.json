@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,125 +116,93 @@
   ],
   "stocks": [
     {
-      "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-26T02:05:39Z",
-      "summary": "Alphabet (NasdaqGS:GOOGL) unit Waymo faces a proposed US$2.5 million fine from California regulators over unaccompanied minors in its robotaxis. State officials allege Waymo allowed children to ride without adult…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 16
-    },
-    {
-      "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
+      "link": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-26T01:20:02Z",
-      "summary": "Raymond James’ Simon Leopold has the Street’s highest price target on Nvidia. His record on the stock tells a more complicated story.",
+      "published": "2026-12-27T00:05:02Z",
+      "summary": "Nvidia can overcome potential curbs on chip shipments to China and deliver impressive gains in 2027.",
       "tickers": [
         "NVDA"
-      ],
-      "rank": 1
-    },
-    {
-      "title": "Walmart’s pricing controversy is now under federal scrutiny",
-      "link": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-25T23:17:00Z",
-      "summary": "Two shoppers, same aisle, different totals at checkout.",
-      "tickers": [
-        "WMT"
       ],
       "rank": 2
     },
     {
-      "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
-      "link": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-25T23:05:01Z",
-      "summary": "This small biotech has a weight-loss candidate that could disrupt the market.",
+      "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
+      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-26T22:30:05Z",
+      "summary": "Quick Read Nvidia CEO Jensen Huang says companies should use armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks, arguing that most cybersecurity work should rely on…",
       "tickers": [
-        "LLY"
+        "NVDA"
       ],
       "rank": 3
     },
     {
-      "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
-      "link": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-25T22:42:00Z",
-      "summary": "TV on rent in Mumbai and smart TV rental in Mumbai across nine in-stock models from 32 to 55 inches, LED, smart LED, Google TV and Samsung sets, with what each costs on the 36-month plan, which size fits a studio in…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "How Many Shares of Bank of America or Wells Fargo Pay $1,000 a Month in Dividends?",
-      "link": "https://www.tikr.com/blog/how-many-shares-of-bank-of-america-or-wells-fargo-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261225-j263pvc7&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-25T22:30:29Z",
-      "summary": "Key TakeawaysAt today’s prices, collecting $1,000 a month takes about 9,375 shares of Bank of America (about $444,800) or about 6,000 shares of Wells Fargo (about $479,000). Both banks raised their dividends this year,…",
+      "title": "Bank of America’s year-end data exposes big U.S. economy surprise",
+      "link": "https://www.thestreet.com/economy/bank-of-america-year-end-data-us-economy-surprise?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-26T22:03:00Z",
+      "summary": "Real bank balances tell a very different story.",
       "tickers": [
         "BAC"
       ],
       "rank": 4
     },
     {
-      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-      "link": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-25T22:25:01Z",
-      "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
+      "title": "Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-upgraded-goldman-sachs-gs-213018220.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-26T21:30:18Z",
+      "summary": "We just published a list of the Is the Stock Market Overvalued? 10 Cheap Stocks According to Hedge Funds and Goldman Sachs (NYSE:GS) ranked 7th on this list. Valuation is the price investors pay for a company’s…",
       "tickers": [
-        "NVDA"
+        "GS"
       ],
       "rank": 5
     },
     {
-      "title": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
-      "link": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-25T22:07:09Z",
-      "summary": "Johnson & Johnson (NYSE:JNJ) reported new clinical data in hematologic oncology across essential thrombocythemia, acute myeloid leukemia, and multiple myeloma. Pipeline updates included interim and long-term trial…",
+      "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+      "link": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-26T20:50:02Z",
+      "summary": "Michael Burry is bearish on most AI stocks. What makes this chipmaker different?",
       "tickers": [
-        "JNJ"
+        "NVDA"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+      "link": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-26T20:35:02Z",
+      "summary": "Taiwan Semiconductor might be the best AI stock you can buy.",
+      "tickers": [
+        "AAPL",
+        "NVDA"
       ],
       "rank": 7
     },
     {
-      "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-25T22:07:07Z",
-      "summary": "Amazon.com (NasdaqGS: AMZN) has cancelled the planned release of Artificial, a US$45 million biopic on OpenAI CEO Sam Altman. The film was in development for Amazon's Prime Video unit and had been expected to anchor a…",
+      "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.",
+      "link": "https://www.fool.com/investing/2026/12/26/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-according-to-2-wall-street-analysts-heres-who-i-think-is-right/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-26T19:38:02Z",
+      "summary": "One analyst is worried about demand; the other says Nvidia can't produce enough chips to keep up.",
       "tickers": [
-        "AMZN"
+        "NVDA"
       ],
       "rank": 8
     },
     {
-      "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
-      "link": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-25T21:50:02Z",
-      "summary": "Johnson & Johnson, Abbott, and AbbVie sell medicines and devices people rely on. See how each could fit a defensive portfolio and where the risks lie.",
-      "tickers": [
-        "JNJ"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "What Eli Lilly (LLY) Bulls Got Right",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-bulls-got-210746027.html?.tsrc=rss",
+      "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
+      "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-25T21:07:46Z",
-      "summary": "Foundayo approvals, blockbuster GLP-1 sales and a string of high profile trials kept Eli Lilly in headlines this year, yet the shareholder payoff looks more modest at first glance. Holding Eli Lilly over the past year…",
+      "published": "2026-12-26T19:00:05Z",
+      "summary": "Quick Read Hugging Face CEO Clément Delangue pushed back against Sen. Elizabeth Warren’s call for DOJ scrutiny of Nvidia’s proposed $12.93 billion acquisition, arguing that more regulatory delays could hurt open-source…",
       "tickers": [
-        "LLY"
+        "NVDA"
       ],
-      "rank": 11
+      "rank": 10
     }
   ]
 }
