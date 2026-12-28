@@ -27,7 +27,7 @@
       "title": "Japan’s megabanks are betting billions on India’s credit boom",
       "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "publisher": "CNBC",
-      "published": "2026-12-28T01:22:23Z",
+      "published": "2026-12-28T02:01:54Z",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "tickers": [],
       "rank": 3
@@ -116,6 +116,17 @@
   ],
   "stocks": [
     {
+      "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+      "link": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-28T01:52:20Z",
+      "summary": "In a post on Truth Social, U.S. President Donald Trump said he would not sign the Export Controls Modernization Act of 2026 “because it is not necessary,” and would cause serious damage to the country’s relationship…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 1
+    },
+    {
       "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
       "link": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
@@ -124,7 +135,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "What Does Eli Lilly (LLY) See In Its $18 Billion Genetic Medicine Bet?",
@@ -135,7 +146,7 @@
       "tickers": [
         "LLY"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
@@ -146,7 +157,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
@@ -157,7 +168,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Bank of America (BAC) Stock May Trade At A Discount To Fair Value",
@@ -168,7 +179,7 @@
       "tickers": [
         "BAC"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
@@ -179,7 +190,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
@@ -201,7 +212,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
