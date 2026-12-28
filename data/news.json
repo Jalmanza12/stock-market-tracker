@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -27,7 +27,7 @@
       "title": "Japan’s megabanks are betting billions on India’s credit boom",
       "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "publisher": "CNBC",
-      "published": "2026-12-23T05:07:39Z",
+      "published": "2026-12-28T01:22:23Z",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "tickers": [],
       "rank": 3
@@ -116,93 +116,115 @@
   ],
   "stocks": [
     {
-      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
-      "link": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-27T00:05:02Z",
-      "summary": "Nvidia can overcome potential curbs on chip shipments to China and deliver impressive gains in 2027.",
+      "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+      "link": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-28T01:05:26Z",
+      "summary": "Washington just locked in tougher long term controls on advanced chip exports to China, and the shockwaves reach far beyond Nvidia or ASML. Supply chains are being redrawn, capital is shifting and some stocks tied to…",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "What Does Eli Lilly (LLY) See In Its $18 Billion Genetic Medicine Bet?",
+      "link": "https://finance.yahoo.com/healthcare/articles/does-eli-lilly-lly-see-010437501.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-28T01:04:37Z",
+      "summary": "Eli Lilly (NYSE:LLY) outlined an $18b investment in the Lebanon LEAP District, including its first dedicated genetic medicine manufacturing site. The firm detailed plans to bring the new Lebanon facility online with…",
+      "tickers": [
+        "LLY"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "What Could Trump’s Offshoring Memo Mean For Microsoft (MSFT) Stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/could-trump-offshoring-memo-mean-001736951.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-28T00:17:36Z",
+      "summary": "On 27 December 2026, the Trump administration issued a memorandum targeting Microsoft (NasdaqGS:MSFT) and other major federal contractors over white-collar job offshoring. The White House ordered an economic review of…",
+      "tickers": [
+        "MSFT"
       ],
       "rank": 2
     },
     {
-      "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
+      "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-26T22:30:05Z",
-      "summary": "Quick Read Nvidia CEO Jensen Huang says companies should use armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks, arguing that most cybersecurity work should rely on…",
+      "published": "2026-12-28T00:17:27Z",
+      "summary": "Nvidia (NasdaqGS:NVDA) agreed to acquire open source AI platform Hugging Face in a US$12.93b deal announced in late December 2026. Lawmakers in the US and Europe have already called for close antitrust and data access…",
       "tickers": [
         "NVDA"
       ],
       "rank": 3
     },
     {
-      "title": "Bank of America’s year-end data exposes big U.S. economy surprise",
-      "link": "https://www.thestreet.com/economy/bank-of-america-year-end-data-us-economy-surprise?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-26T22:03:00Z",
-      "summary": "Real bank balances tell a very different story.",
+      "title": "Bank of America (BAC) Stock May Trade At A Discount To Fair Value",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-stock-may-001721226.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-28T00:17:21Z",
+      "summary": "Bank of America has delivered a strong 51.3% gain over the past three years, which naturally puts the spotlight on one issue for anyone looking at the stock today, whether the current price is justified by the returns…",
       "tickers": [
         "BAC"
       ],
       "rank": 4
     },
     {
-      "title": "Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-upgraded-goldman-sachs-gs-213018220.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-26T21:30:18Z",
-      "summary": "We just published a list of the Is the Stock Market Overvalued? 10 Cheap Stocks According to Hedge Funds and Goldman Sachs (NYSE:GS) ranked 7th on this list. Valuation is the price investors pay for a company’s…",
+      "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+      "link": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "publisher": "beincrypto.com via Yahoo Finance",
+      "published": "2026-12-27T23:30:00Z",
+      "summary": "Nvidia stock (NVDA) could gain if smaller SK hynix memory stacks help it ship more AI chips. Here is the catch.",
       "tickers": [
-        "GS"
+        "NVDA"
       ],
       "rank": 5
     },
     {
-      "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
-      "link": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-26T20:50:02Z",
-      "summary": "Michael Burry is bearish on most AI stocks. What makes this chipmaker different?",
+      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-27T23:00:09Z",
+      "summary": "Investing.com -- Alphabet’s Google said Sunday it has begun rolling out safeguards to stop people from using its Gemini artificial intelligence models to crack the encryption that protects online banking, private…",
       "tickers": [
-        "NVDA"
+        "GOOGL"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "link": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-27T22:23:00Z",
+      "summary": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take…",
+      "tickers": [
+        "MSFT"
       ],
       "rank": 6
     },
     {
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-      "link": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-26T20:35:02Z",
-      "summary": "Taiwan Semiconductor might be the best AI stock you can buy.",
+      "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+      "link": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-27T22:20:41Z",
+      "summary": "Key TakeawaysTusk Ventures CEO Bradley Tusk said OpenAI can’t really compete with Meta and Alphabet’s Google in consumer agents or ads, and may have to accept a $700 billion valuation instead of $1. 25 trillion.",
       "tickers": [
-        "AAPL",
-        "NVDA"
+        "GOOGL"
       ],
-      "rank": 7
+      "rank": 15
     },
     {
-      "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.",
-      "link": "https://www.fool.com/investing/2026/12/26/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-according-to-2-wall-street-analysts-heres-who-i-think-is-right/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-26T19:38:02Z",
-      "summary": "One analyst is worried about demand; the other says Nvidia can't produce enough chips to keep up.",
+      "title": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
+      "link": "https://247wallst.com/investing/2026/12/27/everyone-still-uses-zoom-but-1000-invested-at-its-2020-peak-is-worth-less-than-200/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2026-12-27T22:14:57Z",
+      "summary": "Zoom still runs a huge share of the workday, yet its stock tells a different story. Pandemic hype, Microsoft and Google bundling, and a surprising cash machine all collide in this look at who actually won.",
       "tickers": [
-        "NVDA"
+        "MSFT",
+        "GOOGL"
       ],
-      "rank": 8
-    },
-    {
-      "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
-      "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-26T19:00:05Z",
-      "summary": "Quick Read Hugging Face CEO Clément Delangue pushed back against Sen. Elizabeth Warren’s call for DOJ scrutiny of Nvidia’s proposed $12.93 billion acquisition, arguing that more regulatory delays could hurt open-source…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 10
+      "rank": 16
     }
   ]
 }
