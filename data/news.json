@@ -116,6 +116,51 @@
   ],
   "stocks": [
     {
+      "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-30T02:26:27Z",
+      "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+      "tickers": [
+        "AMZN"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
+      "link": "https://finance.yahoo.com/small-business/articles/visa-destinations-thailand-brings-cardholder-021300849.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T02:13:00Z",
+      "summary": "Visa, a global leader in digital payments, today announced the expansion of its Visa Destinations Thailand programme to Chiang Mai, bringing more of Thailand's distinctive travel experiences to visitors from around the…",
+      "tickers": [
+        "V"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T02:11:09Z",
+      "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+      "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-30T02:05:34Z",
+      "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+      "tickers": [
+        "NVDA",
+        "AMZN"
+      ],
+      "rank": 5
+    },
+    {
       "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
       "link": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -124,7 +169,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 1
+      "rank": 6
     },
     {
       "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
@@ -135,7 +180,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 2
+      "rank": 7
     },
     {
       "title": "Costco's best perk is costing some members money",
@@ -146,7 +191,7 @@
       "tickers": [
         "COST"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "Why Fortinet Stock Was Up Today",
@@ -157,7 +202,7 @@
       "tickers": [
         "GOOGL"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
@@ -168,7 +213,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
@@ -179,7 +224,7 @@
       "tickers": [
         "WMT"
       ],
-      "rank": 7
+      "rank": 12
     },
     {
       "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
@@ -190,40 +235,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 8
-    },
-    {
-      "title": "Johnson & Johnson (JNJ) Could Be 8% Above Fair Value After Talc Settlement Progress",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-8-231308197.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-29T23:13:08Z",
-      "summary": "Johnson & Johnson (JNJ) is moving ahead with a US$5.5b settlement covering tens of thousands of talc related lawsuits, a step that could reshape how investors view its legal overhang. Recent price action has been…",
-      "tickers": [
-        "JNJ"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Goldman Sachs CEO delivers a blunt warning behind closed doors",
-      "link": "https://www.thestreet.com/investing/goldman-sachs-ceo-delivers-a-blunt-warning-behind-closed-doors?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-29T23:07:00Z",
-      "summary": "David Solomon’s private dinner with Wall Street executives exposed a growing problem for an industry entrusted with billions of dollars in American retirement savings.",
-      "tickers": [
-        "GS"
-      ],
       "rank": 13
-    },
-    {
-      "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "link": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-29T23:07:00Z",
-      "summary": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 14
     }
   ]
 }
