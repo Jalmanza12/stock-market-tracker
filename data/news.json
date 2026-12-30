@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,159 +116,114 @@
   ],
   "stocks": [
     {
-      "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-      "link": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
+      "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "link": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-29T03:50:02Z",
-      "summary": "Nvidia should crush the S&P 500 over the next few years.",
+      "published": "2026-12-30T01:32:01Z",
+      "summary": "In 2027, Nvidia stock has huge upside in a best-case scenario.",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
+      "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T00:30:06Z",
+      "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon…",
+      "tickers": [
+        "AMZN"
       ],
       "rank": 2
     },
     {
-      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
-      "link": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+      "title": "Costco's best perk is costing some members money",
+      "link": "https://www.thestreet.com/retail/costcos-best-perk-is-backfiring-in-a-way-members-should-know?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-29T03:03:00Z",
-      "summary": "Two chip giants carry almost half the load.",
+      "published": "2026-12-30T00:17:00Z",
+      "summary": "The savings are real, but more members are making a major math mistake.",
       "tickers": [
-        "NVDA"
-      ],
-      "rank": 3
-    },
-    {
-      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-      "link": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-29T02:45:39Z",
-      "summary": "Investing.com -- Singapore has filed criminal charges against Megaspeed International over its alleged involvement in the illegal transfer of Nvidia-powered servers, stepping up efforts to curb the diversion of…",
-      "tickers": [
-        "NVDA"
+        "COST"
       ],
       "rank": 4
     },
     {
-      "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-      "link": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-29T02:21:43Z",
-      "summary": "Apple has reportedly been testing CXMT's chips for devices sold in China.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 17
-    },
-    {
-      "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-      "link": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-29T01:26:23Z",
-      "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
-      "tickers": [
-        "AAPL"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-      "link": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "title": "Why Fortinet Stock Was Up Today",
+      "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-29T01:20:03Z",
-      "summary": "A new breakthrough from Anthropic suggests artificial intelligence (AI) could undermine the very competitive advantage that helped Nvidia become a multi-trillion-dollar company.",
+      "published": "2026-12-29T23:53:02Z",
+      "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+      "tickers": [
+        "GOOGL"
+      ],
+      "rank": 20
+    },
+    {
+      "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
+      "link": "https://www.tikr.com/blog/scott-bessent-americas-investment-supercycle-is-in-full-swing-dell-and-nvidia-are-cashing-the-checks?ref=yahoofinance&tlnk=yf-261229-g37cv6c5&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2026-12-29T23:48:47Z",
+      "summary": "Key TakeawaysTreasury Secretary Scott Bessent says real business fixed investment grew at an 11. 4% annualized rate through the third quarter of 2026.",
       "tickers": [
         "NVDA"
       ],
       "rank": 6
     },
     {
-      "title": "Berkshire Hathaway (BRK.A), Why Is It Getting Fresh Attention Today?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-getting-010648964.html?.tsrc=rss",
+      "title": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
+      "link": "https://finance.yahoo.com/technology/ai/articles/corgi-appoints-jessica-caris-former-234300685.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-29T01:06:48Z",
-      "summary": "Berkshire Hathaway (BRK.A) is ending Greg Abel’s first year as chief executive with investors focused on a busy 2026 that included Alphabet buys, an Occidental chemicals deal, and sizeable repurchases. Recent moves…",
+      "published": "2026-12-29T23:43:00Z",
+      "summary": "Corgi, an AI-native financial infrastructure company using proprietary technology to make financial services faster, better and more affordable, today announced the appointment of Jessica Caris as Chief Communications…",
       "tickers": [
-        "GOOGL"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
-      "link": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-29T01:03:00Z",
-      "summary": "One candid post challenges Silicon Valley’s favorite narrative.",
-      "tickers": [
-        "MSFT"
+        "WMT"
       ],
       "rank": 7
     },
     {
-      "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
-      "link": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-29T00:50:17Z",
-      "summary": "Key TakeawaysCoreWeave (CRWV) and Nebius (NBIS) face long-term pricing risks as supplies of Nvidia (NVDA) chips expand. Taiwan Semiconductor Manufacturing (TSM) plans to spend $60 billion to $64 billion on capital…",
+      "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+      "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-29T23:25:02Z",
+      "summary": "AMD is the safer pick while Nvidia has more upside potential.",
       "tickers": [
         "NVDA"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
-      "link": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-29T00:50:15Z",
-      "summary": "Key TakeawaysElon Musk wrote on Christmas Day that digital superintelligence will beat almost all humans at everything in 2027. SpaceX is reportedly set to buy about $250 billion of Nvidia chips in 2027, and that bill…",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
-      "link": "https://247wallst.com/investing/2026/12/28/warren-buffett-called-bank-of-america-to-invest-5-billion-the-employee-who-answered-didnt-believe-it-was-him/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2026-12-29T00:37:10Z",
-      "summary": "A bathtub idea, a skeptical call center, and a stock trading under $7 set up one of Buffett's best bets. Now Berkshire is quietly unloading that stake, and nobody at the company will say why.",
-      "tickers": [
-        "BAC"
       ],
       "rank": 8
     },
     {
-      "title": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
-      "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-29T00:23:21Z",
-      "summary": "Waymo indicated that driverless vehicles could appear on Philadelphia streets in the coming weeks.",
+      "title": "Johnson & Johnson (JNJ) Could Be 8% Above Fair Value After Talc Settlement Progress",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/johnson-johnson-jnj-could-8-231308197.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-29T23:13:08Z",
+      "summary": "Johnson & Johnson (JNJ) is moving ahead with a US$5.5b settlement covering tens of thousands of talc related lawsuits, a step that could reshape how investors view its legal overhang. Recent price action has been…",
       "tickers": [
-        "GOOGL"
+        "JNJ"
       ],
-      "rank": 19
+      "rank": 12
     },
     {
-      "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
-      "link": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-29T00:21:02Z",
-      "summary": "Amazon’s homegrown processors could help it earn more from AI workloads that don’t require GPUs.",
+      "title": "Goldman Sachs CEO delivers a blunt warning behind closed doors",
+      "link": "https://www.thestreet.com/investing/goldman-sachs-ceo-delivers-a-blunt-warning-behind-closed-doors?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-29T23:07:00Z",
+      "summary": "David Solomon’s private dinner with Wall Street executives exposed a growing problem for an industry entrusted with billions of dollars in American retirement savings.",
       "tickers": [
-        "AMZN"
+        "GS"
       ],
-      "rank": 9
+      "rank": 13
     },
     {
-      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-29T00:19:50Z",
-      "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+      "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+      "link": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-29T23:07:00Z",
+      "summary": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027.",
       "tickers": [
-        "AAPL",
         "NVDA"
       ],
-      "rank": 10
+      "rank": 14
     }
   ]
 }
