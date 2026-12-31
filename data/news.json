@@ -1,10 +1,19 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sources": [
     "cnbc_news",
     "yahoo_news"
   ],
   "market": [
+    {
+      "title": "China's factory activity contracts for a third straight month",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "publisher": "CNBC",
+      "published": "2026-12-31T01:38:29Z",
+      "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "tickers": [],
+      "rank": 1
+    },
     {
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -12,7 +21,7 @@
       "published": "2026-12-28T03:51:54Z",
       "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "tickers": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -21,7 +30,7 @@
       "published": "2026-12-23T15:16:06Z",
       "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
       "tickers": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Japan’s megabanks are betting billions on India’s credit boom",
@@ -30,7 +39,7 @@
       "published": "2026-12-28T02:01:54Z",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "tickers": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -39,7 +48,7 @@
       "published": "2026-12-22T02:48:32Z",
       "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
       "tickers": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -48,7 +57,7 @@
       "published": "2026-12-18T03:58:03Z",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
       "tickers": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -57,7 +66,7 @@
       "published": "2026-12-17T15:09:51Z",
       "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
       "tickers": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
@@ -66,7 +75,7 @@
       "published": "2026-12-17T08:56:23Z",
       "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
       "tickers": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -75,7 +84,7 @@
       "published": "2026-12-17T03:52:12Z",
       "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
       "tickers": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
@@ -84,7 +93,7 @@
       "published": "2026-12-17T00:01:01Z",
       "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
       "tickers": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -93,7 +102,7 @@
       "published": "2026-12-16T01:30:39Z",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "tickers": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "title": "The economy isn't doing Main Street many favors",
@@ -102,140 +111,132 @@
       "published": "2026-12-15T17:00:32Z",
       "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
       "tickers": [],
-      "rank": 11
-    },
-    {
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "publisher": "CNBC",
-      "published": "2026-12-15T15:45:12Z",
-      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-      "tickers": [],
       "rank": 12
     }
   ],
   "stocks": [
     {
-      "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-30T02:26:27Z",
-      "summary": "Chris Camillo rated Cybercab a perfect 10 but has over half his portfolio in Amazon and is eyeing an Optimus-driven return to Tesla stock.",
+      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+      "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-31T01:37:00Z",
+      "summary": "The cybersecurity company Rapid7’s collaboration with Nvidia comes as it attempts to revive revenue growth.",
       "tickers": [
-        "AMZN"
+        "NVDA"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-31T01:09:55Z",
+      "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of…",
+      "tickers": [
+        "MSFT"
       ],
       "rank": 2
     },
     {
-      "title": "Visa Destinations Thailand Brings New Cardholder Experiences to Chiang Mai",
-      "link": "https://finance.yahoo.com/small-business/articles/visa-destinations-thailand-brings-cardholder-021300849.html?.tsrc=rss",
+      "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-30T02:13:00Z",
-      "summary": "Visa, a global leader in digital payments, today announced the expansion of its Visa Destinations Thailand programme to Chiang Mai, bringing more of Thailand's distinctive travel experiences to visitors from around the…",
+      "published": "2026-12-31T01:09:24Z",
+      "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session…",
       "tickers": [
-        "V"
+        "NVDA"
       ],
       "rank": 3
     },
     {
-      "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-30T02:11:09Z",
-      "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within…",
+      "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-31T00:37:00Z",
+      "summary": "His brief X defense skips a bigger test.",
       "tickers": [
         "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
-      "link": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-30T02:05:34Z",
-      "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
-      "tickers": [
-        "NVDA",
-        "AMZN"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-      "link": "https://www.fool.com/investing/2026/12/29/prediction-a-10000-investment-in-nvidia-right-now-could-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-30T01:32:01Z",
-      "summary": "In 2027, Nvidia stock has huge upside in a best-case scenario.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’",
-      "link": "https://finance.yahoo.com/economy/policy/articles/elizabeth-warren-slams-amazon-other-003006968.html?.tsrc=rss",
+      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-30T00:30:06Z",
-      "summary": "Quick Read Sen. Elizabeth Warren is criticizing Amazon and other major retailers for keeping tariff refunds rather than returning the savings to customers who paid higher prices while the tariffs were in effect. Amazon…",
-      "tickers": [
-        "AMZN"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "Costco's best perk is costing some members money",
-      "link": "https://www.thestreet.com/retail/costcos-best-perk-is-backfiring-in-a-way-members-should-know?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-30T00:17:00Z",
-      "summary": "The savings are real, but more members are making a major math mistake.",
-      "tickers": [
-        "COST"
-      ],
-      "rank": 9
-    },
-    {
-      "title": "Why Fortinet Stock Was Up Today",
-      "link": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-29T23:53:02Z",
-      "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+      "published": "2026-12-31T00:09:31Z",
+      "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and…",
       "tickers": [
         "GOOGL"
       ],
-      "rank": 19
+      "rank": 18
     },
     {
-      "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
-      "link": "https://www.tikr.com/blog/scott-bessent-americas-investment-supercycle-is-in-full-swing-dell-and-nvidia-are-cashing-the-checks?ref=yahoofinance&tlnk=yf-261229-g37cv6c5&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2026-12-29T23:48:47Z",
-      "summary": "Key TakeawaysTreasury Secretary Scott Bessent says real business fixed investment grew at an 11. 4% annualized rate through the third quarter of 2026.",
+      "title": "Why Cisco Stock Bumped Higher Today",
+      "link": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-31T00:06:30Z",
+      "summary": "There were reports of major hacking incidents against Google and Anthropic.",
       "tickers": [
-        "NVDA"
+        "GOOGL"
       ],
       "rank": 11
     },
     {
-      "title": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
-      "link": "https://finance.yahoo.com/technology/ai/articles/corgi-appoints-jessica-caris-former-234300685.html?.tsrc=rss",
+      "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
+      "link": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-29T23:43:00Z",
-      "summary": "Corgi, an AI-native financial infrastructure company using proprietary technology to make financial services faster, better and more affordable, today announced the appointment of Jessica Caris as Chief Communications…",
+      "published": "2026-12-31T00:00:00Z",
+      "summary": "ExxonMobil and Chevron are targeting a combined output of 1.77 million bpd from Iraq’s Majnoon and West Qurna 2 supergiant oilfields.",
       "tickers": [
-        "WMT"
+        "XOM"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+      "publisher": "stocktwits.com via Yahoo Finance",
+      "published": "2026-12-30T23:51:20Z",
+      "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+      "link": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-30T23:21:01Z",
+      "summary": "Nvidia, Alphabet, and Tesla could experience major rebounds.",
+      "tickers": [
+        "NVDA",
+        "GOOGL"
       ],
       "rank": 12
     },
     {
-      "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
-      "link": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/?.tsrc=rss",
+      "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+      "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-29T23:25:02Z",
-      "summary": "AMD is the safer pick while Nvidia has more upside potential.",
+      "published": "2026-12-30T23:20:02Z",
+      "summary": "Microsoft still has a strong outlook despite a weak 2026.",
       "tickers": [
-        "NVDA"
+        "MSFT"
       ],
-      "rank": 13
+      "rank": 8
+    },
+    {
+      "title": "Google Could Match Nvidia's AI Chip Production in 2027",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-30T23:15:10Z",
+      "summary": "Some of Nvidia's biggest customers are exploring alternatives to its AI processors.",
+      "tickers": [
+        "NVDA",
+        "GOOGL"
+      ],
+      "rank": 9
     }
   ]
 }
