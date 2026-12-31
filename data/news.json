@@ -9,7 +9,7 @@
       "title": "China's factory activity contracts for a third straight month",
       "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
       "publisher": "CNBC",
-      "published": "2026-12-31T01:38:29Z",
+      "published": "2026-12-31T02:42:53Z",
       "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
       "tickers": [],
       "rank": 1
@@ -116,6 +116,28 @@
   ],
   "stocks": [
     {
+      "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-31T02:33:02Z",
+      "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
+      "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2026-12-31T02:17:00Z",
+      "summary": "The cybersecurity company has raised its financial outlook.",
+      "tickers": [
+        "BAC"
+      ],
+      "rank": 14
+    },
+    {
       "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
       "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss",
       "publisher": "thestreet.com via Yahoo Finance",
@@ -124,7 +146,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
@@ -135,7 +157,7 @@
       "tickers": [
         "MSFT"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
@@ -146,7 +168,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
@@ -157,7 +179,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
@@ -190,7 +212,7 @@
       "tickers": [
         "XOM"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
@@ -200,41 +222,6 @@
       "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
       "tickers": [
         "NVDA"
-      ],
-      "rank": 7
-    },
-    {
-      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-      "link": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-30T23:21:01Z",
-      "summary": "Nvidia, Alphabet, and Tesla could experience major rebounds.",
-      "tickers": [
-        "NVDA",
-        "GOOGL"
-      ],
-      "rank": 12
-    },
-    {
-      "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
-      "link": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-30T23:20:02Z",
-      "summary": "Microsoft still has a strong outlook despite a weak 2026.",
-      "tickers": [
-        "MSFT"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "Google Could Match Nvidia's AI Chip Production in 2027",
-      "link": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-30T23:15:10Z",
-      "summary": "Some of Nvidia's biggest customers are exploring alternatives to its AI processors.",
-      "tickers": [
-        "NVDA",
-        "GOOGL"
       ],
       "rank": 9
     }
