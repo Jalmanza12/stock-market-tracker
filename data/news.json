@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,114 +116,92 @@
   ],
   "stocks": [
     {
-      "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-31T02:33:02Z",
-      "summary": "Both stocks have similar upside potential, according to analysts, but one company may face more challenges in 2027.",
+      "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
+      "link": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2027-01-01T00:37:11Z",
+      "summary": "Buffett bought into Goldman just before its stock collapsed, yet he still walked away with billions. The secret was buried in the fine print, and it let him collect a check every second while the share price sank.",
       "tickers": [
-        "NVDA"
+        "GS"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
-      "title": "Bank of America sees $412 billion cybersecurity market as SentinelOne rallies",
-      "link": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-31T02:17:00Z",
-      "summary": "The cybersecurity company has raised its financial outlook.",
+      "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+      "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2027-01-01T00:20:24Z",
+      "summary": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 beats Google’s first Gemini 4 Neon on several benchmarks, but SpaceX probably needs its 3.",
       "tickers": [
-        "BAC"
+        "GOOGL"
       ],
-      "rank": 14
+      "rank": 16
     },
     {
-      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
-      "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-31T01:37:00Z",
-      "summary": "The cybersecurity company Rapid7’s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+      "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2027-01-01T00:11:11Z",
+      "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron…",
       "tickers": [
-        "NVDA"
+        "AAPL"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2027-01-01T00:10:18Z",
+      "summary": "Amazon.com (NasdaqGS:AMZN) is linked to Jeff Bezos' new AI venture, Prometheus, which is targeting much faster engineering cycles. Prometheus is using AI tools that Bezos has publicly endorsed to automate and compress…",
+      "tickers": [
+        "AMZN"
       ],
       "rank": 3
     },
     {
-      "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-31T01:09:55Z",
-      "summary": "Microsoft (NasdaqGS:MSFT) AI chief Mustafa Suleyman outlined 15 predictions for artificial intelligence in 2027. His outlook includes AI systems that can outperform humans in many tasks and automate large parts of…",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2027-01-01T00:05:01Z",
+      "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
       "tickers": [
-        "MSFT"
+        "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss",
+      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-31T01:09:24Z",
-      "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session…",
+      "published": "2026-12-31T23:13:31Z",
+      "summary": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven…",
       "tickers": [
-        "NVDA"
+        "AMZN"
       ],
       "rank": 5
     },
     {
-      "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
-      "publisher": "thestreet.com via Yahoo Finance",
-      "published": "2026-12-31T00:37:00Z",
-      "summary": "His brief X defense skips a bigger test.",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2026-12-31T22:53:01Z",
+      "summary": "Nvidia could spring a big surprise in the New Year.",
       "tickers": [
         "NVDA"
       ],
       "rank": 6
     },
     {
-      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-      "link": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-31T00:09:31Z",
-      "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and…",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 18
-    },
-    {
-      "title": "Why Cisco Stock Bumped Higher Today",
-      "link": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-31T00:06:30Z",
-      "summary": "There were reports of major hacking incidents against Google and Anthropic.",
-      "tickers": [
-        "GOOGL"
-      ],
-      "rank": 11
-    },
-    {
-      "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-      "link": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-31T00:00:00Z",
-      "summary": "ExxonMobil and Chevron are targeting a combined output of 1.77 million bpd from Iraq’s Majnoon and West Qurna 2 supergiant oilfields.",
-      "tickers": [
-        "XOM"
-      ],
-      "rank": 8
-    },
-    {
-      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
-      "publisher": "stocktwits.com via Yahoo Finance",
-      "published": "2026-12-30T23:51:20Z",
-      "summary": "Minutes from the Federal Reserve’s December meeting showed unanimous support for the 25-basis-point hike, along with broad expectations for more hikes in 2027.",
+      "published": "2026-12-31T22:39:21Z",
+      "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
       "tickers": [
         "NVDA"
       ],
-      "rank": 9
+      "rank": 7
     }
   ]
 }
