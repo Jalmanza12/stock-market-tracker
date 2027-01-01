@@ -116,6 +116,28 @@
   ],
   "stocks": [
     {
+      "title": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2027-01-01T02:09:08Z",
+      "summary": "Visa (NYSE: V) renewed its exclusive multi-year co-branded card partnership with PriceSmart across nine Latin America and Caribbean markets. The agreement keeps Visa as the sole network on PriceSmart co-branded cards…",
+      "tickers": [
+        "V"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2027-01-01T01:30:04Z",
+      "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses…",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 2
+    },
+    {
       "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
       "link": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/?.tsrc=rss",
       "publisher": "247wallst.com via Yahoo Finance",
@@ -124,7 +146,7 @@
       "tickers": [
         "GS"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
@@ -146,7 +168,7 @@
       "tickers": [
         "AAPL"
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
@@ -157,7 +179,7 @@
       "tickers": [
         "AMZN"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
@@ -168,7 +190,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
@@ -178,28 +200,6 @@
       "summary": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven…",
       "tickers": [
         "AMZN"
-      ],
-      "rank": 5
-    },
-    {
-      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-31T22:53:01Z",
-      "summary": "Nvidia could spring a big surprise in the New Year.",
-      "tickers": [
-        "NVDA"
-      ],
-      "rank": 6
-    },
-    {
-      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2026-12-31T22:39:21Z",
-      "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
-      "tickers": [
-        "NVDA"
       ],
       "rank": 7
     }
