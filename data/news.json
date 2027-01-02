@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "sources": [
     "cnbc_news",
     "yahoo_news"
@@ -116,92 +116,128 @@
   ],
   "stocks": [
     {
-      "title": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2027-01-01T02:09:08Z",
-      "summary": "Visa (NYSE: V) renewed its exclusive multi-year co-branded card partnership with PriceSmart across nine Latin America and Caribbean markets. The agreement keeps Visa as the sole network on PriceSmart co-branded cards…",
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+      "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2027-01-02T01:41:01Z",
+      "summary": "One of these companies has a particularly good reason to consider a split, but recent history gives investors little reason to get excited about one.",
       "tickers": [
-        "V"
+        "MSFT",
+        "COST"
       ],
       "rank": 1
     },
     {
-      "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
-      "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2027-01-01T01:30:04Z",
-      "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses…",
+      "published": "2027-01-02T00:12:31Z",
+      "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how…",
       "tickers": [
         "NVDA"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Is Costco a Buy Below $1,100?",
+      "link": "https://www.fool.com/investing/2027/01/01/is-costco-a-buy-below-1100/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2027-01-01T23:40:02Z",
+      "summary": "The warehouse club retailer is still a reliable investment.",
+      "tickers": [
+        "COST"
       ],
       "rank": 2
     },
     {
-      "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
-      "link": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/?.tsrc=rss",
-      "publisher": "247wallst.com via Yahoo Finance",
-      "published": "2027-01-01T00:37:11Z",
-      "summary": "Buffett bought into Goldman just before its stock collapsed, yet he still walked away with billions. The secret was buried in the fine print, and it let him collect a check every second while the share price sank.",
+      "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2027-01-01T22:53:02Z",
+      "summary": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November.",
       "tickers": [
-        "GS"
+        "NVDA"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+      "link": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2027-01-01T22:50:16Z",
+      "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
+      "tickers": [
+        "NVDA"
       ],
       "rank": 4
     },
     {
-      "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-      "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
-      "publisher": "tikr.com via Yahoo Finance",
-      "published": "2027-01-01T00:20:24Z",
-      "summary": "Key TakeawaysElon Musk said SpaceX’s Grok 4. 8 beats Google’s first Gemini 4 Neon on several benchmarks, but SpaceX probably needs its 3.",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+      "publisher": "Yahoo Finance",
+      "published": "2027-01-01T22:37:00Z",
+      "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
       "tickers": [
+        "MSFT",
         "GOOGL"
       ],
       "rank": 16
     },
     {
-      "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2027-01-01T00:11:11Z",
-      "summary": "Apple (NasdaqGS:AAPL) is facing surging memory procurement costs alongside a sizeable inventory build-up across recent hardware cycles. The heavier memory stocking effort is centered on key suppliers including Micron…",
+      "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+      "link": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss",
+      "publisher": "247wallst.com via Yahoo Finance",
+      "published": "2027-01-01T22:23:00Z",
+      "summary": "Steve Ballmer was 24 when he left Stanford's business school for a $50,000 job at Microsoft, then about 30 people. His parents did not know what software was. Here is the deal he took, the dinner that kept him there,…",
       "tickers": [
-        "AAPL"
-      ],
-      "rank": 13
-    },
-    {
-      "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
-      "publisher": "Yahoo Finance",
-      "published": "2027-01-01T00:10:18Z",
-      "summary": "Amazon.com (NasdaqGS:AMZN) is linked to Jeff Bezos' new AI venture, Prometheus, which is targeting much faster engineering cycles. Prometheus is using AI tools that Bezos has publicly endorsed to automate and compress…",
-      "tickers": [
-        "AMZN"
+        "MSFT"
       ],
       "rank": 5
     },
     {
-      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-      "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
-      "publisher": "fool.com via Yahoo Finance",
-      "published": "2027-01-01T00:05:01Z",
-      "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
+      "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+      "link": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc&.tsrc=rss",
+      "publisher": "tikr.com via Yahoo Finance",
+      "published": "2027-01-01T21:35:34Z",
+      "summary": "Key TakeawaysModerna (MRNA) closed at $255. 01 on December 31 after gaining approximately 765% in 2026.",
       "tickers": [
-        "NVDA"
+        "LLY"
       ],
       "rank": 6
     },
     {
-      "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html?.tsrc=rss",
+      "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html?.tsrc=rss",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-31T23:13:31Z",
-      "summary": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven…",
+      "published": "2027-01-01T21:06:45Z",
+      "summary": "Apple Inc. has delivered a strong share price run over the past few years, and with the stock closing at US$337.33 most recently, the question for you is whether that price still lines up with the cash the business is…",
+      "tickers": [
+        "AAPL"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Costco adds a new offer that's actually bad for members",
+      "link": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2027-01-01T21:02:43Z",
+      "summary": "Walmart’s Sam’s Club is doing it too, and it looks like a favor to shoppers.",
+      "tickers": [
+        "WMT",
+        "COST"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "1 Reason to Buy Amazon Stock for the New Year",
+      "link": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss",
+      "publisher": "fool.com via Yahoo Finance",
+      "published": "2027-01-01T20:50:01Z",
+      "summary": "Shoppers are starting to let AI agents buy for them, and Amazon is positioning itself to benefit.",
       "tickers": [
         "AMZN"
       ],
-      "rank": 7
+      "rank": 10
     }
   ]
 }
