@@ -116,6 +116,17 @@
   ],
   "stocks": [
     {
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "link": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+      "publisher": "thestreet.com via Yahoo Finance",
+      "published": "2027-01-02T02:17:00Z",
+      "summary": "She walked away from Wall Street’s biggest winner.",
+      "tickers": [
+        "NVDA"
+      ],
+      "rank": 11
+    },
+    {
       "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
       "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
       "publisher": "fool.com via Yahoo Finance",
@@ -136,7 +147,7 @@
       "tickers": [
         "NVDA"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "title": "Is Costco a Buy Below $1,100?",
@@ -181,7 +192,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
